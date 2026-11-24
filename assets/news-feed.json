@@ -1,13 +1,103 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.26-review-20261123/news_feed_v3.26.1.json",
-    "source_sha256": "fedb09974f7fe5a6bf28bd9838e762e593319697c8af9f844ccb9ac681f5da20",
-    "review": "factory/inbox/reviewer/news-feed-v3.26-review-20261123/review.json",
-    "review_sha256": "4752189d68d94b291eedd73da3466d40a1463e6336ac990658a9cabaa8202b3a",
+    "source": "factory/inbox/reviewer/news-feed-v3.27-review-20261124/news_feed_v3.27.json",
+    "source_sha256": "52ea9399e871cf3f380dcb217f9e7a1fdd3dbe85a1b0588b9afc9673879832ee",
+    "review": "factory/inbox/reviewer/news-feed-v3.27-review-20261124/review.json",
+    "review_sha256": "af56d1409f06405eb895652ca20693731bbbefc0134b621838a5440a49aa4600",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11438610-v1",
+      "title": "FSHLNet: Frequency-Separated Dual-Hypergraph Learning for Long-Term Time Series Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: To overcome the above challenges, we introduce the Frequency-Separated Hypergraph Learning Network (FSHLNet). … At its core, FSHLNet employs a frequency-domain dual-hypergraph architecture that separates the spectrum into principal and secondary components, constructs dedicated hypergraphs for each, and enables cross-group interaction via cross-hypergraph hyperedge attention. … Experiments on six real-world benchmark datasets across four prediction horizons show that FSHLNet yields consistently competitive results.",
+      "url": "https://www.researchsquare.com/article/rs-11438610/v1",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "researchsquare-rs-11846866-v1",
+      "title": "GlucoKoopman-UQ: Spectrally stable controlled Koopman dynamics for multi-horizon glucose forecasting, glycaemic-risk estimation, and empirical prediction intervals",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: Our model, GlucoKoopman-UQ, encodes the recent history of each participant, rolls the latent state forward under an operator with spectral radius below one plus a decaying treatment term, and outputs glucose, hypo- and hyperglycaemia probabilities, and prediction intervals. … Results: At 60 minutes the RMSE was 30.84 mg/dL (95% CI 28.74–33.04), lower than every comparator (adjusted p = 0.0024). … Conclusions: The stability constraint buys long-horizon accuracy at a small short-horizon cost.",
+      "url": "https://www.researchsquare.com/article/rs-11846866/v1",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "eai-ew-15645",
+      "title": "A Transition-Aware Power Discriminative Network for Short-Term Photovoltaic Power Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: METHODS: A transition-aware power discriminative network (TAPD) is proposed. … TAPD consists of a transition-aware enhancement module (TAE) and a predictor-discriminator joint modeling module (PDJM). … Averaged across 1 h, 3 h, 6 h, and 12 h prediction horizons, TAPD reduces mean absolute error (MAE) by 10.09%, 6.74%, and 10.31%on Stations A, B, and C, respectively.",
+      "url": "https://doi.org/10.4108/ew.15645",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "mdpi-buildings-16234698",
+      "title": "Enhancing Multi-Step Heat Load Forecasting for District Heating Systems Under Intermittent Regulation Using Operation-Condition Labels",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: A general multi-step forecasting framework enhanced by operation-condition labels (OCLs) is proposed, and the first six horizons, corresponding to 1–6 h ahead, are reported. … An identification method detects prolonged low-load segments and operating-mode transitions, and the resulting OCLs are incorporated into a hybrid Transformer–long short-term memory (HTLSTM) model. … For intermittent-regulation samples, predicted OCLs increase R2 from 0.769 to 0.809 and reduce MAE and RMSE from 20.983 and 34.942 kW to 19.614 and 31.798 kW, respectively.",
+      "url": "https://doi.org/10.3390/buildings16234698",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "zenodo-24502848",
+      "title": "Forecasting chaotic time series with linear reservoirs: code and data",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the record description: Code and data supporting “Forecasting chaotic time series with linear reservoirs.” … The study examines the contributions of explicit delays, linear channel dynamics and nonlinear amplitude responses to forecasting Mackey–Glass, the Lorenz x coordinate and the experimental Santa Fe laser record. … It also evaluates forecasting under added observation noise, with readouts refitted to the noise conditions.",
+      "url": "https://doi.org/10.5281/zenodo.24502848",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.30404",
+      "title": "Time Series Foundation Models on the Edge",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models (TSFMs) forecast zero-shot with accuracy exceeding that of task-specific models, and the smaller ones fit on edge devices. … We make these states persist across refreshes for every causal architecture and verify equivalence to full recomputation. … TiRex-2 is the only one of the nine configurations meeting all three requirements: it refreshes in 14 ms on the GPU and 120 ms on a Raspberry Pi 5, keeps latency, energy and peak memory constant over a million steps, and retains its accuracy on the untruncated history.",
+      "url": "https://arxiv.org/abs/2611.30404",
+      "date_display": "2026-11-23"
+    },
+    {
+      "id": "arxiv-2611.30685",
+      "title": "How Many Parameters Does Forecasting Need? A Survey and Code-Level Audit of Lightweight Long-Term Time Series Forecasting",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: This survey focuses on lightweight long-term forecasting. … It provides a taxonomy of about thirty-five models in six families, with a common notation and an architecture diagram for each core model. … It complements the literature review with an audit of sixteen official code repositories, which reproduces published parameter counts and reveals reporting gaps of up to 289 times.",
+      "url": "https://arxiv.org/abs/2611.30685",
+      "date_display": "2026-11-23"
+    },
+    {
+      "id": "arxiv-2611.30148",
+      "title": "STMemoLLM: A Spatial-Temporal Memory-Augmented LLM for Robust Traffic Forecasting",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: To address this, we propose STMemoLLM, a spatial-temporal memory-augmented LLM for robust traffic forecasting. … STMemoLLM introduces memory prototypes to compress inputs into compact summary tokens while extracting reliable dynamics from residual signals, achieving a balance between stability and variability. … Extensive experiments on eight real-world datasets show that STMemoLLM achieves state-of-the-art performance.",
+      "url": "https://arxiv.org/abs/2611.30148",
+      "date_display": "2026-11-23"
+    },
+    {
+      "id": "acm-tist-3871069",
+      "title": "From Numbers to Prompts: A Cognitive Symbolic Transition Mechanism for Lightweight Time-Series Forecasting",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, we propose the Symbolic Transition Mechanism (STM), a symbolic prompt-construction module that bridges numerical time-series data and language models through symbolic abstraction. … We evaluated STM using four frozen small language model backbones on six time-series datasets across multiple forecasting horizons. … Across these tasks, STM-SLM achieved the lowest mean NMAE of 0.540 among the evaluated methods, with statistically significant differences against four of the six baselines.",
+      "url": "https://doi.org/10.1145/3871069",
+      "date_display": "2026-11-23"
+    },
+    {
+      "id": "mdpi-energies-19235681",
+      "title": "Correlation-Path-Guided Feature Interactions and Heterogeneous Ensemble Learning for Day-Ahead Wind-Power Forecasting",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, this study proposes a feature-crossover ensemble (designated FC-NBL) that integrates explicit interaction construction with heterogeneous forecasting. … Neural basis expansion analysis with exogenous variables (N-BEATSx) and a light gradient boosting machine (LightGBM) generate complementary forecasts, combined using inverse validation root mean square error (RMSE) weights fixed before testing. … On the final 24 h test period of Wind Farm 06, FC-NBL achieves an RMSE of 1.769 MW, a mean absolute error (MAE) of 1.260 MW, and forecast accuracy (FA) of 95.448%, where FA is defined as one minus mean absolute percentage error.",
+      "url": "https://doi.org/10.3390/en19235681",
+      "date_display": "2026-11-23"
+    },
     {
       "id": "agu-2026jh001288",
       "title": "High‐Flow Forecasting With a Deep Learning‐Based Dynamic Feature Fusion Approach",
@@ -45,6 +135,33 @@
       "date_display": "2026-11-23"
     },
     {
+      "id": "arxiv-2611.29566",
+      "title": "Think Before You Forecast: Scaling Test-Time Compute for Time Series Forecasting",
+      "date": "2026-11-22",
+      "tag": "research",
+      "summary": "From the abstract: We propose Time Test Compute for Time Series (TTC4TS), an architecture-agnostic framework that improves the predictive performance of frozen forecasting models at inference time. … By increasing the number of candidates, TTC4TS scales test-time compute without retraining the forecasting backbone. … Experiments across diverse datasets and backbones demonstrate consistent gains in accuracy and calibration.",
+      "url": "https://arxiv.org/abs/2611.29566",
+      "date_display": "2026-11-22"
+    },
+    {
+      "id": "arxiv-2611.29653",
+      "title": "How Seasonal Reference Choice Changes the Apparent Gains of Chronos Models in Electricity Load Forecasting",
+      "date": "2026-11-22",
+      "tag": "research",
+      "summary": "From the abstract: We measure how much this matters for two zero-shot foundation models, Chronos-Bolt and Chronos-2, on hourly electricity load. … A week ahead, Bolt clearly beats weekly persistence in 21 of 30 cases but the validation-selected reference in only 14, and its median gain falls from 17.3% to 11.9%. … The choice of baseline therefore changes both how large the reported gain is and how sure we can be of it.",
+      "url": "https://arxiv.org/abs/2611.29653",
+      "date_display": "2026-11-22"
+    },
+    {
+      "id": "arxiv-2611.29207",
+      "title": "Deep Negative Binomial Autoregression for Sparse Spatio-Temporal Counts: Estimation and Predictive Distribution Bounds",
+      "date": "2026-11-22",
+      "tag": "research",
+      "summary": "From the abstract: We study estimation and probabilistic forecasting for sparse, overdispersed count panels using DeepNB-STAR, a negative binomial autoregression whose log-mean and log-size are outputs of a deep ReLU network of temporal and neighboring summaries of the past, fitted by maximum likelihood. … On four Japanese surveillance panels, DeepNB-STAR has a weighted interval score 0.6% to 1.0% below that of a three-member ensemble of Temporal Fusion Transformers on every panel, distinguishable from zero only on the held-out panel. … Nominal 95% prediction intervals for national totals cover only 81% to 92% of weeks: the joint predictive law, unlike the estimator, relies on conditional independence across sites.",
+      "url": "https://arxiv.org/abs/2611.29207",
+      "date_display": "2026-11-22"
+    },
+    {
       "id": "mdpi-su-182311883",
       "title": "Ensemble Forecasting and Real Options for Sustainable Supply Chain Resilience: Managing Currency Risk in Emerging Markets",
       "date": "2026-11-22",
@@ -61,6 +178,24 @@
       "summary": "From the abstract: This study investigates the deployment of Spatio-Temporal Graph Convolutional Networks (STGCNs) for real-time traffic prediction, with a primary focus on the urban network of Thessaloniki, Greece. … The deployed one-minute model supports continuous imputation and immediate prediction, while the deployed five-minute model provides operational forecasts and serves as the basis for a residual correction module that learns from systematic errors to improve accuracy.",
       "url": "https://doi.org/10.1007/978-3-032-36098-4_147",
       "date_display": "2026-11-22"
+    },
+    {
+      "id": "arxiv-2611.28567",
+      "title": "When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting",
+      "date": "2026-11-21",
+      "tag": "research",
+      "summary": "From the abstract: Related sources can improve multivariate time series forecasting when the target history is short, but their usefulness varies across source groups and historical periods. … This paper proposes Hierarchical Context Transfer (HiCT), a framework that adaptively weights source groups and their historical contexts to determine both \\emph{where} and \\emph{when} to transfer. … Experiments demonstrate competitive predictive performance across four multivariate forecasting datasets and a favorable accuracy--runtime trade-off against the evaluated baselines.",
+      "url": "https://arxiv.org/abs/2611.28567",
+      "date_display": "2026-11-21"
+    },
+    {
+      "id": "arxiv-2611.28721",
+      "title": "CLAIR: Consistent LLM Adaptation via Index-free Reprogramming",
+      "date": "2026-11-21",
+      "tag": "research",
+      "summary": "From the abstract: Time-series forecasting with pretrained large language models (LLMs) uses contextualized patch representations, raising the question of how to align them. … To address both issues, we propose CLAIR (Consistent LLM Adaptation via Index-free Reprogramming), a teacher-guided framework that combines patch-level transport alignment (PTA) and forecast-level consistency (FC). … Beyond these controls, CLAIR achieves the lowest horizon-averaged MSE on five of six long-term benchmarks and the lowest aggregate overall weighted average (OWA) on M4 among evaluated methods, with competitive few-shot performance.",
+      "url": "https://arxiv.org/abs/2611.28721",
+      "date_display": "2026-11-21"
     },
     {
       "id": "mdpi-forecasting-8060112",
