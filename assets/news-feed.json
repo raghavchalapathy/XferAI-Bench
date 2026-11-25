@@ -1,13 +1,139 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.27-review-20261124/news_feed_v3.27.json",
-    "source_sha256": "52ea9399e871cf3f380dcb217f9e7a1fdd3dbe85a1b0588b9afc9673879832ee",
-    "review": "factory/inbox/reviewer/news-feed-v3.27-review-20261124/review.json",
-    "review_sha256": "af56d1409f06405eb895652ca20693731bbbefc0134b621838a5440a49aa4600",
+    "source": "factory/inbox/reviewer/news-feed-v3.28-review-20261125/news_feed_v3.28.json",
+    "source_sha256": "ccee80993ac479eef9c249067595e5133e63b59b63df9f2f6a6321d683595e88",
+    "review": "factory/inbox/reviewer/news-feed-v3.28-review-20261125/review.json",
+    "review_sha256": "04db5efa1f9b1adf574ff457a3f93e66ec2937180b6dbb38eea7adff6cacb601",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-electronics-15235503",
+      "title": "An Interpretable Multiscale Dynamic Graph Framework for Multi-Zone Electricity Load Forecasting with Calibrated Prediction Intervals",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: To address these issues, this study develops a load forecasting framework that combines improvements in forecasting performance with model interpretation, aiming to deliver accurate point forecasts, high-quality prediction intervals, and a comprehensive examination of predictive factors. … Specifically, stable expert guidance and multiscale dynamic graph structures form the core of the point forecasting module. … Empirical results show that the proposed framework outperforms conventional models in both point and interval forecasting and reveals heterogeneity in the contributions of influencing factors across forecasting scenarios.",
+      "url": "https://doi.org/10.3390/electronics15235503",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "mdpi-hydrology-13120316",
+      "title": "Toward Improving Medium-Range Ensemble Streamflow Forecasting—Dissective Analysis of Predictive Skill for the Hydrologic Ensemble Forecast Service (HEFS)",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: To address this gap, this work proposes joint implementation of streamflow assimilation and ensemble streamflow post-processing for the HEFS and an overall integration strategy for medium-range ensemble streamflow forecasting. … For evaluation of the proposed methodology, a dissective analysis of predictive skill was carried out for 43 headwater locations in the US. … The results show that, when all ranges of observed flow are considered, hydrologic modeling, the use of NWP precipitation forecasts and their post-processing, streamflow assimilation, and streamflow post-processing contribute, on average, 6, 43, 31, and 20% to the collective predictive skill in reference to climatology, respectively, where the contribution is defined as the gain in area under the Continuous Ranked Probability Skill Score from 0 to 14 days of lead time.",
+      "url": "https://doi.org/10.3390/hydrology13120316",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "zenodo-24531763",
+      "title": "TRACE-PFNet: Multi-System Electricity Demand Forecasting Source Code and Reproducibility Benchmark",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the record description: This repository provides Python source code, Google Colab notebooks, aggregate experimental results, data dictionaries, and reproducibility materials developed for probabilistic day-ahead electricity demand forecasting across five electricity systems: Türkiye, Germany–Luxembourg, France, Spain, and Poland. … The research investigates machine learning and deep learning architectures, predictive uncertainty, cross-system generalization, temporal data availability constraints, and adaptive retraining strategies. … The benchmark includes 15 experimental configurations and 654,120 evaluated hourly predictions, supporting comparative assessment of forecasting accuracy, uncertainty, and retraining frequency.",
+      "url": "https://doi.org/10.5281/zenodo.24531763",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.31970",
+      "title": "Predict Backbone, Graft Dynamics: A Decoupled Paradigm for Time Series Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: We propose Predict Backbone, Graft Dynamics, a decoupled forecasting paradigm that separates stable structural prediction from grounded dynamic restoration. … We instantiate it as GRAFT, where a base forecaster predicts the reliable trajectory backbone, and a dedicated grafting path restores historically recurrent dynamics through retrieval-based evidence, phase-aware release, channel-wise control, and restoration-cooperative optimization. … Across the full evaluation grid of seven benchmarks, two metrics, four horizons, and six backbones, GRAFT improves over the corresponding backbone in 87% of all comparisons, with average MSE/MAE reductions of 4.6%/3.9%.",
+      "url": "https://arxiv.org/abs/2611.31970",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.31730",
+      "title": "Tokenization and Architecture Jointly Allocate Component Roles in Time Series Transformers",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: Time series transformers have achieved strong forecasting performance, yet it remains unclear which of their components, attention or the feed-forward network (FFN), constructs temporal features, and how tokenization such as patching changes this. … We propose a temporal probing framework that uses 15 token-level diagnostic tasks to measure feature construction as the gain in linear decodability of temporal properties from one sub-layer to the next (a matched MLP probe already saturates at the embedding). … Applied to 5 supervised models trained on 8 long-term forecasting benchmarks, it finds that the constructing component is not fixed but allocated by the interaction of tokenization and architecture.",
+      "url": "https://arxiv.org/abs/2611.31730",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.31905",
+      "title": "OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: Time series forecasting (TSF) models suffer from a critical rigidity: the inability to handle Multiple Input and Output Lengths (MIOL) within a single architecture. … We propose OrangeTree, a linear and tree-based architecture that decouples model parameters from sequence lengths. … Experiments on six benchmarks confirm OrangeTree achieves the SOTA performance.",
+      "url": "https://arxiv.org/abs/2611.31905",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.31921",
+      "title": "Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models (TSFMs) have attracted increasing attention in cross-domain forecasting. … To capture such cross-domain commonalities, we propose Time Series Foundation Units (TFUs) as reusable building blocks discovered from multi-scale temporal segments, each characterizing a recurring local dynamic pattern shared across domains. … Experiments on seven public datasets show that UniTFU substantially outperforms existing TSFMs in cross-domain forecasting and can efficiently adapt to target-domain dynamics by updating its reusable components with limited target data.",
+      "url": "https://arxiv.org/abs/2611.31921",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.31780",
+      "title": "VISOR: A Vision-Language Selector for Multimodal Time-Series Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, we propose the VIsion-language SelectOR (VISOR), a multimodal TS forecasting framework that selects one plausible future instead of averaging across candidates, leveraging the alignment capabilities of vision-language models (VLMs) to select the most suitable candidate based on textual information. … VISOR consists of two components: 1) a text-free stochastic predictor that samples diverse candidate futures, and 2) a VLM selector that reads the candidates as a single chart image and selects one based on the text. … Across three benchmarks covering ten datasets, VISOR achieves the best average ranking in both point and volatility errors compared with TSFMs and multimodal TS forecasting models.",
+      "url": "https://arxiv.org/abs/2611.31780",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "mdpi-applsci-162311664",
+      "title": "Physics-Guided Multiscale Adaptation of a Time-Series Foundation Model for Interpretable Wind Speed Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: Time-series foundation models offer a starting point for wind-speed forecasting, but their adaptation to multivariate wind data requires evidence under defined evaluation conditions. … This study integrates multivariate variational mode decomposition (MVMD), wavelet transform (WT), comprehensive relative importance analysis (CRIA), and TimeMoE adaptation with a modified leave-one-feature-out (MLOFO) explanation procedure. … Under these short windows and a matched optimization budget, the combined representation did not outperform the original-input control, and component-wise gains were not isolated; the power conversion is illustrative only.",
+      "url": "https://doi.org/10.3390/app162311664",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "plosone-pone-0363541",
+      "title": "Bayesian generative modeling for heterogeneous wastewater data applied to COVID-19 forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: We present and evaluate a semi-mechanistic wastewater-informed forecasting model. … The model forecasts COVID-19 hospital admissions at the state and territorial levels in the United States, based on incident hospital admissions data and, optionally, SARS-CoV-2 wastewater concentration data from multiple wastewater sampling sites. … While the models performed similarly with and without the wastewater signal included, there was substantial heterogeneity for individual locations and dates where wastewater data meaningfully improved or degraded the model’s forecast performance.",
+      "url": "https://doi.org/10.1371/journal.pone.0363541",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "mdpi-ijgi-15120529",
+      "title": "Can LLMs Read the Streets? POI Foot Traffic Forecasting Across Various Paradigms",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: In this work, we investigate whether LLMs can predict next-week point-of-interest (POI) traffic flow directly from historical mobility data under multiple learning settings, including zero-shot prompting, feature-augmented prompting, and in-context learning. … We benchmark LLM-based forecasts against classical statistical approaches and neural network baselines to evaluate their effectiveness. … Experimental results demonstrate that LLMs achieve competitive performance in zero-shot settings, which indicates their ability to capture meaningful temporal mobility patterns directly from historical visit sequences without task-specific training.",
+      "url": "https://doi.org/10.3390/ijgi15120529",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "researchsquare-rs-11331877-v1",
+      "title": "A Hybrid Machine Learning and Neural Network based Framework for Inventory Demand Forecasting",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a hybrid forecasting framework that combines a Convolutional Neural Network (CNN) for automatic feature extraction with XGBoost regression for demand prediction. … The framework is evaluated on a publicly available retail sales dataset and compared with Linear Regression, ARIMA, Random Forest, XGBoost, Multilayer Perceptron (MLP) and Long Short-Term Memory (LSTM) models. … The CNN–XGBoost model tracks actual demand more closely than the individual baseline models, while Linear Regression, Random Forest and XGBoost achieve the lowest prediction latency and LSTM the highest, highlighting the trade-off between model complexity and real-time responsiveness.",
+      "url": "https://www.researchsquare.com/article/rs-11331877/v1",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "agrociencia-v61i1-3688",
+      "title": "WEATHER FORECASTING USING A ONE-DIMENSIONAL CONVOLUTIONAL NEURAL NETWORK WITH ATTENTION-BASED GATED RECURRENT UNIT AND ADAPTIVE WILD HORSE ALGORITHM OPTIMIZATION",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: This study presents an optimized deep learning (DL) model based on a one-dimensional convolutional neural network (1D-CNN) with an attention-based gated recurrent unit (GRU) for weather forecasting. … The model was evaluated using the Jena climate dataset, and its predictive performance was compared with that of CNN, GRU, and bidirectional gated recurrent unit (Bi-GRU) models using root mean squared error (RMSE), mean absolute error (MAE), and the coefficient of determination (R²). … The proposed 1D-CNN with attention GRU-AWHA achieved an MAE of 0.5 and an R2 of 0.982 and showed better predictive performance than the compared models.",
+      "url": "https://doi.org/10.47163/agrociencia.v61i1.3688",
+      "date_display": "2026-11-24"
+    },
+    {
+      "id": "wiley-joc-70680",
+      "title": "Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: This study challenges the ‘one‐model‐fits‐all’ paradigm in the context of extreme hot‐day forecasting across 48 meteorological stations in Vietnam using 41 years of historical data (1981–2021). … By benchmarking five advanced predictive architectures (XGBoost, LSTM, TCN, NHiTS and TFT) driven by local meteorology and large‐scale climate indices, we demonstrate that no single model is statistically superior across all regions. … Consequently, we propose a forecasting framework that integrates three complementary components: (1) adaptive station‐wise model selection, (2) baseline uncertainty quantification via split conformal prediction targeting 90% nominal coverage, and (3) explainable artificial intelligence (SHAP and fANOVA) for climate‐driver attribution and hyperparameter sensitivity analysis.",
+      "url": "https://doi.org/10.1002/joc.70680",
+      "date_display": "2026-11-24"
+    },
     {
       "id": "researchsquare-rs-11438610-v1",
       "title": "FSHLNet: Frequency-Separated Dual-Hypergraph Learning for Long-Term Time Series Forecasting",
@@ -52,6 +178,24 @@
       "summary": "From the record description: Code and data supporting “Forecasting chaotic time series with linear reservoirs.” … The study examines the contributions of explicit delays, linear channel dynamics and nonlinear amplitude responses to forecasting Mackey–Glass, the Lorenz x coordinate and the experimental Santa Fe laser record. … It also evaluates forecasting under added observation noise, with readouts refitted to the noise conditions.",
       "url": "https://doi.org/10.5281/zenodo.24502848",
       "date_display": "2026-11-24"
+    },
+    {
+      "id": "arxiv-2611.31575",
+      "title": "Latent Channel Completion for Forecasting in Sensor Networks with Failed Detectors",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: Monitoring networks for traffic and utility infrastructure lose sensors routinely, and forecasting models that couple sensors together to gain accuracy also inherit an exposure to those losses. … We introduce Latent Channel Completion, a channel-axis joint embedding predictive objective that reconstructs missing sensors' latent representations rather than their values, since a coupling operator consumes embeddings and never sees raw readings. … Against cross-channel ridge imputation drawing on the same surviving sensors, completing the latent lowers error by a further 13.9% and 28.6%, and on complete inputs, the method matches its backbone.",
+      "url": "https://arxiv.org/abs/2611.31575",
+      "date_display": "2026-11-23"
+    },
+    {
+      "id": "arxiv-2611.31619",
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "date": "2026-11-23",
+      "tag": "research",
+      "summary": "From the abstract: A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. … We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. … Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit.",
+      "url": "https://arxiv.org/abs/2611.31619",
+      "date_display": "2026-11-23"
     },
     {
       "id": "arxiv-2611.30404",
