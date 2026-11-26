@@ -1,13 +1,139 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.28-review-20261125/news_feed_v3.28.json",
-    "source_sha256": "ccee80993ac479eef9c249067595e5133e63b59b63df9f2f6a6321d683595e88",
-    "review": "factory/inbox/reviewer/news-feed-v3.28-review-20261125/review.json",
-    "review_sha256": "04db5efa1f9b1adf574ff457a3f93e66ec2937180b6dbb38eea7adff6cacb601",
+    "source": "factory/inbox/reviewer/news-feed-v3.29-review-20261126/news_feed_v3.29.1.json",
+    "source_sha256": "e18f3585cc3e2cee8a40a8e5d88c2210ed61079ba2b875f2e5457442e356d7a4",
+    "review": "factory/inbox/reviewer/news-feed-v3.29-review-20261126/review.json",
+    "review_sha256": "df0a8aabc1bc6a1098354625747f4dbbaf0559fc61e923e1c576d77ec7ed9768",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-processes-14233817",
+      "title": "Short-Term Load Forecasting Under Extreme Temperatures Based on Transformer–TCN and BiGRU Residual Correction",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: To address the intensified power load fluctuations and the degraded accuracy of conventional short-term load forecasting (STLF) models under extreme heat and extreme cold conditions, this paper proposes a two-stage STLF method that integrates XGBoost–RF feature selection, Transformer–TCN base forecasting, and BiGRU residual correction. … On this basis, a bidirectional gated recurrent unit (BiGRU) is introduced to model the historical forecasting residuals of the base model in a rolling manner, and the final forecasts are obtained through direct error correction. … The results show that, on the independent 2023 test set, the mean absolute error (MAE) of the proposed model is reduced by approximately 21.7% compared with the Transformer–TCN base model, and by approximately 62.6% and 42.8% under extreme heat and extreme cold scenarios, respectively, indicating that the residual correction mechanism can effectively improve forecasting performance under extreme temperatures.",
+      "url": "https://doi.org/10.3390/pr14233817",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "irjmt-2668",
+      "title": "Dynamic Fusion of Graph-Based Spatial and State-Space Temporal Features for Multi-Horizon Traffic Speed Forecasting",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes GMDF-Net (Graph-Mamba Dynamic Fusion Network), a multi-horizon forecasting architecture that integrates complementary spatial and temporal representations. … GMDF-Net combines an adaptive-graph spatial branch, which uses a fixed road-distance graph and a learned adaptive adjacency matrix, with a Mamba-inspired selective state-space temporal branch. … The model was evaluated on PeMSD7(M), comprising 228 sensors and five-minute traffic-speed observations, using a 12-step input window and forecast horizons of 15, 30 and 60 minutes.",
+      "url": "https://doi.org/10.54392/irjmt2668",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "frontiers-frai-2026-1894467",
+      "title": "Hybrid streaming LSTM and transformer XL model for real-time urban traffic congestion prediction",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: In this study, we propose a hybrid streaming LSTM-transformer XL model combining LSTM’S strength in capturing short-term patterns with the long-range contextual interpretation of transformer XL, tailored for streaming inference of large-scale spatio-temporal data for sensor-level continuous forecasting. … Our experiments were carried out on benchmark datasets METR-LA and PEMS-BAY. … For a six-step (30-min) horizon, the reported denormalized results are MAE/RMSE = 4.32/7.91 mph for METR-LA and 2.40/4.39 mph for PEMS-BAY.",
+      "url": "https://doi.org/10.3389/frai.2026.1894467",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "researchsquare-rs-11653970-v1",
+      "title": "EpiST-Former: A Meteorological Gated Attention Framework for Multi- Horizon Dengue Outbreak Forecasting and Resource Allocation Support in Bangladesh",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study presents EpiST-Former, a hybrid deep learning framework that combines Bidirectional Gated Recurrent Unit (BiGRU) encoding, a Meteorological Gated Attention (MGA) mechanism, and multi-head self-attention for seven-day-ahead dengue hospital admission forecasting across eleven selected districts of Bangladesh. … EpiST-Former achieved an MAE of 4.1718, an RMSE of 11.2358, and a raw-scale R² of 0.6194. … Although these results were slightly better than those of the evaluated rolling persistence baseline in terms of MAE, RMSE, and raw-scale R², the persistence baseline achieved a lower sMAPE.",
+      "url": "https://www.researchsquare.com/article/rs-11653970/v1",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "zenodo-24560029",
+      "title": "Year-ahead atmospheric CO2 forecasting with time-series foundation models: cross-station calibration of predictive uncertainty (code and derived data)",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the record description: Software, archived study inputs and derived supplementary data for a benchmark of year-ahead atmospheric CO2 forecasting with time-series foundation models (Chronos-2, TimesFM 2.5, Sundial) and cross-station interval calibration across 28 ICOS stations. … Includes analysis code, frozen protocol configurations, source-object provenance and archived evaluation outputs.",
+      "url": "https://doi.org/10.5281/zenodo.24560029",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "zenodo-24564703",
+      "title": "Code and forecasts for: Time-series foundation models for monthly lake water-quality forecasting",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the record description: Code, configurations, train/test splits, all forecasts (point forecasts, quantiles and sample paths), run logs, tables and figures for the benchmark of time-series foundation models (Chronos-2, Lag-Llama and others) against statistical, machine learning and deep learning methods for monthly water-quality forecasting in Lakes Biwa and Kasumigaura, Japan (five forecast origins, 2019-2023).",
+      "url": "https://doi.org/10.5281/zenodo.24564703",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.34206",
+      "title": "Text-Conditioned Low-Rank Adaptation of Time-Series Foundation Models for Multimodal Forecasting",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: We propose Context-to-LoRA for Time Series (C2LoRA-TS), which encodes text and generates temporary Low-Rank Adaptation (LoRA) updates for selected weight matrices of a frozen TSFM. … Evaluated on Time-MMD across nine domains and three TSFM architectures, C2LoRA-TS achieves lower aggregate forecasting error than the frozen-TSFM and Static LoRA baselines for every architecture and seed. … These results support text-conditioned parameter generation as a viable strategy for multimodal forecasting with frozen TSFMs.",
+      "url": "https://arxiv.org/abs/2611.34206",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.33732",
+      "title": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: We introduce an operational definition of covariate novelty and use it to construct CovNovBench, a benchmark of 88,476 evaluation series generated or filtered from four simulator-based and real-world datasets. … We evaluate six covariate-aware TSFMs zero-shot using point and directional accuracy metrics. … No model is consistently reliable in our benchmark: point error almost always increases under covariate novelty, directional performance changes non-uniformly, and the best observed model varies across datasets and metrics.",
+      "url": "https://arxiv.org/abs/2611.33732",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.33645",
+      "title": "Pretraining for Forecasting in Relational Databases",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: We introduce Query-Conditioned Relational pretraining (QCRP), a self-supervised framework that enables a standard RDL backbone to act as a universal forecaster across a database. … QCRP generates diverse forecasting objectives using a structured temporal query grammar and interleaves them through a shared conditional predictor. … Furthermore, a single unified QCRP model checkpoint is competitive with isolated, entity-specific specialists.",
+      "url": "https://arxiv.org/abs/2611.33645",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.34049",
+      "title": "Decentralized Clustered Federated Learning for Cellular Traffic Forecasting over LEO Constellations",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: Low Earth Orbit (LEO) satellite constellations are positioned to act as orbital edge-compute nodes in emerging 6G non-terrestrial networks, supporting forecasting and control tasks for ground cellular infrastructure. … In this work, we extend Decentralized Federated Clustering (DFCA) to the LEO setting and apply it to cellular internet-traffic forecasting on the Telecom Italia Milan+Trentino dataset. … The results indicate that clustered specialization yields measurable gains under the structural heterogeneity inherent to realistic cellular-over-LEO scenarios.",
+      "url": "https://arxiv.org/abs/2611.34049",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.34687",
+      "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a generalized dynamic graph learning framework using traffic detectors and evacuation data from 12 historical hurricanes. … Leveraging the dynamic nature of transportation network, we develop a Graph Convolutional Long Short-Term Memory (GCN-LSTM) model that predicts evacuation traffic up to 6 hours in advance. … For an unseen hurricane (Milton, 2024), the model shows strong generalizability, achieving an RMSE of 280.6 and R2 of 0.96 for 1-hour prediction, and an RMSE of 459.8 and R2 of 0.89 for overall 6-hours prediction.",
+      "url": "https://arxiv.org/abs/2611.34687",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.34296",
+      "title": "LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: Here we present LatENSO v1.0, a machine-learning forecast system for the El Niño-Southern Oscillation (ENSO) built around a learned, 32-dimensional state of the tropical Pacific. … Two seasonal operators use this state. … Over lead times of 1-18 months, XRO-lat reaches an anomaly correlation coefficient (ACC) of 0.673, the highest of all tropical-Pacific-only (in-domain) systems and statistically indistinguishable from XRO and DESN with their eight remote-basin indices (0.685 and 0.667).",
+      "url": "https://arxiv.org/abs/2611.34296",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "medrxiv-2026.11.24.26368762",
+      "title": "Are time series foundation models the new frontier for operational epidemic forecasting?",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: Here, we prospectively evaluate six state-of-the-art TSFMs (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, and TimesFM) for real-time short-term epidemic forecasting, providing each model with recent surveillance data. … Our results show that TSFMs' performance is highly heterogeneous across diseases, locations, epidemic phases, and seasons. … Although the best-performing TSFMs achieve performance comparable to the multi-model ensemble in some forecasting instances, none does so consistently across diseases, locations, forecasting rounds, and evaluation metrics.",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368762v1",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "researchsquare-rs-11861253-v1",
+      "title": "The illusion of predictability in carbon price forecasting and look-ahead bias",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: Machine learning studies report large gains in forecasting EU Allowance (EUA) prices, but their designs rarely rule out leakage of future data. … Every predictor is observable at the forecast origin, hyperparameters are fixed on 2018 to 2021 data, and models are refitted monthly with a purge between training targets and the origin. … No model beats a random walk at any horizon; Clark and West tests, Holm-adjusted Diebold and Mariano tests and the model confidence set agree.",
+      "url": "https://www.researchsquare.com/article/rs-11861253/v1",
+      "date_display": "2026-11-25"
+    },
     {
       "id": "mdpi-electronics-15235503",
       "title": "An Interpretable Multiscale Dynamic Graph Framework for Multi-Zone Electricity Load Forecasting with Calibrated Prediction Intervals",
@@ -34,6 +160,15 @@
       "summary": "From the record description: This repository provides Python source code, Google Colab notebooks, aggregate experimental results, data dictionaries, and reproducibility materials developed for probabilistic day-ahead electricity demand forecasting across five electricity systems: Türkiye, Germany–Luxembourg, France, Spain, and Poland. … The research investigates machine learning and deep learning architectures, predictive uncertainty, cross-system generalization, temporal data availability constraints, and adaptive retraining strategies. … The benchmark includes 15 experimental configurations and 654,120 evaluated hourly predictions, supporting comparative assessment of forecasting accuracy, uncertainty, and retraining frequency.",
       "url": "https://doi.org/10.5281/zenodo.24531763",
       "date_display": "2026-11-25"
+    },
+    {
+      "id": "arxiv-2611.33332",
+      "title": "Online Prediction System for Proactive Autoscaling",
+      "date": "2026-11-24",
+      "tag": "research",
+      "summary": "From the abstract: We present an online learning system for short-term time series forecasting that enables proactive autoscaling in large-scale distributed systems. … The system employs a two-stage architecture: a seasonality decomposition stage followed by a residual correction stage using lightweight linear models with engineered features. … Deployed across many heterogeneous services, the system processes over 900K predictions per hour; in an offline evaluation on production traffic, its STL-based configuration reduces prediction error (MAPE) by 18.6\\% relative to the previous production model.",
+      "url": "https://arxiv.org/abs/2611.33332",
+      "date_display": "2026-11-24"
     },
     {
       "id": "arxiv-2611.31970",
