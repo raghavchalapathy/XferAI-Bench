@@ -1,13 +1,85 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.29-review-20261126/news_feed_v3.29.1.json",
-    "source_sha256": "e18f3585cc3e2cee8a40a8e5d88c2210ed61079ba2b875f2e5457442e356d7a4",
-    "review": "factory/inbox/reviewer/news-feed-v3.29-review-20261126/review.json",
-    "review_sha256": "df0a8aabc1bc6a1098354625747f4dbbaf0559fc61e923e1c576d77ec7ed9768",
+    "source": "factory/inbox/reviewer/news-feed-v3.30-review-20261127/news_feed_v3.30.json",
+    "source_sha256": "30bf21049d476ec6490f89fc0fe31123c5bb30a2bd9fa314016afa97a8fe8161",
+    "review": "factory/inbox/reviewer/news-feed-v3.30-review-20261127/review.json",
+    "review_sha256": "7da980b18d753165dd51529f95d767d09516d9523204dc8177cd3708067ed8b1",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-processes-14233833",
+      "title": "Physically Consistent, Regime-Aware Forecasting of Net Active and Reactive Power for PV–Battery Microgrids",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: Forecasts at the grid connection of a photovoltaic (PV)–battery site must respect physical laws and control logic that PV-only forecasters ignore. … Online regime-aware conformal calibration keeps coverage within 0.04 of nominal in its calibration cells, but coverage falls to 0.62–0.75 when a hold ends. … Physical consistency thus comes at a modest cost in point accuracy.",
+      "url": "https://doi.org/10.3390/pr14233833",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "researchsquare-rs-11572606-v1",
+      "title": "Photovoltaic power forecasting using Bayesian optimized hybrid decomposition and a convolutional Transformer",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: We combine weighted similar-day selection, Bayesian optimized signal decomposition and a convolutional neural network–Transformer forecasting model. … Bayesian optimization tunes variational mode decomposition, while multiscale permutation entropy identifies complex components for further processing by complete ensemble empirical mode decomposition with adaptive noise. … Evaluation uses the SOLETE photovoltaic dataset from Denmark, with 15-minute sampling and a target period of 24–30 June 2019.",
+      "url": "https://www.researchsquare.com/article/rs-11572606/v1",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "mjbd-2958-6453-1090",
+      "title": "Cross-City AQI Forecasting Under Distribution Shift: Leakage-Free Leave-One-City-Out Evaluation with Residual LSTM",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: This study uses a Leave-One-City-Out (LOCO) evaluation method to develop a deep learning-based temporal learning model with Residual Long Short-Term Memory (LSTM) network for predicting cross-city AQI. … Multi-horizon forecasting performance from 1-hour to 6-hours ahead is also evaluated. … All preprocessing and normalization are conducted solely on training cities to maintain methodological rigor by avoiding data leakage during cross-city evaluation.",
+      "url": "https://doi.org/10.68212/2958-6453.1090",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "protocolsio-r3l25mjy3l1y-v1",
+      "title": "Do pretrained time-series models forecast African disease surveillance data better than simple methods? Protocol for a pre-specified benchmark with a post-release hold-out v1",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: Pretrained (foundation) time-series models are promoted as ready-to-use forecasters, but they have rarely been tested on African disease surveillance data, which are sparse, irregular and often revised. … This protocol fixes, in advance, a benchmark that compares pretrained models used without any tuning against simple statistical methods on 274 eligible surveillance series from across Africa (cholera, Lassa fever, measles, meningitis and mpox). … The main test uses only observations dated after the models were released, so the models cannot have seen them.",
+      "url": "https://doi.org/10.17504/protocols.io.r3l25mjy3l1y/v1",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "jcsc-s0218126626503378",
+      "title": "Solar Power Forecasting Framework Using a Unified Deep Learning Ensemble With Hybrid Mammalian Swarm Optimization",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: In order to overcome these constraints, this paper introduces a novel solar forecasting system using a Unified Efficient Residual-Dense Convolutional Ensemble (UnEff-ReDCoNet) model, with a new Hybrid Aquatic-Primate Mammalian Swarm Optimizer (HAPMSO) to perform an excellent feature selection. … The UnEff-ReDCo Net is composed of EfficientNet-B0/B1, ResNet-50V2, DenseNet-201, and VGG-19 to obtain multi-scale and hierarchical features of solar power. … The experimental analyses performed on two publicly available solar datasets indicate that the proposed framework outperforms state-of-the-art DL models in terms of MAE, MSE, RMSE, MAPE, and R 2 , indicating that it is robust, efficient, and can generalize to the application of solar power prediction.",
+      "url": "https://doi.org/10.1142/s0218126626503378",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "adsaa-s2424922x26500130",
+      "title": "Interpretable Port Container Throughput Forecasting Using a Hybrid LSTM Framework with Macroeconomic Integration",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study constructed a multivariate long short-term memory network model that integrates a correlation-based screening framework and gated attention mechanism. … Embedding a dual attention layer in the LSTM architecture to dynamically capture the asymmetric impact of different historical moments and economic variables on throughput. … The experiment shows that the average absolute percentage error of the model in out-of-sample prediction from 2022 to 2024 is significantly reduced to 11.4%, and the prediction accuracy is improved to 89%, which is significantly better than the uni-variate LSTM and ARIMA benchmark models.",
+      "url": "https://doi.org/10.1142/s2424922x26500130",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "zenodo-24564195",
+      "title": "EpiVaR: code and data for \"Risk-Based Forecasting in Epidemics: The EpiVaR Framework\"",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the record description: EpiVaR (Epidemiological Value at Risk) and PIC (Predicted Infection Ceiling) adapt the Value-at-Risk and RiskMetrics methods of financial risk management to epidemic time series. … The framework gives a probabilistic upper bound on future infection counts from a rolling mean, a rolling standard deviation and a volatility persistence parameter estimated by gradient descent. … The analysis covers daily COVID-19 cases and weekly Mpox cases.",
+      "url": "https://doi.org/10.5281/zenodo.24564195",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "zenodo-24562772",
+      "title": "Do exp-minus-log (EML) trees help forecast hourly PM2.5? A leakage-aware benchmark in Hanoi",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the record description: We test whether shallow, real-valued EML trees help to forecast hourly PM2.5 in Hanoi, Vietnam (2022–2025). … Every predictor is time-stamped at or before the forecast origin, and a documented quality control removes provider artefacts; because part of the series was interpolated between 3-hourly grid points after the fact, we also score forecasts issued only at grid-aligned origins. … We found no robust evidence, across seeds, periods and controls, that shallow, real-valued EML trees improve on ridge regression or tree ensembles for this series, and contemporaneous covariates, provider interpolation and missing baselines can dominate benchmark conclusions.",
+      "url": "https://doi.org/10.5281/zenodo.24562772",
+      "date_display": "2026-11-26"
+    },
     {
       "id": "mdpi-processes-14233817",
       "title": "Short-Term Load Forecasting Under Extreme Temperatures Based on Transformer–TCN and BiGRU Residual Correction",
@@ -160,6 +232,15 @@
       "summary": "From the record description: This repository provides Python source code, Google Colab notebooks, aggregate experimental results, data dictionaries, and reproducibility materials developed for probabilistic day-ahead electricity demand forecasting across five electricity systems: Türkiye, Germany–Luxembourg, France, Spain, and Poland. … The research investigates machine learning and deep learning architectures, predictive uncertainty, cross-system generalization, temporal data availability constraints, and adaptive retraining strategies. … The benchmark includes 15 experimental configurations and 654,120 evaluated hourly predictions, supporting comparative assessment of forecasting accuracy, uncertainty, and retraining frequency.",
       "url": "https://doi.org/10.5281/zenodo.24531763",
       "date_display": "2026-11-25"
+    },
+    {
+      "id": "hf-cisco-ai-cisco-time-series-model-1.5",
+      "title": "Cisco Time Series Model 1.5 (Hugging Face model page)",
+      "date": "2026-11-24",
+      "tag": "industry",
+      "summary": "From the model card: CTSM 1.5 builds on the CTSM 1.0 model, keeping its multiresolution context design, and with an increased focus on seasonality. … Longer context combines up to 4,096 observations at the original cadence and up to 512 coarse means. … Each query outputs 15 quantiles for 32 future steps, giving 128 steps per decoder pass.",
+      "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.5",
+      "date_display": "Repo created 2026-11-24 (UTC)"
     },
     {
       "id": "arxiv-2611.33332",
