@@ -1,13 +1,229 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.30-review-20261127/news_feed_v3.30.json",
-    "source_sha256": "30bf21049d476ec6490f89fc0fe31123c5bb30a2bd9fa314016afa97a8fe8161",
-    "review": "factory/inbox/reviewer/news-feed-v3.30-review-20261127/review.json",
-    "review_sha256": "7da980b18d753165dd51529f95d767d09516d9523204dc8177cd3708067ed8b1",
+    "source": "factory/inbox/reviewer/news-feed-v3.31-review-20261130/news_feed_v3.31.1.json",
+    "source_sha256": "9346fbba13136d88af0e2118028d298c7246231cc2d00df756be32e628031cf7",
+    "review": "factory/inbox/reviewer/news-feed-v3.31-review-20261130-nf2/review.json",
+    "review_sha256": "5a666359f5cf454521c589af088177086c9b222a32c56ec1fd3c8930861c4091",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11714975-v1",
+      "title": "A Hybrid Percentile Based Recurrent Neural Network with Laplace Activation for Non- Linear Time Series Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a percentile artificial neural network (P-ANN) whose five hidden neurons aggregate weighted inputs through their 5th, 25th, 50th, 75th and 95th percentiles and use a Laplace-type activation function. … A feedback link inspired by simple exponential smoothing combines the network output with past observations. … P-ANN achieved the best average rank on both clean and contaminated series and remained stable under contamination, whereas the errors of most benchmark models increased sharply.",
+      "url": "https://www.researchsquare.com/article/rs-11714975/v1",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "researchsquare-rs-11857100-v1",
+      "title": "How Predictable Is Coastal Sea Level? A Leakage-Controlled Evaluation of Wavelet-Based Forecasting Along Canada’s Pacific Coast",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study evaluates the predictability of monthly sea-level anomalies at ten tide gauges along the British Columbia coast using six machine-learning models, four benchmarks, and predictors representing El Niño, North Pacific climate variability, and upstream conditions. … A controlled leakage audit compared whole-record wavelet decomposition with a strictly causal, stepwise implementation, while synthetic experiments examined the dependence of artificial skill on underlying signal predictability. … Whole-record decomposition inflated one-month-ahead R² by 0.37–0.89 across the six models, whereas causal decomposition provided no improvement over models without decomposition.",
+      "url": "https://www.researchsquare.com/article/rs-11857100/v1",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "researchsquare-rs-11393303-v1",
+      "title": "Meteorological Drought Forecasting Using Bayesian Self Attention Bidirectional Long Short Term Memory Models Based on SPI and SPEI in Mount Edgecombe South Africa",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study investigates a self-attention bidirectional long short-term memory network with Monte Carlo dropout, termed Bayesian SA-BiLSTM, for forecasting the SPI and SPEI at Mount Edgecombe, South Africa. … The proposed framework was compared with ARIMA, LSTM, BiLSTM and Attention-LSTM using a common chronological training-testing procedure. … Hyperparameters were selected through Bayesian optimisation restricted to the training and validation periods, while Monte Carlo dropout was used to estimate predictive uncertainty.",
+      "url": "https://www.researchsquare.com/article/rs-11393303/v1",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "spie-12-3134262",
+      "title": "Physics-guided machine learning and numerical weather prediction downscaling for day-ahead photovoltaic power forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: Accurate day-ahead photovoltaic power forecasting is essential for secure grid dispatch under high renewable penetration, but station-level outputs are highly sensitive to solar geometry, local meteorology, seasonal regimes, and Numerical Weather Prediction (NWP) uncertainty. … Historical power, meteorological observations, NWP inputs, and corrected weather-power records are reorganized into a unified evidence chain. … The verified results show that the NWP-enhanced and downscaling-enhanced routes substantially improve forecasting accuracy.",
+      "url": "https://doi.org/10.1117/12.3134262",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "spie-12-3133402",
+      "title": "Multimodel collaborative day-ahead forecasting of photovoltaic power",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: Given that photovoltaic power generation is driven by both seasonal trends and short-term meteorological fluctuations, this study establishes a day-ahead forecasting system that integrates deep temporal feature extraction with collaborative optimization of heterogeneous models. … To further mitigate prediction errors caused by uncertainties such as sudden changes in cloud cover, this study proposed a comprehensive hybrid model integrating Support Vector Machines (SVMs), Gradient Boosting Decision Trees, and LSTMs, with sub-model weights optimized via cross-validation.",
+      "url": "https://doi.org/10.1117/12.3133402",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "spie-12-3134026",
+      "title": "Random charging load forecasting based on Monte Carlo and VMD-Attention-LSTM",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, a prediction model combining variational mode decomposition ( VMD ), attention mechanism and long short-term memory network ( LSTM ) is proposed to deal with the random and non-stationary characteristics of electric vehicle charging load. … At the same time, combined with Monte Carlo simulation, random behavior samples are generated as input constraints.",
+      "url": "https://doi.org/10.1117/12.3134026",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "mdpi-sustainability-182312227",
+      "title": "An Integrated Framework for Latent Demand Forecasting and Supply–Demand Imbalance Diagnosis in Public EV Charging Networks Under Dynamic Supply Constraints",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study develops an integrated station-hour framework for Dynamic Effective Capacity (DEC), latent-demand quantile forecasting, and supply–demand imbalance diagnosis. … A quantile multilayer perceptron with a CensQR-form quantile loss incorporates empirical capacity boundaries and historical service-process information to estimate latent-demand quantiles. … A 180-day discrete-event simulation of 30 stations and 335 connectors evaluates the framework.",
+      "url": "https://doi.org/10.3390/su182312227",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "mcm-kpnu-2026-30-17-29",
+      "title": "A Generative Modelling Framework for Adaptive Building Energy Forecasting Using Timegan Data Augmentation and Microservices Architecture",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: The effective deployment of generative neural networks for building energy forecasting remains constrained by two persistent challenges: the limited availability of high-quality temporal training data and the computational latency of real-time inference. … This paper addresses these gaps by proposing an integrated framework that combines TimeGAN-based synthetic data augmentation with a containerised microservices architecture for adaptive energy forecasting.",
+      "url": "https://doi.org/10.32626/2308-5916.2026-30.17-29",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "cauchy-v11i2-44480",
+      "title": "Spatio-Temporal Forecasting and Continuous Spatial Reconstruction of Fire Radiative Power Using Sequential GSTARX-IDW and Ordinary Kriging",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study presents a sequential hybrid spatio-temporal forecasting framework combining the Generalized Space-Time Autoregressive with Exogenous Variables (GSTARX-IDW) model and Ordinary Kriging (OK) to model and map weekly Fire Radiative Power (FRP) dynamics in West Kalimantan from January 2021 to October 2025. … To overcome the limitation of discrete point forecasts at grid centroids, Ordinary Kriging was applied directly to the k-step ahead GSTARX-IDW point forecasts, successfully reconstructing continuous spatial risk surfaces for October 2025.",
+      "url": "https://doi.org/10.18860/cauchy.v11i2.44480",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "frontiers-frai-2026-1983254",
+      "title": "Regime-informed hybrid statistical-learning models for exchange-rate volatility forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study investigates the forecasting performance of hybrid econometric-deep learning models for selected South African exchange rates. … Two hybrid models, ARS-GARCH-LSTM and EGARCH-LSTM-SRVP, are evaluated against four benchmark models: GARCH(1,1), GJR-GARCH(1,1), EGARCH(1,1) and a standalone long short-term memory (LSTM) network. … However, the empirical results indicate that neither hybrid model consistently outperforms the benchmark models across the three currency pairs.",
+      "url": "https://doi.org/10.3389/frai.2026.1983254",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "hf-tafsut-fm-tafsut-gift",
+      "title": "Tafsut-GIFT (Hugging Face model page, Tafsut-FM)",
+      "date": "2026-11-29",
+      "tag": "industry",
+      "summary": "From the model card: Tafsut-GIFT forecasts a single time series from its past values. … The model was pretrained on synthetic series, then adapted on real and synthetic windows. … The released checkpoint has 102.9 million parameters, including its extended quantile head. … The adaptation corpus also overlaps FEV-Bench, so the report's zero-shot claim for this checkpoint applies specifically to GIFT-Eval.",
+      "url": "https://huggingface.co/Tafsut-FM/tafsut-gift",
+      "date_display": "Repo created 2026-11-29 (UTC)"
+    },
+    {
+      "id": "zenodo-24647417",
+      "title": "DASA-TSF: A Drift-Aware Selective Adaptive Window Framework with Compact Ridge Episodic Memory for Leak-Free Online Multivariate Time-Series Forecasting",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the record description: Deep multivariate time-series forecasters—including DLinear, TSMixer, PatchTST, and iTransformer—excel on static offline benchmarks yet degrade sharply under non-stationary streaming conditions exhibiting abrupt structural breaks, gradual distribution shifts, recurring operating regimes, and seasonal periodicity shifts. … We propose DASA-TSF (Drift-Aware Selective Adaptive Window Framework), a strictly causal, leak-free, model-agnostic online forecasting architecture … Across four real-world benchmarks (ETTm1, Weather, Electricity, METR-LA), four backbones, authentic natural drift, and four experimentally controlled simulated drift scenarios",
+      "url": "https://doi.org/10.5281/zenodo.24647417",
+      "date_display": "2026-11-29"
+    },
+    {
+      "id": "zenodo-24664432",
+      "title": "HATCN-Ensemble: code for multi-regional influenza-like illness forecasting",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the record description: Python code for HATCN-Ensemble, a hybrid attention-based temporal convolutional network with adaptive ensemble fusion for multi-regional influenza-like illness (ILI) forecasting. … It covers causal feature engineering, rolling-origin evaluation on CDC ILINet (HHS regions 1-10), HATCN experts and baselines, per-horizon ensemble fusion, conformal prediction intervals with online recalibration, and a synthetic leakage audit.",
+      "url": "https://doi.org/10.5281/zenodo.24664432",
+      "date_display": "2026-11-29"
+    },
+    {
+      "id": "zenodo-24647114",
+      "title": "Pretrained time-series forecasting models on African disease surveillance data: code, forecasts and results of a pre-specified benchmark",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the record description: Code, quantile forecasts and result tables for a benchmark of pretrained time-series forecasting models (Chronos-2, Chronos-Bolt, TimesFM 2.5, Moirai 2.0, Lag-Llama) against statistical and machine-learning baselines (seasonal naive, naive, ETS, ARIMA, Theta, negative binomial regression, gradient-boosted trees) on African disease surveillance series. … The hold-out window starts on 1 December 2025, after the public release of every pretrained model. … The design follows a protocol submitted to protocols.io on 27 November 2026; deviations and all analyses added after the results were seen are listed in PROTOCOL_AMENDMENT_1.md and are labelled post hoc.",
+      "url": "https://doi.org/10.5281/zenodo.24647114",
+      "date_display": "2026-11-29"
+    },
+    {
+      "id": "agu-2026jh001348",
+      "title": "Machine Learning Forecasting of the Geomagnetic Hp30 Index",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: In this work, we develop forecasting models of Hp30 for horizons of 0.5, 3, 6, and 9 h ahead using extreme gradient boosting (XGBoost) algorithm. … We develop a separate model for each of the horizons, and use the time‐history of solar wind data provided by the Advanced Composition Explorer (ACE) mission at the L1 point, as well as the history of the Hp30 index. … The overall performance decreases for strong events driven by the coronal mass ejections (CMEs), especially for longer horizons of 6 and 9 h ahead.",
+      "url": "https://doi.org/10.1029/2026jh001348",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "mdpi-atmosphere-17121184",
+      "title": "Station-Level Short-Term Weather Forecasting Using Rolling Cross-Validation Model Averaging",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: This study investigates a rolling cross-validation-based model averaging approach for three-hour-ahead forecasting of air temperature and sea-level pressure using historical observations from individual meteorological stations. … The approach combines support vector machine models with different kernels, a random forest, and deep learning models, with combination weights estimated through expanding-window rolling cross-validation. … The results indicate that the proposed method generally improves forecasting accuracy compared with individual models and persistence benchmarks, while achieving performance comparable to that of other optimized weighting strategies.",
+      "url": "https://doi.org/10.3390/atmos17121184",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "iwa-jh-2026-298",
+      "title": "Climate-Informed urban water consumption forecasting using dual-stage attention LSTM: A comparative analysis",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: This study develops a climate-informed monthly forecasting framework based on a Dual-Stage Attention Long Short-Term Memory (DA-LSTM) model. … The framework was evaluated using Istanbul water-consumption data from January 2011 to February 2024, together with seven ERA5 meteorological variables, cyclic seasonal features, and lagged residual information. … The results highlight the potential of dual-stage attention for climate-informed urban water-demand forecasting and the importance of temporal validation and uncertainty characterization.",
+      "url": "https://doi.org/10.2166/hydro.2026.298",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "jucs-160262",
+      "title": "Combining Time Series and Recurrent Network Approaches for Long-Term Prediction of Emergency Department Admissions",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: This research addresses the need for the planning of available resources by proposing the use of improved recurrent neural networks that consider the dynamic nature of data and experience by introducing contextual variables, thereby improving predictability. … This approach allows for accurate short- and long-term forecasts, achieving an average absolute percentage error of around 6-7% for forecasts spanning seven days and four months.",
+      "url": "https://doi.org/10.3897/jucs.160262",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "hf-dag-upb-t0-gamma-heat-demand-aalborg",
+      "title": "t0-gamma fine-tuned for heat demand (Aalborg smart heat meters) (Hugging Face model page, DAG-UPB)",
+      "date": "2026-11-27",
+      "tag": "industry",
+      "summary": "From the model card: A LoRA adapter for t0-gamma, fine-tuned on hourly heat demand of district-heated residential buildings in Aalborg, Denmark. … The model forecasts both single buildings and sums of buildings (districts, whole network), with the outdoor temperature and a working-day flag as future covariates. … The gain did not carry over to other networks and buildings (Flensburg, Helsinki); there, use zero-shot t0-gamma or fine-tune on local data.",
+      "url": "https://huggingface.co/DAG-UPB/t0-gamma-heat-demand-aalborg",
+      "date_display": "Repo created 2026-11-27 (UTC)"
+    },
+    {
+      "id": "arxiv-2611.37305",
+      "title": "Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: To this end, we propose Unmix Drift, a proactive adaptation framework with component-wise drift construction. … It follows a decompose-compare-aggregate strategy that preserves component-level discrepancies until final aggregation, combining normalized component-wise residuals with salience derived from pre-normalization response changes to form a compact drift representation for lightweight parameter modulation. … Experiments across three forecasting backbones, five real-world datasets, and three forecasting horizons show that Unmix Drift achieves lower MSE than PROCEED in 44 of 45 configurations and ranks first or second in all configurations on both MSE and MAE, while maintaining comparable per-step latency and GPU memory.",
+      "url": "https://arxiv.org/abs/2611.37305",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "arxiv-2611.37953",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. … Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. … Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application.",
+      "url": "https://arxiv.org/abs/2611.37953",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "arxiv-2611.37438",
+      "title": "A Retrospective Study of Multiscale Power Residuals and Clear-sky-index Persistence for Four-hour Photovoltaic Forecasting",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: Confidence-weighted innovation flux transport (CIFT) measures the signed departure from a shared weather-conditioned power response at past times. … It corrects the target-time response with four residual summaries and mixes this estimate with the latest daylight power-to-envelope ratio projected onto the target's solar envelope. … We evaluated 16 quarter-hour leads at eight Australian plants and ten Belgian provincial aggregates in three retrospective periods.",
+      "url": "https://arxiv.org/abs/2611.37438",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "arxiv-2611.36804",
+      "title": "Physics-residual reinforcement learning for accurate multi-step temperature prediction of alkaline electrolyzers under renewable power",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: We propose physics-residual reinforcement learning (PR-RL), which adds a small reinforcement-learning residual to the state transition of a lumped alkaline electrolysis thermal balance. … The residual is trained on the model's own predicted states, so each correction is evaluated by its effect on subsequent steps. … A restricted feedback condition preserves the contraction of the physical transition, so initial temperature-history differences decay along the horizon.",
+      "url": "https://arxiv.org/abs/2611.36804",
+      "date_display": "2026-11-27"
+    },
+    {
+      "id": "mdpi-buildings-16234765",
+      "title": "Bridge GNSS Vibration Data Reconstruction and Time-Series Prediction Using Integrated CPO-MVMD and LSTM-ASSA-PatchTST Algorithms",
+      "date": "2026-11-27",
+      "tag": "research",
+      "summary": "From the abstract: Finally, a hybrid forecasting framework integrating a long short-term memory network (LSTM), adaptive sparse self-attention (ASSA), and PatchTST is constructed. … Ablation experiments further verify the synergistic effectiveness of the individual modules. … The proposed approach provides a reliable technical route for the processing and accurate prediction of bridge GNSS time-series data.",
+      "url": "https://doi.org/10.3390/buildings16234765",
+      "date_display": "2026-11-27"
+    },
     {
       "id": "mdpi-processes-14233833",
       "title": "Physically Consistent, Regime-Aware Forecasting of Net Active and Reactive Power for PV–Battery Microgrids",
@@ -43,6 +259,78 @@
       "summary": "From the abstract: Pretrained (foundation) time-series models are promoted as ready-to-use forecasters, but they have rarely been tested on African disease surveillance data, which are sparse, irregular and often revised. … This protocol fixes, in advance, a benchmark that compares pretrained models used without any tuning against simple statistical methods on 274 eligible surveillance series from across Africa (cholera, Lassa fever, measles, meningitis and mpox). … The main test uses only observations dated after the models were released, so the models cannot have seen them.",
       "url": "https://doi.org/10.17504/protocols.io.r3l25mjy3l1y/v1",
       "date_display": "2026-11-27"
+    },
+    {
+      "id": "arxiv-2611.36174",
+      "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: We introduce TS-RSI, a pre-registered testbed on long-term time series forecasting that pairs every loop with a trivial competitor encoding the same structure by hand. … TS-RSI-Code uses one LLM-written program per dataset as a feature generator for a ridge correction to a closed-form CycleNet-style learner, with gap-matched fitting and a per-horizon fallback against drift. … The PEMS gain is a weekly cycle: choosing a daily or weekly cycle on validation does at least as well without an LLM, and iterating on the program improves the median by at most 0.8% while validation overstates its gains.",
+      "url": "https://arxiv.org/abs/2611.36174",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.36079",
+      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. … We observe that the attacker must supply training supervision from which the victim can learn the trigger-dependent forecast. … It requires no clean data, reference model, trigger or target specification, poisoning labels, or attacked-channel list.",
+      "url": "https://arxiv.org/abs/2611.36079",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.35695",
+      "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: We introduce EngressionTS, a general framework that integrates engression (a distributional learning method) with deep TS architectures. … By formulating engression as a model-intrinsic yet architecture-agnostic framework, EngressionTS enables standard deep learning models to directly output probabilistic intervals. … We empirically evaluate the engression-augmented models against established probabilistic techniques across three standard multivariate benchmarks.",
+      "url": "https://arxiv.org/abs/2611.35695",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.36441",
+      "title": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes CEFIRA, a VNF resource demand forecasting model that jointly captures Intra-VNF performance metrics correlation, Inter-VNF topological dependency, and heterogeneous temporal dynamics. … A topology-aware gated message-passing module propagates latent VNF states across the SFC graph while gating on a binary crash indicator to suppress corrupted signals from crashing or recovering neighbors. … The model is evaluated on a containerized SFC testbed comprising two different topologies under non-shared and shared-VNF configurations.",
+      "url": "https://arxiv.org/abs/2611.36441",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.35566",
+      "title": "A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study develops a graph learning-based model using routinely available traffic data for network-wide real-time traffic flow prediction during wildfire evacuations. … The framework integrates Graph Transformer (GT) and Long Short-Term Memory (LSTM) networks into a unified GT-LSTM framework. … The model was trained using regular period traffic data from October-December 2024 and evaluated during the peak evacuation period of the Palisades and Eaton wildfires in Los Angeles on January 7-8, 2025.",
+      "url": "https://arxiv.org/abs/2611.35566",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.35471",
+      "title": "Interpretable Compound Flood Forecasting with Evidence-Graded Explanations",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: Learning-based compound flood models achieve high predictive accuracy, yet neither accuracy nor model-faithful explanations guarantee physical validity. … We apply this framework to an interpretable forecasting system that predicts water levels from explicit future drivers across four architectures. … Across six flood regions on two continents, explicit scenario inputs largely preserve forecast skill.",
+      "url": "https://arxiv.org/abs/2611.35471",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "nhess-26-6199-2026",
+      "title": "An ensemble groundwater prediction (EGP) system to forecast groundwater levels in alluvial aquifers in Switzerland",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study develops and tests a scalable ensemble groundwater prediction (EGP) system with a 32 d lead time. … The system combines extended-range precipitation and temperature forecasts from the European Centre for Medium-Range Weather Forecasts (ECMWF) with the lumped-parameter groundwater model Pastas. … indicate that the EGP system produces skillful forecasts up to 32 d ahead, with Spearman correlations between 0.73–0.99 for one to four weeks ahead.",
+      "url": "https://doi.org/10.5194/nhess-26-6199-2026",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "uow-thesis-35134672",
+      "title": "Enhancing real-time fuel price forecasting using deep-learning and time series foundation models",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the thesis abstract: To address this challenge, this research evaluates a comprehensive forecasting framework for enhancing real-time diesel and petrol price prediction in the NSW automotive fuel market using deep-learning and time-series foundation models (TSFMs). … Building on these analyses, the study implements classical time-series models of seasonal ARIMA and ETS; task-specific deep-learning models of Temporal Fusion Transformer, DeepAR, and PatchTST; and time-series foundation models of Chronos-Bolt and Chronos-2 in both zero-shot and fine-tuned experimental settings. … However, fine-tuning generally improved the forecasting performance of foundation models.",
+      "url": "https://doi.org/10.71747/uow-r3gk326m.35134672",
+      "date_display": "2026-11-26"
     },
     {
       "id": "jcsc-s0218126626503378",
@@ -133,6 +421,24 @@
       "summary": "From the record description: Code, configurations, train/test splits, all forecasts (point forecasts, quantiles and sample paths), run logs, tables and figures for the benchmark of time-series foundation models (Chronos-2, Lag-Llama and others) against statistical, machine learning and deep learning methods for monthly water-quality forecasting in Lakes Biwa and Kasumigaura, Japan (five forecast origins, 2019-2023).",
       "url": "https://doi.org/10.5281/zenodo.24564703",
       "date_display": "2026-11-26"
+    },
+    {
+      "id": "arxiv-2611.35071",
+      "title": "How much does pretraining contamination help time series foundation models?",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models are judged by their zero-shot accuracy on benchmark data, but their pretraining corpora come from the same public archives as the benchmarks. … First, on daily rain-gauge records whose presence in the released Chronos training files we verify value by value, we compare in-corpus gauges with out-of-corpus gauges from the same network and years. … On the benchmark we could audit, the membership-associated gap is small.",
+      "url": "https://arxiv.org/abs/2611.35071",
+      "date_display": "2026-11-25"
+    },
+    {
+      "id": "zenodo-24533749",
+      "title": "Code and data for: How much does weather during the forecast period contribute to the skill of ten-day groundwater-level forecasts? Pretrained and per-well models under perfect forcing",
+      "date": "2026-11-25",
+      "tag": "research",
+      "summary": "From the record description: This record supports a manuscript prepared for Environmental Modelling & Software on the use of past and forecast-day weather in ten-day groundwater-level forecasts. … The study compares pretrained and per-well models under perfect forcing using observed forecast-day weather. … It examines three reference wells and evaluates network-wide results on 48 of 50 monitored wells in the Republic of Korea.",
+      "url": "https://doi.org/10.5281/zenodo.24533749",
+      "date_display": "2026-11-25"
     },
     {
       "id": "arxiv-2611.34206",
