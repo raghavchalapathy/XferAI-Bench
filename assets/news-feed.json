@@ -1,13 +1,130 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.31-review-20261130/news_feed_v3.31.1.json",
-    "source_sha256": "9346fbba13136d88af0e2118028d298c7246231cc2d00df756be32e628031cf7",
-    "review": "factory/inbox/reviewer/news-feed-v3.31-review-20261130-nf2/review.json",
-    "review_sha256": "5a666359f5cf454521c589af088177086c9b222a32c56ec1fd3c8930861c4091",
+    "source": "factory/inbox/reviewer/news-feed-v3.32-review-20261201-nf1/news_feed_v3.32.1.json",
+    "source_sha256": "c8b73ad3e33de84359fb54843921a5be3eb275ba107397e092a0e8b46f478544",
+    "review": "factory/inbox/reviewer/news-feed-v3.32-review-20261201-nf1/review.json",
+    "review_sha256": "1cfa186e9ab985e8aff8d81ecd241c70bd8581be3d25ade1c6a67f31749f2765",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "hf-litert-community-t0-gamma",
+      "title": "t0-gamma for LiteRT (Hugging Face model page, litert-community)",
+      "date": "2026-12-01",
+      "tag": "industry",
+      "summary": "From the model card: This repository contains theforecastingcompany/t0-gamma, The Forecasting Company's model for probabilistic time-series forecasting, as one float32 LiteRT file for the CPU. … One call takes the last 512 values of one series and returns the next 64 steps at 21 quantile levels. … Only the CPUs of the Galaxy S26 and a Mac were tried: not the phone's GPU or NPU, and no other phone.",
+      "url": "https://huggingface.co/litert-community/t0-gamma",
+      "date_display": "Repo created 2026-12-01 (UTC)"
+    },
+    {
+      "id": "mdpi-forecasting-8060117",
+      "title": "National Carbon Emissions Prediction with Machine Learning Under Lagged and Contemporaneous Information Sets",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Machine learning can fit national carbon emissions accurately, but its predictive value depends on information timing, evaluation scale and benchmark choice. … The analysis distinguishes retrospective prediction using final-vintage lagged inputs from conditional estimation with realised same-year covariates. … Lagged learners do not establish consistent gains over simple benchmarks.",
+      "url": "https://doi.org/10.3390/forecast8060117",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "mdpi-forecasting-8060120",
+      "title": "Evaluating Lagged News and Target Leakage in Stock Return Direction Forecasting: Evidence from Chinese A-Shares",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: We test whether lagged daily financial news indicators improve forecasts of return direction for five Chinese A-share firms observed from 2014 to 2023. … We compare market-only and news-augmented logistic regression and histogram gradient boosting on matched test observations, using chronological splits and paired date-block inference. … In a separate positive control, adding a supplied field that nearly reproduces the future return raises the logistic AUC to 0.9984, illustrating how target-related inputs can inflate the measured predictive skill.",
+      "url": "https://doi.org/10.3390/forecast8060120",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "mdpi-processes-14233867",
+      "title": "Ultra-Short-Term PV Power Forecasting for Desert Stations: Structurally Decoupling Availability from Meteorological Attenuation",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: PV output mixes a discrete operating state with continuous meteorological attenuation. … We propose GUARD, which moves the prior into the hypothesis space: the forecast multiplies a clear-sky bound, an availability gate read from the day-ahead zero segments, and an attenuation transmittance in (0, 1]. … Upper-bound violations vanish across three 2024 rolling folds and four stations.",
+      "url": "https://doi.org/10.3390/pr14233867",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "mdpi-jmse-14232289",
+      "title": "A Lifecycle-Constrained Transformer Network for Ulva prolifera Coverage-Area Forecasting",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Accurate forecasting of daily Ulva prolifera coverage area is crucial for green-tide monitoring and response planning in the Yellow Sea, China. … We propose STV-GLGFormer, a lifecycle-constrained Transformer that combines area-centered spatiotemporal-variable encoding with a structured Gaussian–Logistic–Gompertz decoder. … During training, progressive-prefix residual optimization discourages excessive increases in prediction error on future dates shared by forecasts from successive input prefixes.",
+      "url": "https://doi.org/10.3390/jmse14232289",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "biorxiv-2026.11.29.769939",
+      "title": "From early warning signals to actionable prediction: forecasting hibernation onset in individual hamsters",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: In this study, we developed a predictability-based framework for forecasting hibernation onset from noisy body-temperature data. … Using an echo state network, the framework tracks the loss of predictability associated with an approaching critical transition and incorporates individualized calibration and an elapsed-time trend. … Moreover, whereas conventional EWS indicators signaled onset only a few hours in advance, our method provided warnings about a week ahead.",
+      "url": "https://doi.org/10.64898/2026.11.29.769939",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "zenodo-24715782",
+      "title": "Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the record description: Many conformal methods for time series have appeared since 2021, but each was tested on a few datasets, against a few rivals, under its own protocol. … We report the first large-scale study of them: 33 published methods in 58 configurations, plus eight non-conformal baselines, 66 configurations in all, run on 50,143 series from 158 public datasets at eleven interval levels under one rolling-origin protocol. … We find, first, that many methods of the last five years do not beat split (inductive) conformal prediction, which Papadopoulos et al. introduced in 2002 for data that are not time series: 18 configurations have a 95% bootstrap interval of rcWIS entirely below one, 8 have one that contains one, and 39 are worse.",
+      "url": "https://doi.org/10.5281/zenodo.24715782",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2611.41588",
+      "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: We propose Latent Forecasting, a training framework in which a patch embedding, an encoder and a causal forecaster are trained jointly to predict the next patch in latent space. … We train and evaluate on GIFT-Eval. … The downstream forecast in value space matches the performance of a value-space model trained with the rest of our recipe.",
+      "url": "https://arxiv.org/abs/2611.41588",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.41148",
+      "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: TS foundation models (TSFMs) can incorporate these drivers as covariates, but they are optimized for short-range forecasts and do not preserve a DS' long-term dynamical properties. … Here we show that they can be enhanced by covariates through a simple trick, treating them as additional, driving state variables as in a skew-product conceptualization of non-autonomous DS. … With this control-theory-inspired approach, we demonstrate that across multiple covariate TS forecasting tasks, our method matches or sometimes surpasses state-of-the-art TSFMs, without any further modification of the architecture or retraining of the model.",
+      "url": "https://arxiv.org/abs/2611.41148",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.40616",
+      "title": "Future-distilled Spectral Enhancement for Long-term Time Series Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: We propose Future-distilled Spectral Enhancement (FSE), a lightweight, model-agnostic post-hoc framework that refines prediction from a pre-trained forecaster by correcting the spectral bias. … During training, a teacher branch encodes the ground-truth future spectrum as privileged information, while a student branch learns to infer a corresponding latent representation from the historical input alone. … Experiments on seven benchmarks and six forecasting backbones show that FSE improves accuracy in most settings, reduces high-frequency errors, and adds only small inference overhead.",
+      "url": "https://arxiv.org/abs/2611.40616",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.40960",
+      "title": "LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: We propose LACE (LLM-Anchored Compact Experts), which shares a small set of temporal forecasting bases across channels. … A frozen large language model (LLM) encodes training-history summaries and available channel metadata into low-rank coordinates. … The resulting forecaster has 1,992--6,867 trainable parameters.",
+      "url": "https://arxiv.org/abs/2611.40960",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.41592",
+      "title": "Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: Extending these approaches, we explore whether the full ionogram image improves short-term scintillation forecasts related to bubbles beyond GNSS observations. … Three machine learning models use 2 h of GNSS data and background drivers (Scalar model), ionograms (Image model), or both (Fusion model) to forecast station-level scintillation over the next 2 h. … A phase analysis of 230 test nights finds the largest ionogram gain between event onset and peak, where the Image and Fusion models significantly improve the Brier skill score over the Scalar model by 26% and 23%.",
+      "url": "https://arxiv.org/abs/2611.41592",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.41213",
+      "title": "An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes an adaptive physics-guided framework for battery surface temperature forecasting. … An inverted Transformer (iTransformer) and a gated recurrent unit (GRU) jointly capture inter-variable dependencies and temporal dynamics. … Low-rank adaptation (LoRA) enables parameter-efficient online adaptation using only previously observed temperature targets.",
+      "url": "https://arxiv.org/abs/2611.41213",
+      "date_display": "2026-11-30"
+    },
     {
       "id": "researchsquare-rs-11714975-v1",
       "title": "A Hybrid Percentile Based Recurrent Neural Network with Laplace Activation for Non- Linear Time Series Forecasting",
@@ -99,6 +216,51 @@
       "date_display": "2026-11-30"
     },
     {
+      "id": "hf-tafsut-fm-tafsut-synth",
+      "title": "Tafsut-Synth (Hugging Face model page, Tafsut-FM)",
+      "date": "2026-11-29",
+      "tag": "industry",
+      "summary": "From the model card: Tafsut-Synth forecasts a single time series from its observed history. … Synth means that both the backbone and its quantile head learned from generated time series. … The report evaluates how those forecasts transfer to real observations on GIFT-Eval and FEV-Bench.",
+      "url": "https://huggingface.co/Tafsut-FM/tafsut-synth",
+      "date_display": "Repo created 2026-11-29 (UTC)"
+    },
+    {
+      "id": "hf-tafsut-fm-tafsut-adapter",
+      "title": "Tafsut-Adapter (Hugging Face model page, Tafsut-FM)",
+      "date": "2026-11-29",
+      "tag": "industry",
+      "summary": "From the model card: Tafsut-Adapter adjusts a time-series forecast using information such as store-opening schedules, price promotions or weather forecasts. … It takes a target history, forecast quantiles from a frozen backbone, and the covariates available when the forecast is made. … The released adapter has 50,299,660 parameters.",
+      "url": "https://huggingface.co/Tafsut-FM/tafsut-adapter",
+      "date_display": "Repo created 2026-11-29 (UTC)"
+    },
+    {
+      "id": "arxiv-2611.39783",
+      "title": "DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the abstract: Universal and generalizable time series forecasting has become an increasingly important goal, as real-world applications often involve diverse domains with varying temporal characteristics and data distributions. … To address these problems, this paper proposes DFTNet, a novel two-stage time series forecasting model. … Experimental results demonstrate that DFTNet outperforms baseline models in prediction accuracy on multiple public datasets, especially showing competitive generalization capabilities in cross-domain prediction tasks.",
+      "url": "https://arxiv.org/abs/2611.39783",
+      "date_display": "2026-11-29"
+    },
+    {
+      "id": "arxiv-2611.39397",
+      "title": "When Time Series Foundation Models Fail Under Cross-Channel Dependence",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the abstract: Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel information remains unclear. … Useful cross-channel relationships are not consistently reflected in forecasts, while redundant or conditionally irrelevant inputs can still influence predictions. … On real-world tasks, conditioning on each model's own median covariate forecasts increases quantile loss and reduces interval coverage.",
+      "url": "https://arxiv.org/abs/2611.39397",
+      "date_display": "2026-11-29"
+    },
+    {
+      "id": "scirep-s41598-026-79166-x",
+      "title": "Duplicate records and target leakage inflate machine learning accuracy in electric vehicle charging energy prediction",
+      "date": "2026-11-29",
+      "tag": "research",
+      "summary": "From the abstract: We audited one such dataset, 148,136 records from a Colorado municipal network spanning 2018 to 2023, and traced most of that accuracy to the file rather than to the models. … Session duration, known only once a session has ended, is supplied as an input, and energy is charging power multiplied by time. … Daily demand at a station reaches R 2 = 0.53 under chronological validation, though a 28-day rolling mean is statistically indistinguishable from it (R 2 = 0.528).",
+      "url": "https://doi.org/10.1038/s41598-026-79166-x",
+      "date_display": "2026-11-29"
+    },
+    {
       "id": "hf-tafsut-fm-tafsut-gift",
       "title": "Tafsut-GIFT (Hugging Face model page, Tafsut-FM)",
       "date": "2026-11-29",
@@ -133,6 +295,42 @@
       "summary": "From the record description: Code, quantile forecasts and result tables for a benchmark of pretrained time-series forecasting models (Chronos-2, Chronos-Bolt, TimesFM 2.5, Moirai 2.0, Lag-Llama) against statistical and machine-learning baselines (seasonal naive, naive, ETS, ARIMA, Theta, negative binomial regression, gradient-boosted trees) on African disease surveillance series. … The hold-out window starts on 1 December 2025, after the public release of every pretrained model. … The design follows a protocol submitted to protocols.io on 27 November 2026; deviations and all analyses added after the results were seen are listed in PROTOCOL_AMENDMENT_1.md and are labelled post hoc.",
       "url": "https://doi.org/10.5281/zenodo.24647114",
       "date_display": "2026-11-29"
+    },
+    {
+      "id": "arxiv-2611.38847",
+      "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. … We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online. … We freeze the backbone and train a separate adapter to refine its forecast quantiles using the target history and available covariates. … We document the training recipe and data sources, including how we filter and audit separate adaptation corpora for overlap with each benchmark.",
+      "url": "https://arxiv.org/abs/2611.38847",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "arxiv-2611.38494",
+      "title": "Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: Longer training histories can improve a machine-learning forecast without making it more accurate than a linear alternative. … We examine this distinction using linear regressions and extreme gradient boosting (XGBoost) with matched predictors, forecast dates, and refitting schedules. … The findings show why predictor matching, operational retransformation, and temporal stability should be assessed together when interpreting gains from longer estimation histories.",
+      "url": "https://arxiv.org/abs/2611.38494",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "arxiv-2611.39044",
+      "title": "A novel hybrid TCN-TE-ANN model for high-precision solar irradiance prediction",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the abstract: This study presents a novel hybrid model combining temporal convolutional networks (TCN), Transformer encoders (TE), and artificial neural networks (ANN) to predict global horizontal irradiance (GHI) with high precision. … By leveraging TCN's temporal feature extraction, TE's attention mechanisms, and ANN's dense layer refinements, the model demonstrates significant advancements over existing methods.",
+      "url": "https://arxiv.org/abs/2611.39044",
+      "date_display": "2026-11-28"
+    },
+    {
+      "id": "osf-q3my5",
+      "title": "EARLY-ACT KP26 Stage A results: registered test of food price spike forecasts on hidden years (2020-2026)",
+      "date": "2026-11-28",
+      "tag": "research",
+      "summary": "From the registration description: Results of Stage A (the registered test on hidden years) of EARLY-ACT KP26 … Registered verdicts, 3 months ahead, target months 2020-01 to 2026-11, 516,400 forecasts in 81 countries … H4 not supported (rainfall, Holm p 0.131)",
+      "url": "https://doi.org/10.17605/osf.io/q3my5",
+      "date_display": "2026-11-28"
     },
     {
       "id": "agu-2026jh001348",
@@ -259,6 +457,24 @@
       "summary": "From the abstract: Pretrained (foundation) time-series models are promoted as ready-to-use forecasters, but they have rarely been tested on African disease surveillance data, which are sparse, irregular and often revised. … This protocol fixes, in advance, a benchmark that compares pretrained models used without any tuning against simple statistical methods on 274 eligible surveillance series from across Africa (cholera, Lassa fever, measles, meningitis and mpox). … The main test uses only observations dated after the models were released, so the models cannot have seen them.",
       "url": "https://doi.org/10.17504/protocols.io.r3l25mjy3l1y/v1",
       "date_display": "2026-11-27"
+    },
+    {
+      "id": "arxiv-2611.38091",
+      "title": "Do operators need deep learning to forecast shared-bike demand around metro stations? Evidence from Shanghai",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: Using 20 days of metro fare-collection records and 18.06 million dockless-bike records for 342 stations in Shanghai, we compare a transparent statistical pipeline, three deep learning models with and without metro inputs, and combinations, under one evaluation protocol with held-out test days. … The statistical pipeline is as accurate as the best deep learning model at station level, has the lowest mean error for the network total and alone provides calibrated prediction intervals; its error is also 16-41% below the published scores of a graph-based model for the same raw data. … Accuracy claims for forecasting tools should be tested against a tuned statistical baseline.",
+      "url": "https://arxiv.org/abs/2611.38091",
+      "date_display": "2026-11-26"
+    },
+    {
+      "id": "springer-discoverinformatics-s44564-026-00049-4",
+      "title": "Regime learning for inflation forecast combination in Sub-Saharan Africa",
+      "date": "2026-11-26",
+      "tag": "research",
+      "summary": "From the abstract: This study examines whether inflation regimes help a learning rule combine inflation forecasts in Sub-Saharan Africa. … Statistical uncertainty prevents a firm conclusion that regime learning improves forecasting. … The findings show why adaptive forecasting methods need clear information cutoffs, strong simple benchmarks and careful assessment of uncertainty.",
+      "url": "https://doi.org/10.1007/s44564-026-00049-4",
+      "date_display": "2026-11-26"
     },
     {
       "id": "arxiv-2611.36174",
