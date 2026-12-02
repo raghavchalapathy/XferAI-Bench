@@ -1,13 +1,148 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.32-review-20261201-nf1/news_feed_v3.32.1.json",
-    "source_sha256": "c8b73ad3e33de84359fb54843921a5be3eb275ba107397e092a0e8b46f478544",
-    "review": "factory/inbox/reviewer/news-feed-v3.32-review-20261201-nf1/review.json",
-    "review_sha256": "1cfa186e9ab985e8aff8d81ecd241c70bd8581be3d25ade1c6a67f31749f2765",
+    "source": "factory/inbox/reviewer/news-feed-v3.33-review-20261202-nf1/news_feed_v3.33.1.json",
+    "source_sha256": "96427ca1ec7698d29b85dc3443a0ffb3abb0f4fff30d8a27f3092a1eb4c0662c",
+    "review": "factory/inbox/reviewer/news-feed-v3.33-review-20261202-nf1/review.json",
+    "review_sha256": "9e839cf59446a4967f760a1901bda36234df48fbaeb09fddbf10f4293bdd6f94",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-symmetry-18122024",
+      "title": "Time Series Forecasting with Dependency-Aware Contrastive Learning and Retrieval-Enhanced Dynamic Prompt via Large Language Models",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: While large language models (LLMs) have demonstrated remarkable sequence modeling capabilities, existing approaches predominantly flatten multivariate series into independent token sequences, neglecting the temporal asymmetry induced by directional lead–lag dependencies among variables and lacking adaptive prompt mechanisms. … To address these limitations, we propose TEST-CDP (Text prototype aligned embedding with Cross-variable Dependency and Dynamic Prompt), a novel LLM-based forecasting framework.",
+      "url": "https://doi.org/10.3390/sym18122024",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "scirep-s41598-026-82986-6",
+      "title": "Multi-station daily runoff forecasting with Sobol sensitivity priors and topology-aware cross-station attention",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Accurate multi-station daily runoff forecasting requires models that capture nonlinear temporal dependencies while retaining hydrological interpretability. … This study proposes a Sobol-guided topology-aware residual bidirectional long short-term memory model (STAR-BiLSTM) for one-day-ahead forecasting at five hydrological stations in the Jiulong River Basin.",
+      "url": "https://doi.org/10.1038/s41598-026-82986-6",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "zenodo-24753331",
+      "title": "XTFT: eXogenous-aware Temporal Fusion Transformer",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the record description: XTFT forecasts panels of related time series with static, observed and known-future covariates … It adds per-window normalisation against level shift, native handling of missing inputs and non-crossing quantiles to the Temporal Fusion Transformer, and provides a model-agnostic calibration layer (conformalised quantile regression, adaptive conformal inference and whole-path bands)",
+      "url": "https://doi.org/10.5281/zenodo.24753331",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "celonis-delphi-prediction-models-20261202",
+      "title": "Celonis Unveils Enterprise AI Platform for Reinventing Business Operations (Delphi family of prediction models incl. Delphi Time)",
+      "date": "2026-12-02",
+      "tag": "industry",
+      "summary": "From the press release: announced today at its annual Celosphere conference the new Enterprise AI Platform … a new family of specialized foundation models, now in private preview … Delphi Time forecasts values over time, such as sales order volumes for the next year.",
+      "url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.00936",
+      "title": "New Product Forecasting in CPG & Retail",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: New products have no past, yet planners must commit stock before their first season. … Items with no sales borrow a frequency-aware 90-day history from lifestage cohorts (first 60 days, first 90 days, existing) matched on a relaxing dimension hierarchy and bounded by three robust guards. … Items with less than a season of sales receive a synthetic year from ranked analogues, scored on hierarchy, price, cost band, level, shape and stability, and built as the item's own level x hierarchy-pooled seasonality x damped analogue trend.",
+      "url": "https://arxiv.org/abs/2612.00936",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01977",
+      "title": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Based on this perspective, we propose Logic-inspired Time Series Forecasting (L-TSF), an LLM-based forecasting framework with a three-phase training procedure. … L-TSF first performs full-parameter fine-tuning, then estimates the sensitivity of individual backbone parameters using Zero-out Loss Difference (ZLD), and finally retrains only the selected backbone parameters together with the input and output modules while freezing the remaining parameters.",
+      "url": "https://arxiv.org/abs/2612.01977",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01577",
+      "title": "Engression: Modeling Principles, Recent Advances, and Applications to Time Series Forecasting",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: This chapter provides a practical introduction to engression, with emphasis on model construction and applications to univariate, multivariate, and spatiotemporal time series. … Two case studies, spanning epidemiology and air quality forecasting, illustrate these applications to time series forecasting.",
+      "url": "https://arxiv.org/abs/2612.01577",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.00890",
+      "title": "TimeCanary: Randomized Training Data Attribution for Time Series Foundation Models",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models reuse large data collections, making the provenance of their forecasting ability increasingly difficult to assess. … We introduce TimeCanary, a framework that randomly assigns secret marks before data release and tests whether training produces a preference for the assigned marks.",
+      "url": "https://arxiv.org/abs/2612.00890",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01166",
+      "title": "Privacy-Preserving Hierarchical Forecasting",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Hierarchical Forecasting (HF) typically assumes that data from across the hierarchy are centrally available. … In practice, these data may belong to different organisations and cannot always be shared because of privacy or commercial sensitivity. … To address this challenge, we propose Federated Hierarchical Forecasting (FHF), a two-stage framework combining federated learning with coordinator-assisted distributed forecast reconciliation.",
+      "url": "https://arxiv.org/abs/2612.01166",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.02281",
+      "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. … We propose TC-GNN-Flow, a relational-flow framework for traffic forecasting over sensor networks. … The model combines a temporal-convolution encoder that aggregates learned representation channels through data-derived graphs with a solver-free Coupling Flow temporal module.",
+      "url": "https://arxiv.org/abs/2612.02281",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01135",
+      "title": "Forecasting Network-Linked Functional Time Series",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Existing forecasting methods, however, typically either ignore the network structure or are not designed for functional observations on a graph. … To address this, we develop a graph-temporal functional additive model (GTFAM) that combines a within-node temporal component with a cross-node graph component to forecast future functional observations.",
+      "url": "https://arxiv.org/abs/2612.01135",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01034",
+      "title": "Do Longer Site Histories and Neighbour Data Add Up? Overlapping Information In Short-term Photovoltaic Forecasting and Sample-conditioned Input Gating",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Short-term photovoltaic (PV) forecasters are routinely supplied with both longer site histories and additional neighbouring systems on the implicit assumption that their benefits combine additively. … We test this assumption with a controlled 2 x 2 x 2 factorial design spanning history length, neighbour count and weather input count across six model families on two public benchmarks: GEFCom2014-Solar with de-accumulated ECMWF forecasts (365 test days) and 25 rooftop systems from the Ausgrid Solar Home archive (273 test days).",
+      "url": "https://arxiv.org/abs/2612.01034",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "mdpi-forecasting-8060121",
+      "title": "Do Time-Series Foundation Models Agree Across Temporal Resolutions? Cross-Resolution Reliability and Structural Alignment with LACE",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Time-series foundation models (TSFMs) are increasingly used as general-purpose forecasters across datasets, domains, and sampling frequencies. … To our knowledge, this is the first systematic TSFM evaluation to jointly examine forecast accuracy, cross-resolution coherence, decision agreement, and decision quality across aggregation-linked resolutions. … Motivated by these findings, we introduce LACE, a lightweight multiresolution adaptation framework for TSFMs that preserves a shared pretrained representation while structurally aligning aggregation-linked components of resolution-specific predictive pathways, enabling joint forecasting across multiple temporal resolutions.",
+      "url": "https://doi.org/10.3390/forecast8060121",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "spie-12-3136363",
+      "title": "A frequency-time collaborative probabilistic transformer for long-horizon forecasting",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: Long-horizon time-series forecasting underpins applications in energy management, traffic analysis, and weather monitoring. … We develop a Frequency-Time Collaborative Probabilistic Transformer (FTCP-Transformer) to link these two aspects. … Its Adaptive Frequency Routing (AFR) module infers an input-dependent distribution over frequency components and retains the components that carry the most useful information.",
+      "url": "https://doi.org/10.1117/12.3136363",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "influxdata-timestream-chronos2-20261201",
+      "title": "InfluxData Brings AI Forecasting to Amazon Timestream for InfluxDB at AWS re:Invent 2026 (native Chronos-2)",
+      "date": "2026-12-01",
+      "tag": "industry",
+      "summary": "From the press release: the updates bring Amazon’s Chronos-2 forecasting model directly into Timestream for InfluxDB … Chronos-2 is Amazon Science’s open source, pretrained time series forecasting foundation model, enabling developers to generate predictions without task-specific training. … The model runs through the InfluxDB 3 Processing Engine on CPUs, with no GPU required",
+      "url": "https://www.influxdata.com/blog/ai-forecasting-for-amazon-timestream-for-influxdb/",
+      "date_display": "2026-12-01"
+    },
     {
       "id": "hf-litert-community-t0-gamma",
       "title": "t0-gamma for LiteRT (Hugging Face model page, litert-community)",
@@ -70,6 +205,42 @@
       "summary": "From the record description: Many conformal methods for time series have appeared since 2021, but each was tested on a few datasets, against a few rivals, under its own protocol. … We report the first large-scale study of them: 33 published methods in 58 configurations, plus eight non-conformal baselines, 66 configurations in all, run on 50,143 series from 158 public datasets at eleven interval levels under one rolling-origin protocol. … We find, first, that many methods of the last five years do not beat split (inductive) conformal prediction, which Papadopoulos et al. introduced in 2002 for data that are not time series: 18 configurations have a 95% bootstrap interval of rcWIS entirely below one, 8 have one that contains one, and 39 are worse.",
       "url": "https://doi.org/10.5281/zenodo.24715782",
       "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.00328",
+      "title": "HydroFM: Toward a Hydrological Foundation Model through Process-Informed Adaptation",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: Reliable streamflow prediction across diverse watersheds requires models that can generalize beyond the hydrological conditions represented in observational training data. … We present HydroFM, a step toward a hydrological foundation model that combines general-purpose temporal pretraining, hydrology-specific architectural adaptation, and process-informed training.",
+      "url": "https://arxiv.org/abs/2612.00328",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2612.00100",
+      "title": "Conditional Projective Scenario Systems for Long-Horizon Joint Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: Modern time-series foundation models (TSFMs) can estimate value distributions at individual future time steps, but these marginals do not specify which values are likely to occur together. … In this study, we introduce the Conditional Projective Scenario System (CPSS), which transforms marginal forecasts from a frozen TSFM (TimesFM-2.5) into 64 weighted complete trajectories.",
+      "url": "https://arxiv.org/abs/2612.00100",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2612.00334",
+      "title": "EnergyCast: Forecasting with Random Cut Forests",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: A forecast on a fast stream must arrive at the lead a decision needs, come with a reason to trust it, and improve from its own errors. … A random cut forest maintained over shingles of the stream localizes retained histories without a model of the dynamics. … Masked completion repairs a flagged query and issues an anchor forecast.",
+      "url": "https://arxiv.org/abs/2612.00334",
+      "date_display": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2612.00374",
+      "title": "Beyond Uniform Delays: Structured Memory for Nonlinear Vector Autoregressive Forecasting",
+      "date": "2026-11-30",
+      "tag": "research",
+      "summary": "From the abstract: In nonlinear vector autoregressive (NVAR) models, uniform delay grids trade resolution against reach. … Structured-memory NVAR (SM-NVAR) replaces the uniform delay grid and joint polynomial library of next-generation reservoir computing (NGRC) with log-spaced delay blocks and block-local polynomial features.",
+      "url": "https://arxiv.org/abs/2612.00374",
+      "date_display": "2026-11-30"
     },
     {
       "id": "arxiv-2611.41588",
@@ -754,6 +925,15 @@
       "summary": "From the record description: This repository provides Python source code, Google Colab notebooks, aggregate experimental results, data dictionaries, and reproducibility materials developed for probabilistic day-ahead electricity demand forecasting across five electricity systems: Türkiye, Germany–Luxembourg, France, Spain, and Poland. … The research investigates machine learning and deep learning architectures, predictive uncertainty, cross-system generalization, temporal data availability constraints, and adaptive retraining strategies. … The benchmark includes 15 experimental configurations and 654,120 evaluated hourly predictions, supporting comparative assessment of forecasting accuracy, uncertainty, and retraining frequency.",
       "url": "https://doi.org/10.5281/zenodo.24531763",
       "date_display": "2026-11-25"
+    },
+    {
+      "id": "solistiq-qfoundry-funding-20261124",
+      "title": "SOLISTIQ raises $2.41M package to turn demand forecasts into inventory decisions (Q-Foundry inventory foundation model)",
+      "date": "2026-11-24",
+      "tag": "industry",
+      "summary": "From the Very Frontier article: SOLISTIQ has announced a financing package of approximately $2.41 million to develop Q-Foundry, a foundation model for inventory planning. … These are company descriptions of its system, not independent performance measurements. … And from the company technology page: Q‑Foundry learns demand patterns across products and uses that knowledge for new products – without training a model for each one.",
+      "url": "https://www.veryfrontier.com/news/solistiq-2-41m-pre-seed-grant-inventory-foundation-model",
+      "date_display": "2026-11-24"
     },
     {
       "id": "hf-cisco-ai-cisco-time-series-model-1.5",
@@ -3049,6 +3229,15 @@
       "summary": "From the abstract: We address both questions for a six-qubit gate-based reservoir that forecasts next-day motor-insurance claim counts. … Small QRC models can thus reach competitive accuracy on this task, and hardware-aware layout selection makes their transfer to IBM Kingston more consistent.",
       "url": "https://arxiv.org/abs/2611.03891",
       "date_display": "2026-11-02"
+    },
+    {
+      "id": "flashmind-pdm-20261101",
+      "title": "Introducing PDM (Flashmind, UAE): a family of zero-shot forecasting models",
+      "date": "2026-11-01",
+      "tag": "industry",
+      "summary": "From the launch post: Today we’re introducing PDM, a family of AI models that predict future values from past data. … PDM works on new data without requiring you to train a model of your own.",
+      "url": "https://www.flashmind.com/en/research/introducing-pdm",
+      "date_display": "2026-11-01"
     },
     {
       "id": "zenodo-23868903",
