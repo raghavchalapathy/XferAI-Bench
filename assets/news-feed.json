@@ -1,13 +1,127 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.33-review-20261202-nf1/news_feed_v3.33.1.json",
-    "source_sha256": "96427ca1ec7698d29b85dc3443a0ffb3abb0f4fff30d8a27f3092a1eb4c0662c",
-    "review": "factory/inbox/reviewer/news-feed-v3.33-review-20261202-nf1/review.json",
-    "review_sha256": "9e839cf59446a4967f760a1901bda36234df48fbaeb09fddbf10f4293bdd6f94",
+    "source": "factory/inbox/reviewer/news-feed-v3.34-review-20261203-nf1/news_feed_v3.34.1.json",
+    "source_sha256": "af9302187b76ab3c76beafa91b49d3cead305a09962a141f7f6af75e0df4ecdb",
+    "review": "factory/inbox/reviewer/news-feed-v3.34-review-20261203-nf1/review.json",
+    "review_sha256": "c467b8f0297e9108d71277393523367186b41f3b18aa241aea3d5a9bf466a1fa",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "solvoyo-new-product-forecasting-20261203",
+      "title": "New Product Forecasting: How to Forecast a Product That Has Never Sold (Solvoyo blog)",
+      "date": "2026-12-03",
+      "tag": "industry",
+      "summary": "Vendor explainer (no product, model or result announced). From the page: New product forecasting is the practice of estimating demand for an item that has no sales history of its own. … Analog items and attribute-based learning do most of the work. … Where nothing comparable exists, research and judgment set the first level, and a zero-shot model can read the category’s history for the shape.",
+      "url": "https://www.solvoyo.com/blogs/new-product-forecasting/"
+    },
+    {
+      "id": "arxiv-2612.04348",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. … This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal.",
+      "url": "https://arxiv.org/abs/2612.04348",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.04273",
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. … We propose PRiCE (Persistence and Residual Cluster-Expert), a two-stage architecture that exploits the sensor-network structure of the problem along two complementary directions. … An autoregressive backbone for each sensor captures its temporal dynamics, and a gradient-boosted residual regressor pools weather information within behavioral clusters of sensors.",
+      "url": "https://arxiv.org/abs/2612.04273",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.04070",
+      "title": "Starling: Real-Time Venue Crowd Forecasting from Weekly Patterns and Live Readings",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Can an AI model tell how busy a venue is right now? Maps show popular times, a venue's usual level for each hour, which misses tonight's crowd. … I built Starling, the Flock app's model, to start from each venue's usual week and correct it with recent readings: estimates from a commercial provider on a 0 to 100 scale, not headcounts. … Crowd apps can benchmark next-hour forecasts against the preceding hour's reading.",
+      "url": "https://arxiv.org/abs/2612.04070",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03928",
+      "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. … We introduce DARL (Decision-Aligned Reinforcement Learning), which post-trains quantile-output TSFMs directly on the costs of the decisions their forecasts induce, querying the existing decision system as a black box. … To turn quantile outputs into a trainable sampling policy, we propose quantile-guided exploration (QGE): the trainable model sets where to sample, while a frozen pretrained copy sets how widely to explore on each side, yielding complete forecast paths with differentiable log densities.",
+      "url": "https://arxiv.org/abs/2612.03928",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03686",
+      "title": "TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, we propose TraffiCL, a regime-aware continual learning framework for long-term traffic forecasting. … TraffiCL employs a shared Transformer-based forecasting backbone and a hierarchical domain-state routing mechanism to distinguish global traffic regimes from local operating states. … Dynamically expandable yet capacity-bounded experts enable selective knowledge reuse and distribution-specific adaptation while controlling model growth.",
+      "url": "https://arxiv.org/abs/2612.03686",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03125",
+      "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. … In this paper, we present the design and production deployment of native TimesFM (AI.FORECAST) and TabFM (AI.PREDICT) in BigQuery. … We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks.",
+      "url": "https://arxiv.org/abs/2612.03125",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03947",
+      "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. … The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts.",
+      "url": "https://arxiv.org/abs/2612.03947",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03109",
+      "title": "Air Pollution Nowcasting via Multimodal Learning with Temporal and Visual Data",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, we propose MULTIAIR (Multimodal learning for Air pollution nowcasting), a novel multimodal deep-learning method for PM2.5 nowcasting. … MULTIAIR addresses these challenges by: (S1) integrating satellite imagery to complement ground-based observations, (S2) employing learnable normalization to improve extreme-level predictions, and (S3) adopting curriculum learning for stable longer lead-time forecasting.",
+      "url": "https://arxiv.org/abs/2612.03109",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.03060",
+      "title": "Short-Term Forecasting of Subsurface Drainage Flow and Water-Table Depth Using Deep Learning",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Accurate short-term forecasting of agricultural subsurface drainage flow and water-table depth (WTD) can support adaptive water management. … This study developed and evaluated a long short-term memory (LSTM)-based deep neural network (DNN) for 1-, 3-, and 7-day prediction of flow and WTD under free and controlled drainage conditions using meteorological information and field observations from four southeastern Michigan fields. … Performance was evaluated through cross-validation using observed future weather inputs and compared with the process-based DRAINMOD model.",
+      "url": "https://arxiv.org/abs/2612.03060",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.02988",
+      "title": "AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, we propose an Adaptive Ocean Graph Learning and Bidirectional Mamba Network (AOG-Net) for regional SST prediction. … Given historical SST observations, AOG-Net first learns an initial graph over valid ocean grids using Gaussian-kernel similarity, and then adaptively refines the graph structure through a graph spiking attention mechanism. … The learned graph is used by graph convolutional layers to extract spatial representations, while a bidirectional Mamba module models temporal dependencies within the historical sequence.",
+      "url": "https://arxiv.org/abs/2612.02988",
+      "date_display": "2026-12-02"
+    },
+    {
+      "id": "scirep-s41598-026-81756-8",
+      "title": "Training-label selection shapes the value of stockout history in probabilistic retail sales forecasting",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: Stockout history may help forecast recorded sales, but its value can depend on which sales become training labels. … We examine this relationship in 2,385 FreshRetailNet-50 K series using six methods, four crossed conditions and five seeds. … The evidence concerns selected cohorts, including a 20-date primary test, and does not identify a universally preferable policy.",
+      "url": "https://doi.org/10.1038/s41598-026-81756-8"
+    },
+    {
+      "id": "ore-2a2b0778",
+      "title": "Equation-free probabilistic forecasting of activated sludge process dynamics for N 2O-aware aeration decision support",
+      "date": "2026-12-02",
+      "tag": "research",
+      "summary": "From the abstract: This work introduces an adaptive, equation-free probabilistic framework based on empirical dynamic modelling to address three linked questions: how accurately and how far ahead can reactor dynamics be forecast; do these forecasts outperform naïve sensor-based alternatives; and can they support state-dependent aeration recommendations? … Multiview state-space reconstruction and locally weighted forecasting were combined using a continuously updated 21-day observational library.",
+      "url": "https://doi.org/10.68336/2a2b0778"
+    },
     {
       "id": "mdpi-symmetry-18122024",
       "title": "Time Series Forecasting with Dependency-Aware Contrastive Learning and Retrieval-Enhanced Dynamic Prompt via Large Language Models",
@@ -43,6 +157,24 @@
       "summary": "From the press release: announced today at its annual Celosphere conference the new Enterprise AI Platform … a new family of specialized foundation models, now in private preview … Delphi Time forecasts values over time, such as sales order volumes for the next year.",
       "url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
       "date_display": "2026-12-02"
+    },
+    {
+      "id": "arxiv-2612.02827",
+      "title": "Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: This study investigates whether physical exercise data can serve as a transferable source domain for ruck march HR forecasting. … We formulate wearable-based HR forecasting as a multivariate, multi-horizon time-series prediction problem and evaluate in-domain training, zero-shot transfer, and transfer with ruck march fine-tuning across 10-, 30-, and 60-second horizons.",
+      "url": "https://arxiv.org/abs/2612.02827",
+      "date_display": "2026-12-01"
+    },
+    {
+      "id": "arxiv-2612.01811",
+      "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+      "date": "2026-12-01",
+      "tag": "research",
+      "summary": "From the abstract: We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. … The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments.",
+      "url": "https://arxiv.org/abs/2612.01811",
+      "date_display": "2026-12-01"
     },
     {
       "id": "arxiv-2612.00936",
@@ -256,7 +388,7 @@
       "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
       "date": "2026-11-30",
       "tag": "research",
-      "summary": "From the abstract: TS foundation models (TSFMs) can incorporate these drivers as covariates, but they are optimized for short-range forecasts and do not preserve a DS' long-term dynamical properties. … Here we show that they can be enhanced by covariates through a simple trick, treating them as additional, driving state variables as in a skew-product conceptualization of non-autonomous DS. … With this control-theory-inspired approach, we demonstrate that across multiple covariate TS forecasting tasks, our method matches or sometimes surpasses state-of-the-art TSFMs, without any further modification of the architecture or retraining of the model.",
+      "summary": "From the abstract: Most real world time series (TS) originate from some underlying dynamical system (DS), often with known external drivers or modulating factors like solar cycles or specific events. TS foundation models (TSFMs) can incorporate these drivers as covariates, but they are optimized for short-range forecasts and do not preserve a DS' long-term dynamical properties. … Here we show that they can be enhanced by covariates through a simple trick, treating them as additional, driving state variables as in a skew-product conceptualization of non-autonomous DS. … With this control-theory-inspired approach, we demonstrate that across multiple covariate TS forecasting tasks, our method matches or sometimes surpasses state-of-the-art TSFMs, without any further modification of the architecture or retraining of the model.",
       "url": "https://arxiv.org/abs/2611.41148",
       "date_display": "2026-11-30"
     },
@@ -499,7 +631,7 @@
       "title": "EARLY-ACT KP26 Stage A results: registered test of food price spike forecasts on hidden years (2020-2026)",
       "date": "2026-11-28",
       "tag": "research",
-      "summary": "From the registration description: Results of Stage A (the registered test on hidden years) of EARLY-ACT KP26 … Registered verdicts, 3 months ahead, target months 2020-01 to 2026-11, 516,400 forecasts in 81 countries … H4 not supported (rainfall, Holm p 0.131)",
+      "summary": "From the registration description (registrant's own report, not peer reviewed): Results of Stage A (the registered test on hidden years) of EARLY-ACT KP26 … Registered verdicts, 3 months ahead, target months 2020-01 to 2026-11, 516,400 forecasts in 81 countries … H1a supported (11.3% less error than no change) … H4 not supported (rainfall, Holm p 0.131)",
       "url": "https://doi.org/10.17605/osf.io/q3my5",
       "date_display": "2026-11-28"
     },
