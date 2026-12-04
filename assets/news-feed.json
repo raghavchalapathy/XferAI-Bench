@@ -1,13 +1,175 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.34-review-20261203-nf1/news_feed_v3.34.1.json",
-    "source_sha256": "af9302187b76ab3c76beafa91b49d3cead305a09962a141f7f6af75e0df4ecdb",
-    "review": "factory/inbox/reviewer/news-feed-v3.34-review-20261203-nf1/review.json",
-    "review_sha256": "c467b8f0297e9108d71277393523367186b41f3b18aa241aea3d5a9bf466a1fa",
+    "source": "factory/inbox/reviewer/news-feed-v3.35-review-20261204-nf1/news_feed_v3.35.2.json",
+    "source_sha256": "d7eaa089be891e8a46cbcd4a824a0cf0bdd536249fbb4237ef2e62563b6b9641",
+    "review": "factory/inbox/reviewer/news-feed-v3.35-review-20261204-nf1/review-v1.1.json",
+    "review_sha256": "cba2a8e79267d50fc3601eba90f91d40c4141cfd4fa29d0c140a67745781416d",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-info-17121246",
+      "title": "Long-Term Retail Demand Forecasting: Introducing D-Dense, a Mixture of Trending MLP-Based Architectures",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Following this trend, the current work analyzes the most prevalent MLP models and proposes a new architecture, the Decomposer-Dense (D-Dense) model. … D-Dense integrates core components of the aforementioned models, specifically mixing rounds as proposed by the TSMixer model and the Residual component and overall workflow of the TiDE design. … The presented models are optimized and tested on a practical forecasting problem that emulates real-world scenarios.",
+      "url": "https://doi.org/10.3390/info17121246",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "jfm-fut-70157",
+      "title": "Textual Regression for Realized Volatility: A Model for Long‐Term Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: We estimate multi‐horizon textual regressions for three agricultural commodities using news embeddings from large language models of varying architecture and scale. … Comparisons with models pre‐trained only on data preceding each forecast year show no evidence of look‐ahead bias.",
+      "url": "https://doi.org/10.1002/fut.70157",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "researchsquare-rs-11780477-v1",
+      "title": "FractalMamba-VaR: Multifractal-Conditioned Selective State-Space Learning for Multi-Horizon Tail-Risk Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes FractalMamba-VaR, a multifractal-conditioned selective state-space network for multi-horizon tail-risk forecasting. … The framework extracts dynamic multifractal descriptors using multifractal detrended fluctuation analysis and incorporates them directly into the parameter-generation process of Mamba, enabling state-dependent regulation of memory updates. … A non-crossing quantile output layer supports coherent forecasts across multiple risk levels.",
+      "url": "https://www.researchsquare.com/article/rs-11780477/v1",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "researchsquare-rs-11962542-v1",
+      "title": "Solar power forecasting transfers across climate zones without retraining",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Here we show that HelioCast, which downscales NVIDIA Earth-2 global weather forecasts to kilometer scale and is pretrained on data pooled across plants, forecasts plant power a week ahead without local retraining. … These results support forecasting at new plants using one week of local observations. … HelioCast combines forecasts from publicly released weather models with plant records and provides a reference architecture for week-ahead forecasting at solar plants.",
+      "url": "https://www.researchsquare.com/article/rs-11962542/v1",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "sae-2026-99-2816",
+      "title": "A DSTFormer-Based Spatiotemporal Traffic Flow Prediction Model",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: To overcome this problem, a new traffic flow forecasting framework is proposed. … Then, use the time attention mechanism based on Transformer to learn the long-range dependence in the traffic sequence. … After that, the model introduces an adaptive graph generation module to dynamically capture the spatial relationship between nodes, so as to effectively alleviate the limitations of the fixed graph structure.",
+      "url": "https://saemobilus.sae.org/papers/a-dstformer-based-spatiotemporal-traffic-flow-prediction-model-2026-99-2816",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.04974",
+      "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. … Existing Time Series Foundation Models (TSFMs), however, entangle pattern and reliability matching with local dynamics extrapolation in one high-capacity backbone, incurring heavy parameter and computational overhead. … Following this principle, we propose Fit2Mix, concentrating all cross-source pretraining into a hierarchical matching readout of only 2,430 (2.4K) shared parameters.",
+      "url": "https://arxiv.org/abs/2612.04974",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.05032",
+      "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. … Consequently, we study yearly forecasting as a concrete application of this theory. … Following our developed theory, we introduce GRAIN, a specialist prior-data fitted network trained on simulations from a posterior-informed prior estimated from real yearly series.",
+      "url": "https://arxiv.org/abs/2612.05032",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.05039",
+      "title": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. … Sobolev Loss modifies only the training objective, leaving model architectures and inference procedures unchanged.",
+      "url": "https://arxiv.org/abs/2612.05039",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.05476",
+      "title": "The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Tokenized time-series foundation models quantize continuous values into a finite vocabulary before sequence modeling. … We develop a finite-sample theory of how large that vocabulary should be, separating input resolution (how finely history is read) from output resolution (how finely forecasts are stated). … A second theorem prices the output side: estimators that reserve a fixed prior mass on every output cell regardless of the data admit a finite optimal output vocabulary growing as the square root of the label count.",
+      "url": "https://arxiv.org/abs/2612.05476",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.04835",
+      "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. … We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks.",
+      "url": "https://arxiv.org/abs/2612.04835",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.05159",
+      "title": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: We introduce MTS-CFM, a multivariate time series causal foundation model that forecasts every variable of the system, both the outcome and all covariates, over a multi-step horizon under a planned treatment sequence. … Given an individual's history, a context set of related trajectories, and the treatment plan, it predicts the entire horizon in one forward pass without fine-tuning. … MTS-CFM is trained entirely on synthetic trajectories sampled from a prior over temporal structural causal models with explicit treatment assignment.",
+      "url": "https://arxiv.org/abs/2612.05159",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.05357",
+      "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: We propose a mean-reverting neural controlled stochastic differential equation (ReC-SDE) that decomposes the latent drift into learnable coordinate wise mean reversion and an observation path controlled neural term, while retaining multiplicative latent diffusion. … We further introduce a heteroskedastic extension (HReC-SDE) with a novel variance augmented diffusion mechanism that decouples the overall magnitude of stochastic variation from its coordinate-wise modulation.",
+      "url": "https://arxiv.org/abs/2612.05357",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "arxiv-2612.04903",
+      "title": "Gaussian process forecasting of fiscal revenue: probabilistic forecasts from short annual series",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Budget offices forecast fiscal revenue from short annual series and many collinear candidate predictors. … Gaussian process (GP) regression suits this setting: it learns a flexible relation between revenue growth and economic indicators from few observations and returns a full predictive distribution. … We give, to our knowledge, the first out-of-sample evaluation of GP regression for fiscal revenue.",
+      "url": "https://arxiv.org/abs/2612.04903",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "scirep-s41598-026-80295-6",
+      "title": "A univariate cubic recurrent rational fractal model for time series prediction: integration with ARIMA and decision tree forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: This work presents a new class of univariate cubic recurrent rational fractal model, constructed using a recurrent iterated function system. … Furthermore, the model is integrated with ARIMA-based time series forecasting and decision tree prediction, and the predictions are subsequently interpolated using the CRRFM to maintain smoothness and structural characteristics.",
+      "url": "https://doi.org/10.1038/s41598-026-80295-6",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "envsci-eur-s12302-026-01599-y",
+      "title": "Dynamic hypergraph meta-learning for next-day PM2.5 forecasting across an uneven monitoring network in Bangladesh",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: This study developed a bidirectional long short-term memory–dynamic hypergraph neural network (BiLSTM–DHNN) with Reptile meta-learning to forecast next-day mean PM 2.5 at fourteen stations, seven in Dhaka and seven dispersed across other divisions. … Ablation showed that the hypergraph improved accuracy chiefly in the densely monitored Dhaka-area cluster, whereas meta-learning did so chiefly at stations with fragmented records. … When dispersed stations’ local records were halved, most retained much of their skill, particularly when the rest of the network kept full records.",
+      "url": "https://doi.org/10.1186/s12302-026-01599-y",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "researchsquare-rs-10894083-v1",
+      "title": "TS-DFC: Trend-Seasonal Residual Decoupled Frequency Calibration for Test-Time Adaptation in Time Series Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Time series forecasting models often degrade when facing non-stationary test distributions. … Parameter-efficient test-time adaptation (TTA) mitigates this issue by keeping the forecasting backbone frozen and updating only a small number of calibration parameters. … In this paper, we propose Trend-Seasonal Residual Decoupled Frequency Calibration (TS-DFC).",
+      "url": "https://www.researchsquare.com/article/rs-10894083/v1",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "zenodo-24801155",
+      "title": "Reproducibility Package for Path-Adaptive Conformal Inference for Neural Multi-Step Forecasting Under Distribution Drift and Delayed Feedback",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the record description (self-published reproducibility package; the associated article was not located): The study introduces Path-Adaptive Conformal Inference (Path-ACI), a forecasting uncertainty calibration framework designed to construct simultaneous prediction intervals for complete multi-step forecast trajectories under distribution drift and delayed feedback. … The theoretical framework establishes a distribution-free long-run path miscoverage bound applicable to arbitrary data sequences and forecasting models under the stated assumptions.",
+      "url": "https://doi.org/10.5281/zenodo.24801155",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "hf-digilab-ai-bantham-4-7m",
+      "title": "Bantham-4.7M and Bantham-1.2M: small probabilistic forecasters for engineering time series (Hugging Face model pages, digiLab-ai)",
+      "date": "2026-12-03",
+      "tag": "industry",
+      "summary": "From the model card: Bantham forecasts several channels of one asset at once: the targets, measurements seen only in the past, and inputs known in advance such as a setpoint, a schedule or a flight plan. … It runs on a CPU through ONNX Runtime, with no PyTorch. … It is not a general-purpose forecaster. … It is zero-shot: it has not seen your asset.",
+      "url": "https://huggingface.co/digiLab-ai/bantham-4.7M",
+      "date_display": "Repo created 2026-12-03 (UTC)"
+    },
     {
       "id": "solvoyo-new-product-forecasting-20261203",
       "title": "New Product Forecasting: How to Forecast a Product That Has Never Sold (Solvoyo blog)",
