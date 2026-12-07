@@ -1,13 +1,139 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.35-review-20261204-nf1/news_feed_v3.35.2.json",
-    "source_sha256": "d7eaa089be891e8a46cbcd4a824a0cf0bdd536249fbb4237ef2e62563b6b9641",
-    "review": "factory/inbox/reviewer/news-feed-v3.35-review-20261204-nf1/review-v1.1.json",
-    "review_sha256": "cba2a8e79267d50fc3601eba90f91d40c4141cfd4fa29d0c140a67745781416d",
+    "source": "factory/inbox/reviewer/news-feed-v3.36-review-20261207-nf1/news_feed_v3.36.1.json",
+    "source_sha256": "23ac41054a2860bc568ba6653ca1858d649a67cacd9c12ac812ce7d05d4a5589",
+    "review": "factory/inbox/reviewer/news-feed-v3.36-review-20261207-nf1/review.json",
+    "review_sha256": "83af2e949bc3f9f501e2ccb22d294dbf29260abb054732d47bb9506092329464",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "peerj-cs-4179",
+      "title": "A fusion learning framework for influenza forecasting: multivariate decomposition with regularized kernel ridge regression",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes regulated weighted kernel ridge regression (RWKRidge), a novel fusion model that integrates a regulated generalized ridge model (GRM) with a weighted kernel ridge regression framework. … This study presents a feature selection technique using recursive feature elimination (RFE) in conjunction with the Ridge model. … Additionally, an optimum multi-variate variational mode decomposition (OMVMD) is designed to enhance prediction accuracy.",
+      "url": "https://doi.org/10.7717/peerj-cs.4179",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "jf-for-70249",
+      "title": "A Group‐Penalized Partial Functional Model for Market Volatility Forecasting",
+      "date": "2026-12-06",
+      "tag": "research",
+      "summary": "From the abstract: We develop a partially functional linear forecasting model that represents market and macroeconomic indicators as functional predictors and industry indicators as scalar predictors. … The proposed Partial Functional Group LASSO (PFGL) approach combines PCA and FPCA based factor extraction with group‐level selection, and we establish prediction consistency for the resulting two‐stage predictor under suitable regularity conditions.",
+      "url": "https://doi.org/10.1002/for.70249",
+      "date_display": "2026-12-06"
+    },
+    {
+      "id": "zenodo-24845379",
+      "title": "RC-EIAM: Reproducibility Archive for Reliability-Constrained Effective-Information Adaptive Memory for Probabilistic Time-Series Forecasting under Distribution Shift",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the record description: This repository contains the research software, input datasets, experimental results and reproducibility documentation associated with the manuscript entitled “Reliability-constrained effective-information adaptive memory for probabilistic time-series forecasting under distribution shift.” RC-EIAM is a model-independent method for calibrating probabilistic prediction intervals using effective-information adaptive memory and separate lower- and upper-tail corrections. … The archive supports the evaluation of RC-EIAM across 40 time series comprising synthetic data, electricity demand, streamflow and coastal water levels.",
+      "url": "https://doi.org/10.5281/zenodo.24845379",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "hf-autogluon-fev-text-datasets",
+      "title": "fev-text: a benchmark of forecasting scenarios with text context (autogluon/fev_text_datasets on Hugging Face; fev pull request #239)",
+      "date": "2026-12-04",
+      "tag": "industry",
+      "summary": "From the Amazon Science blog post: We evaluate text-aided forecasting on fev-text, a new benchmark of real and simulated forecasting scenarios and text context, which we developed. … The fev-text benchmark includes real and simulated forecasting scenarios with text context, sorted into seven families, such as planned events, capacity changes, and irrelevant text that should be ignored.",
+      "url": "https://huggingface.co/datasets/autogluon/fev_text_datasets",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07658",
+      "title": "Fast and accessible day-ahead electricity price forecasting with next-generation reservoir computing",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: This paper presents the first application of next-generation reservoir computing (NG-RC) to day-ahead electricity price forecasting, establishing an accessible, fast, and industry-ready framework built exclusively on publicly available data. … By combining deterministic time-delay feature embeddings with key exogenous drivers, including fuel and carbon prices, calendar encodings, load indicators, and renewable generation forecasts, NG-RC captures nonlinear market dynamics via closed-form ridge regression, eliminating gradient-based backpropagation, random weight initialization, and extensive hyperparameter tuning.",
+      "url": "https://arxiv.org/abs/2612.07658",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07602",
+      "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Reading a forecasting task, a language model can judge which real-world rules govern it: a closed store sells nothing, a running total never decreases, an electricity price moves with the published load forecast. … How can we check such judgments and translate them into the language of a frozen TSFM? We propose RuleCast, which translates these judgments (laws) into the interface of a frozen TSFM: it (1) drops every law that the history refutes, (2) translates the rest by one of three generic operators, projecting the output, re-representing the input, or adding the effect of a driving covariate, chosen per model interface, and (3) keeps a translation only if it improves a backtest that ends before the forecast period. … It needs no training and at most one language-model call per task and model.",
+      "url": "https://arxiv.org/abs/2612.07602",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07577",
+      "title": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: To address these issues, we propose PRISM, a two-stage framework that combines learned observation-process modeling with direct latent state inference. … First, a Temporal Point Process (TPP)-based Missingness Sampler treats each irregular observation as an event governed by learnable conditional intensity functions with cross-variable interactions, thereby generating structured training views that better match real-world observation patterns. … Second, a Multi-Scale Latent-State Imputer aggregates irregular evidence at multiple temporal scales through locality-aware cross-attention with adaptive gating.",
+      "url": "https://arxiv.org/abs/2612.07577",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07475",
+      "title": "Robust LSTM Forecasting through Iterative Outlier Cleaning",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Long short-term memory (LSTM) networks are widely used for time series forecasting, but outliers can severely degrade their performance by distorting data standardization, influencing parameter estimation, and propagating through the input windows used for prediction. … We propose a robust LSTM (robLSTM) that combines median-based standardization, the Huber loss, and iterative cleaning of the observed series using one-step-ahead predictions. … The cleaning relies on a redescending Hampel function and is alternated with model training.",
+      "url": "https://arxiv.org/abs/2612.07475",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07372",
+      "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. … The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. … We release the system as an open-source package.",
+      "url": "https://arxiv.org/abs/2612.07372",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07369",
+      "title": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Probabilistic time-series forecasting needs prediction intervals with distribution-free coverage guarantees. … We introduce LaCQF (Lagrangian Conformal Quantile Forecaster), which casts the two one-sided coverage requirements as explicit constraints of a stochastic program whose exact penalties are per-side pinball objectives. … From this one program LaCQF derives three components: a calibration-aware Lagrangian training loss for the quantile backbone, asymmetric margins warm-started per (horizon, variable) cell by split conformal on the validation set, and an online update that shifts each side's margin tensor by a pooled, multiplier-type step, so that an over-covered side can tighten on its own.",
+      "url": "https://arxiv.org/abs/2612.07369",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07212",
+      "title": "IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: We ask whether a standard decoder-only Transformer, without irregularity-specific architectural modules, can instead handle irregularity through its input sequence. … We introduce IRMA (Irregular Records Modeled with Attention), which handles forecasting and classification directly from observations. … IRMA processes observation tokens encoding times, values, and channels, with forecast request tokens in the same sequence specifying target channels and future times.",
+      "url": "https://arxiv.org/abs/2612.07212",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.07139",
+      "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Are their forecasts more usable? We present UseCast, a zero-shot benchmark that asks each forecast three kinds of question, fixed in advance. … UseCast has 55 tasks from public data whose evaluation windows all lie in 2026, after the release of every model we test, plus the 100 fev-bench tasks and 32 synthetic tasks.",
+      "url": "https://arxiv.org/abs/2612.07139",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.06773",
+      "title": "How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Tropical cyclone intensity forecasts can draw on both a storm's recent pressure history and its surrounding environment. … Yet adding environmental context, such as satellite imagery or reanalysis data, does not necessarily improve a forecasting model based on pressure alone. … We propose State-Correction Forecasting (StCF), which preserves an explicit pressure-history pathway and lets context act through a gated additive correction.",
+      "url": "https://arxiv.org/abs/2612.06773",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "amazon-chronos-3-20261204",
+      "title": "Chronos-3: Amazon releases an open-weights time series foundation model that can be steered with natural language (Amazon Science blog; five sizes on Hugging Face)",
+      "date": "2026-12-04",
+      "tag": "industry",
+      "summary": "From the Amazon Science blog post: Chronos-3 comes in five model sizes (Tiny, Mini, Small, Base, and Large) … Chronos-3 includes a text encoder that converts text into tokens, which are added as prefix tokens to the time series tokens. … Chronos-3 is available as open weights under the Apache 2.0 license",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "date_display": "2026-12-04"
+    },
     {
       "id": "mdpi-info-17121246",
       "title": "Long-Term Retail Demand Forecasting: Introducing D-Dense, a Mixture of Trending MLP-Based Architectures",
