@@ -1,13 +1,184 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.36-review-20261207-nf1/news_feed_v3.36.1.json",
-    "source_sha256": "23ac41054a2860bc568ba6653ca1858d649a67cacd9c12ac812ce7d05d4a5589",
-    "review": "factory/inbox/reviewer/news-feed-v3.36-review-20261207-nf1/review.json",
-    "review_sha256": "83af2e949bc3f9f501e2ccb22d294dbf29260abb054732d47bb9506092329464",
+    "source": "factory/inbox/reviewer/news-feed-v3.37-review-20261208-nf1/news_feed_v3.37.1.json",
+    "source_sha256": "86e68ad29c258193b874c78c9dfb426892b469cafaf8dbadfbc9ef680758a98d",
+    "review": "factory/inbox/reviewer/news-feed-v3.37-review-20261208-nf1/review.json",
+    "review_sha256": "9b5fec88a10625d8daec5eaa2af4e5be2c3778b50a942276842ee8aeb9a05946",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11622968-v1",
+      "title": "Residual Complementarity and Causal Adaptive Ensembling for Cross-Market Electricity Price Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: We ask whether a period-based predictor improves an electricity-price ensemble that includes pretrained and domain models. … We evaluate exogenous-gated period modeling with causal adaptive ensembling (EGP–CAE).",
+      "url": "https://doi.org/10.21203/rs.3.rs-11622968/v1",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "mdpi-su-182412545",
+      "title": "A Dynamic Early Warning Framework of Algal Blooms Assisted by Multivariate Time–Frequency Water Quality Characteristics",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: In this study, a hybrid early warning framework is developed by integrating tendency and anomaly analyses to forecast the Chlorophyll-a (Chl-a) variation tendencies and capture the time–frequency anomaly features for algal bloom identification in advance. … The combination of dynamic anomaly scores and energy percentages, as time–frequency indicators, indicates that the multivariate time–frequency anomaly features can visually portray the evolution of algal blooms and scientifically judge the occurrence of algal blooms with dynamic attention and alert thresholds to evaluate eutrophication status.",
+      "url": "https://doi.org/10.3390/su182412545",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "mdpi-pr-14243998",
+      "title": "Ultra-Short-Term Wind Power Forecasting Based on Multi-Scale Temporal Feature Fusion and Interpretability Analysis",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: To address the multi-scale dynamics of wind power time series, redundancy in meteorological inputs, and the difficulty of assessing potential electricity market deviation risks based on forecasting errors, this study proposes an ultra-short-term wind power forecasting method integrating multi-scale temporal feature extraction and hyperparameter optimization, together with a deviation-tolerance-based risk evaluation framework. … Next, a hybrid CNN–TCN–Transformer model is developed to extract local dynamic features, temporal dependencies, and global correlations, respectively.",
+      "url": "https://doi.org/10.3390/pr14243998",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "mdpi-en-19245976",
+      "title": "Day-Ahead Load Forecasting Method for Industrial and Commercial Parks Based on Multi-Feature Time-Segment Matching",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Optimal control of user-side energy storage systems heavily relies on high-precision day-ahead load forecasting. … This paper analyzed the coupling laws of temperature, season and schedule on the amplitude, curve shape and temporal fluctuation of loads, and proposed a day-ahead load forecasting method for industrial and commercial parks based on multi-feature time-segment optimal matching: a four-dimensional feature framework covering season, schedule, hour and temperature was constructed.",
+      "url": "https://doi.org/10.3390/en19245976",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "cr-10-37082-ijirmps-v14-i6-233263",
+      "title": "A Reproducible SAP-Structured FP&A Dataset and Forecasting Benchmark for Single-Enterprise Financial Planning",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Public financial datasets rarely bring together the three elements required for an enterprise FP&A cycle: accounting actuals linked to organisational dimensions, a sufficient fiscal history, and a plan that is fixed before the actual period is observed. … To address this gap, we release a synthetic dataset and benchmark designed around this requirement.",
+      "url": "https://doi.org/10.37082/ijirmps.v14.i6.233263",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "cr-10-1515-itit-2026-0042",
+      "title": "Trust-aware resilient load forecasting and risk warning in industrial IoT distribution networks",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Industrial IoT distribution networks depend on continuously collected operational data, but unreliable sensing, communication disruptions, malicious manipulation, and unnecessary transmission of sensitive measurements can weaken both digital trust and system resilience. … This paper proposes a trust-aware resilient forecasting and risk-warning framework that integrates dynamic observation-level trust assessment with edge-oriented Informer–XGBoost fusion.",
+      "url": "https://doi.org/10.1515/itit-2026-0042",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "cr-10-1038-s41598-026-81363-7",
+      "title": "CNN-ResLSTM-ConNet: a novel hybrid deep learning model for peak electricity demand forecasting of national grid",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Precise forecasting of daily peak electricity demand is fundamental for ensuring the stability, economic operation, and strategic planning of a national power grid. … This study proposes a novel hybrid deep learning model, termed CNN-ResLSTM-ConNet, to address this gap for forecasting the daily peak electricity demand of the Bangladesh national power grid.",
+      "url": "https://doi.org/10.1038/s41598-026-81363-7",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "mdpi-info-17121262",
+      "title": "QSSM: Query-Conditioned State Space Modeling for Wind Power Forecasting",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Wind power forecasting plays a crucial role in the stable operation and security of power systems. … To address this limitation, we propose a Query-conditioned State Space Model framework (QSSM) for flexible multi-horizon wind power forecasting.",
+      "url": "https://doi.org/10.3390/info17121262",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "mdpi-app-162312112",
+      "title": "Load and PV Forecasting Using Federated Learning with Game-Theoretic Battery Dispatch Coordination in Multi-Microgrid Systems",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: This paper presents a game-theoretic framework for federated load and photovoltaic (PV) forecasting and battery dispatch coordination in multi-microgrid systems. … The framework is evaluated in MATLAB 2021a on a three-microgrid residential–commercial–industrial cluster over 120 synthetic days with ten paired initialization seeds, and is benchmarked against isolated operation, uncoordinated dispatch, FedAvg, FedProx, Scaffold, a centralized forecasting upper bound, and a contribution-aware variant without coordination.",
+      "url": "https://doi.org/10.3390/app162312112",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "mdpi-analytics-5040060",
+      "title": "From Prediction to Prescription in Inventory Analytics with Demand-Aware Forecasting and Policy Backtesting",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Turning time series predictions into defensible operational decisions requires more than minimizing forecast error. … This study develops and evaluates an auditable predictive and prescriptive analytics framework for 12 priority medical diagnostics stock keeping units (SKUs), with 156 weekly observations per SKU and 1872 SKU week observations in total.",
+      "url": "https://doi.org/10.3390/analytics5040060",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "cr-10-1111-jfpe-70906",
+      "title": "An Adaptive Spatial–Temporal Transformer‐Based Model for Multi‐Output Temperature Forecasting of Stored Grain",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Reducing grain losses during production and storage is becoming increasingly important as the global food security situation becomes critical. … Motivated by this, an adaptive spatial–temporal Transformer‐based model is proposed, which can perform spatial–temporal feature extraction in parallel, while without the requirement of external prior knowledge.",
+      "url": "https://doi.org/10.1111/jfpe.70906",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "cr-10-1111-exsy-70526",
+      "title": "Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Federated spatiotemporal forecasting is essential for intelligent transportation expert systems but faces substantial reliability challenges due to spatial out‐of‐distribution (OOD) shifts across diverse cities and temporal concept drifts induced by extreme environmental fluctuations. … To address these challenges, we propose FedCaM‐ST, a resilient federated meta‐hypernetwork expert system structured as an end‐to‐end dual information constraint framework.",
+      "url": "https://doi.org/10.1111/exsy.70526",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "cr-10-1088-2631-8695-aecb1c",
+      "title": "Difference-Gated Residual Temporal Convolutional Networks for One-Step Forecasting of Vibrating-Wire Gauge Frequency in Metro-Station Deep Excavations",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Short-term forecasting of vibrating-wire gauge frequency supports interpretation of reinforcement response in metro-station deep excavations. … This study proposes a parameter-efficient Difference-Gated Residual Temporal Convolutional Network (DGR-TCN) for one-record-ahead forecasting of single-gauge frequency records.",
+      "url": "https://doi.org/10.1088/2631-8695/aecb1c",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "cr-10-1002-ese3-70715",
+      "title": "Reliability‐Oriented Strategy‐Aware Multi‐Horizon Forecasting of Daily Natural Gas Demand for Operational Scheduling: A Hybrid Attention‐Time‐Series Mixer‐Seq2Seq Model",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Accurate multiday natural gas (NG) demand forecasting is essential for operational scheduling. … Despite recent advancements, the interactions between forecasting strategies and model architectures, as well as their effects on errors across forecast horizons, remain insufficiently explored.",
+      "url": "https://doi.org/10.1002/ese3.70715",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "arxiv-2612.11406",
+      "title": "ExoMend: Plug-in Residual Correction for Irregular Time Series Forecasting with Exogenous Variables",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Exogenous variables can help predict a target, but can they also help correct a forecast that already uses them? … We study this question in irregular time series and propose ExoMend, a plug-in adapter for frozen forecasters. … Its first stage predicts forecast errors from deviations between the forecast and past target values, together with recent exogenous observations.",
+      "url": "https://arxiv.org/abs/2612.11406",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "arxiv-2612.11141",
+      "title": "Coherent Bayesian two-sex mortality forecasts for annuities and retirement ages",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: We propose a Bayesian model for forecasting female and male mortality jointly, motivated by annuity pricing and pension policy. … The logits of the death probabilities share a common level, modelled through an intrinsic Gaussian Markov random field on the age-year lattice, and differ by a mean-reverting gap with a damped trend. … We obtain coherent forecasts using an efficient Markov chain Monte Carlo algorithm that exploits the sparse prior precision.",
+      "url": "https://arxiv.org/abs/2612.11141",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "arxiv-2612.10921",
+      "title": "Mind the Gap: Isolating, Assessing and Improving Cross-Variate In-Context Learning for Multivariate Time-Series Foundation Models",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Multivariate Time-Series Foundation Models (TSFMs) are credited with cross-variate In-Context Learning (ICL), yet forecasting benchmarks cannot isolate it: they score within-variate extrapolation (a model's \"X-mind\") and cross-variate ICL (its \"Y-mind\") jointly, so neither success nor failure can be clearly attributed. … We bridge this evaluation gap with the Noise Test, which silences the X-mind by construction, and Nowcasting, a practical task that carries the question to real data through disjoint contexts. … A simple NaN-delimiter strategy makes Nowcasting accessible without retraining, but its gains stay bounded by these limitations.",
+      "url": "https://arxiv.org/abs/2612.10921",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "arxiv-2612.10678",
+      "title": "VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: To address this issue, this paper proposes VOLT, a covariate-informed foundation model for universal time-series forecasting of power systems. … VOLT supports zero-shot forecasting for load, photovoltaic (PV) generation, and wind power generation with variable input/output lengths, variable numbers of covariates, and different temporal resolutions.",
+      "url": "https://arxiv.org/abs/2612.10678",
+      "date_display": "2026-12-07"
+    },
+    {
+      "id": "arxiv-2612.10393",
+      "title": "Compact Second-Scale Vital-Sign Forecasting via Persistence-Anchored Residual Learning",
+      "date": "2026-12-07",
+      "tag": "research",
+      "summary": "From the abstract: Short-horizon forecasting of physiological vital signs is essential for real-time signal quality assurance and early anomaly detection in intensive care units. … This paper investigates persistence-anchored residual learning, a compact modeling framework that constrains neural forecasters to inherit the stability of persistence baselines while learning context-dependent corrections. … We evaluate this approach on four 1 Hz physiological channels from the BIDMC dataset: heart rate (HR), pulse rate (PULSE), respiratory rate (RESP), and oxygen saturation (SpO$_2$).",
+      "url": "https://arxiv.org/abs/2612.10393",
+      "date_display": "2026-12-07"
+    },
     {
       "id": "peerj-cs-4179",
       "title": "A fusion learning framework for influenza forecasting: multivariate decomposition with regularized kernel ridge regression",
@@ -18,6 +189,33 @@
       "date_display": "2026-12-07"
     },
     {
+      "id": "mdpi-f-17121473",
+      "title": "A Physics-Guided Mamba Model for Leaf Moisture Forecasting of Aquilaria sinensis Under Drought Stress",
+      "date": "2026-12-06",
+      "tag": "research",
+      "summary": "From the abstract: Monitoring leaf moisture content (LMC) in Aquilaria sinensis is useful for drought management and artificial resin induction, but destructive sampling limits repeated measurements. … We developed PG-Mamba, a physics-guided time-series model for short-term LMC forecasting under natural understory conditions.",
+      "url": "https://doi.org/10.3390/f17121473",
+      "date_display": "2026-12-06"
+    },
+    {
+      "id": "arxiv-2612.09949",
+      "title": "RECAST: Context-Aware Forecast Revision via Large Language Models",
+      "date": "2026-12-06",
+      "tag": "research",
+      "summary": "From the abstract: Multimodal time series forecasting requires jointly reasoning over numerical history and textual context. … Existing time series foundation models (TSFMs) provide numerical precision but ignore text, while large language models (LLMs) understand context but struggle with numerical accuracy. … These findings motivate RECAST, a simple yet effective framework where an LLM directly revises TSFM predictions given textual context.",
+      "url": "https://arxiv.org/abs/2612.09949",
+      "date_display": "2026-12-06"
+    },
+    {
+      "id": "arxiv-2612.09799",
+      "title": "Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting",
+      "date": "2026-12-06",
+      "tag": "research",
+      "summary": "From the abstract: Reliable probabilistic load forecasting supports safe day-ahead grid operation, yet forecasters trained on rich data often face degraded inputs at deployment. … We propose a unified framework that separates preprocessing, the predictive model, and the uncertainty operator, making the placement of uncertainty a controllable design variable. … Any model can be paired with a modular placement, which appends residual quantiles to a deterministic forecast, or an integrated placement, which learns the quantiles inside the model.",
+      "url": "https://arxiv.org/abs/2612.09799",
+      "date_display": "2026-12-06"
+    },
+    {
       "id": "jf-for-70249",
       "title": "A Group‐Penalized Partial Functional Model for Market Volatility Forecasting",
       "date": "2026-12-06",
@@ -25,6 +223,123 @@
       "summary": "From the abstract: We develop a partially functional linear forecasting model that represents market and macroeconomic indicators as functional predictors and industry indicators as scalar predictors. … The proposed Partial Functional Group LASSO (PFGL) approach combines PCA and FPCA based factor extraction with group‐level selection, and we establish prediction consistency for the resulting two‐stage predictor under suitable regularity conditions.",
       "url": "https://doi.org/10.1002/for.70249",
       "date_display": "2026-12-06"
+    },
+    {
+      "id": "arxiv-2612.08765",
+      "title": "Bantham : a set of small probabilistic forecasters for engineering time series",
+      "date": "2026-12-05",
+      "tag": "research",
+      "summary": "From the abstract: Bantham is a set of small probabilistic forecasters built for that question and trained on engineering and physical data. … Version 0 has two members, with 1.2M and 4.7M parameters. … Each reads the inputs an operator has planned and returns joint sample paths that respect physical bounds, so the probability of an event, and when it is likely to happen, can be read straight from the forecast.",
+      "url": "https://arxiv.org/abs/2612.08765",
+      "date_display": "2026-12-05"
+    },
+    {
+      "id": "arxiv-2612.08457",
+      "title": "SPECTOR: Spectral Tree Operator Realization for Time-Series Priors",
+      "date": "2026-12-05",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models increasingly rely on synthetic data to supplement limited real-world corpora and to improve the scale and diversity of pretraining. … Yet existing generators face a trade-off: compositional kernels offer rich diversity but require cubic-time covariance factorization, while fast parametric simulators scale linearly at the cost of narrower structure and weaker transfer. … We introduce SPECTOR (SPECtral Tree Operator Realization), a realization compiler for compositional time-series priors that resolves this trade-off.",
+      "url": "https://arxiv.org/abs/2612.08457",
+      "date_display": "2026-12-05"
+    },
+    {
+      "id": "mdpi-electronics-15235718",
+      "title": "A CFD-Informed Framework for 30-Min Peak-Temperature Forecasting and Budget-Constrained Sensor Placement in Indoor Substations",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Room air temperature monitoring in indoor substations depends strongly on sensor placement, yet overheating experiments are impractical in energised rooms, and dense sensor arrays are costly. … This study proposes an offline framework that couples three-dimensional computational fluid dynamics (CFD), long short-term memory (LSTM) forecasting, and reinforcement learning-based sensor placement over a 300-point room air candidate pool, using five simulated normal-operation days and two days with controlled transformer overheating pulses.",
+      "url": "https://doi.org/10.3390/electronics15235718",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "mdpi-app-162312063",
+      "title": "Incident-Aware Spatiotemporal Traffic Forecasting Using a Four-Channel Hybrid Graph and K-Hop Event Propagation",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Traffic incidents alter traffic conditions on surrounding roads, complicating traffic speed forecasting. … This study constructs a GAT-based spatiotemporal forecasting framework and examines the effects of its components through incident-specific evaluations.",
+      "url": "https://doi.org/10.3390/app162312063",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "mdpi-ai-7120522",
+      "title": "Epidemic-Phase-Conditioned Spatiotemporal–Contextual Models for Regional Respiratory Infection Incidence Forecasting: Architecture, Benchmarking, and Ablation Studies in Spain and Europe",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: This study investigates one-week-ahead respiratory infection forecasting using an epidemic-phase-conditioned residual correction framework integrating recurrent temporal representations, explicit epidemic descriptors, spatial connectivity, and meteorological context. … A preliminary sensitivity analysis motivates the selection of a 14-week lookback, followed by a 52-week chronological validation using causal imputation and observed-target scoring.",
+      "url": "https://doi.org/10.3390/ai7120522",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "mdpi-agriculture-16232677",
+      "title": "Short-Term Air Temperature Forecasting and Reliability Assessment in a Lily Greenhouse",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: When greenhouse sensor readings arrive late or stop, a temperature forecast may lose accuracy or become unavailable. … We used lily greenhouse monitoring records from Lingyuan, China, to forecast the 5 min mean air temperature 5–120 min ahead.",
+      "url": "https://doi.org/10.3390/agriculture16232677",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-58776-ijitcsa-v4i3-267",
+      "title": "Open Air-Quality Forecasting under Sensor Sparsity with Mask-Aware Multimodal Stacking",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Air-quality forecasting systems are increasingly expected to operate with open data, heterogeneous predictors, and imperfect sensing coverage. … This paper reconstructs the problem around a narrower but more defensible question: how should an open forecasting system combine pollutant history, meteorological context, and explicit missingness information when sensor observations are sparse or partially degraded?",
+      "url": "https://doi.org/10.58776/ijitcsa.v4i3.267",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-51583-ijltemas-2026-151100127",
+      "title": "Bayesian Time-Varying Scalar Component VARMA Framework for Multivariate Time Series Modelling",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Conventional VAR and VARMA models usually average across regimes when there is noticeable change in relationships. … This paper introduces a Bayesian Time-Varying Scalar Component VARMA (BTVSC-VARMA) model that maintains the scalar-component restrictions of Tiao and Tsay (1989), but allows both the transformation and the ARMA coefficients to follow random walks.",
+      "url": "https://doi.org/10.51583/ijltemas.2026.151100127",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-4081-jae-2026-2288",
+      "title": "Deep learning-based forecasting of multi-layer grain temperature dynamics for safe storage monitoring in flat warehouses",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Accurate forecasting of grain temperature is important for safe storage monitoring and early warning in flat grain warehouses. … However, most existing data-driven studies mainly focus on single-warehouse prediction, and the cross-warehouse generalization ability of forecasting models remains insufficiently evaluated.",
+      "url": "https://doi.org/10.4081/jae.2026.2288",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-32362-2500-316x-2026-14-6-22-39",
+      "title": "Physics-informed LSTM with gradient orthogonalization for pressure forecasting in trunk gas pipelines",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Objectives. … The work sets out to develop and evaluate a short-term pressure forecasting technology for trunk gas pipelines that provides not only low prediction error, but also physically consistent results for operational control and industrial safety.",
+      "url": "https://doi.org/10.32362/2500-316x-2026-14-6-22-39",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-20998-2413-4295-2026-04-05",
+      "title": "ROUTING-AWARE SPATIO-TEMPORAL GRAPH NEURAL NETWORK FOR TRANSPORT CONDITION FORECASTING AND DYNAMIC ROUTING OF LOGISTICS FLOWS",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: The paper presents the problem of aligning transport condition forecasting with dynamic routing in logistics information systems. … A routing-aware spatio-temporal graph neural network is proposed, combining spatial aggregation based on the second-generation graph attention mechanism with temporal dynamics modeling using a gated recurrent module.",
+      "url": "https://doi.org/10.20998/2413-4295.2026.04.05",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "cr-10-17531-ein-242350",
+      "title": "Enhanced Solar Power Forecasting and Anomaly Detection Using Multimodal Data from Inverter-Level Power Generation and Plant-Level Sensor Readings",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Accurate photovoltaic power forecasting and anomaly detection are essential for decreasing energy losses, but non-stationarity from irradiance changes, sensor errors, shading, and inverter faults limits static approaches. … This work proposes a Hybrid Multi-Head Attention Temporal LSTM model for forecasting and anomaly detection, validated on two PV plants in India utilizing a chronological 24/3/7-day split.",
+      "url": "https://doi.org/10.17531/ein/242350",
+      "date_display": "2026-12-04"
+    },
+    {
+      "id": "arxiv-2612.08361",
+      "title": "Cost-Aware Benchmarking of Local, Global, and Foundation Models for Time Series Forecasting",
+      "date": "2026-12-04",
+      "tag": "research",
+      "summary": "From the abstract: Selecting the optimal forecasting model is increasingly complex given the proliferation of local, global, and foundation families. … We address this gap by benchmarking seventeen such models on a licensed panel of thousands of weekly retail series absent from every pretraining corpus. … The evaluation employed a rolling-origin protocol with equal external tuning budgets, paired significance tests, a contamination audit, and compute measured on a single dedicated node.",
+      "url": "https://arxiv.org/abs/2612.08361",
+      "date_display": "2026-12-04"
     },
     {
       "id": "zenodo-24845379",
@@ -178,6 +493,69 @@
       "summary": "From the abstract: To overcome this problem, a new traffic flow forecasting framework is proposed. … Then, use the time attention mechanism based on Transformer to learn the long-range dependence in the traffic sequence. … After that, the model introduces an adaptive graph generation module to dynamically capture the spatial relationship between nodes, so as to effectively alleviate the limitations of the fixed graph structure.",
       "url": "https://saemobilus.sae.org/papers/a-dstformer-based-spatiotemporal-traffic-flow-prediction-model-2026-99-2816",
       "date_display": "2026-12-04"
+    },
+    {
+      "id": "mdpi-sym-18122043",
+      "title": "RCA-G2Net: Right-Censoring-Aware Modeling of Directional Origin–Destination Demand in Urban Rail Transit",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Online prediction of urban rail origin–destination (OD) demand must account for directional differences between OD pairs and incomplete recent observations caused by trips that have not yet ended. … We propose RCA-G2Net, a right-censoring-aware network that reconstructs recent OD states, represents origin and destination roles separately, and models global OD-pair relations.",
+      "url": "https://doi.org/10.3390/sym18122043",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "mdpi-jmmp-10120561",
+      "title": "Joint Recursive Forecasting of Lateral and Axial Forces in Fused Silica Scratching with Auxiliary Friction-Angle Prediction Task",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Force forecasting can support monitoring of fused silica scratching, but local fluctuations and error accumulation complicate recursive prediction. … To address these challenges, a shared convolutional neural network with an auxiliary friction-angle prediction head and an output consistency constraint is developed to jointly forecast lateral and axial forces.",
+      "url": "https://doi.org/10.3390/jmmp10120561",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "mdpi-inventions-11060140",
+      "title": "An Adaptive Hybrid Framework for Multi-Horizon Traffic Speed Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Accurate short-term traffic speed forecasting is a cornerstone of intelligent transportation systems (ITS), yet remains challenging due to the coexistence of strong linear autocorrelation, multi-scale daily/weekly seasonality, and nonlinear congestion dynamics. … Existing residual-based ARIMA-neural hybrids commonly adopt fixed 1:1 additive fusion without explicit seasonal modeling or adaptive component weighting, limiting both expressive power and generalization across heterogeneous sensor locations.",
+      "url": "https://doi.org/10.3390/inventions11060140",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "mdpi-app-162312017",
+      "title": "A BiGRU-HSFE Model Optimized with IEEFO for Ultra-Short-Term Photovoltaic Power Forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Photovoltaic (PV) power fluctuates with changing irradiance and cloud cover, making reliable short-term forecasting difficult under variable weather conditions. … To address this challenge, an IEEFO-BiGRU-HSFE model for ultra-short-term PV power forecasting is proposed.",
+      "url": "https://doi.org/10.3390/app162312017",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "cr-10-37547-tajet-volume08issue12-01",
+      "title": "Is Stockout Censoring Really Non-Informative? An Audit for Censored Retail Demand Models",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Digital Fresh-retail demand forecasters are trained on sales, not demand: when a shelf empties, recorded sales are capped below true demand. … We present CMA-CF (Censoring Mechanism Audit and Control-Function Correction), a model-agnostic audit consisting of diagnostic tests for informative censoring, a two-stage control-function correction, and a dependence-sensitivity bound.",
+      "url": "https://doi.org/10.37547/tajet/volume08issue12-01",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "cr-10-36306-konjes-1869935",
+      "title": "HYBRID LSTM–LSBOOST BASED ULTRA-SHORT-TERM WIND POWER FORECASTING",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Ultra-short-term prediction of wind energy is of great importance for the stability and efficiency of power systems. … In this study, a hybrid LSTM–LSBoost was developed for ultra-short-term wind power forecasting.",
+      "url": "https://doi.org/10.36306/konjes.1869935",
+      "date_display": "2026-12-03"
+    },
+    {
+      "id": "cr-10-1108-gs-07-2026-0220",
+      "title": "A novel decomposition-based grey Euler hybrid model for quarterly electricity interval forecasting",
+      "date": "2026-12-03",
+      "tag": "research",
+      "summary": "From the abstract: Small-sample quarterly electricity interval series exhibit both an overall trend and pronounced seasonal fluctuations. … To address this issue, this study proposes a hybrid forecasting method, termed HPF–MHGEBM, which integrates the Hodrick–Prescott (HP) filter, a matrixed time-varying-order Hausdorff Chebyshev grey Euler–Bernoulli model (MHGEBM(1,1,Tm)), and dynamic seasonal correction.",
+      "url": "https://doi.org/10.1108/gs-07-2026-0220",
+      "date_display": "2026-12-03"
     },
     {
       "id": "arxiv-2612.04974",
