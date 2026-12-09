@@ -1,13 +1,175 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.37-review-20261208-nf1/news_feed_v3.37.1.json",
-    "source_sha256": "86e68ad29c258193b874c78c9dfb426892b469cafaf8dbadfbc9ef680758a98d",
-    "review": "factory/inbox/reviewer/news-feed-v3.37-review-20261208-nf1/review.json",
-    "review_sha256": "9b5fec88a10625d8daec5eaa2af4e5be2c3778b50a942276842ee8aeb9a05946",
+    "source": "factory/inbox/reviewer/news-feed-v3.38-review-20261209-nf1/news_feed_v3.38.1.json",
+    "source_sha256": "57d3e60ef34f11aec028c7afe92ba51397ddc382db4d752d8c455633353adfab",
+    "review": "factory/inbox/reviewer/news-feed-v3.38-review-20261209-nf1/review.json",
+    "review_sha256": "e4bc705227c8116cb1828e2681593286c4e840fb2a2c82eac820c62cebf16207",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-app-162412193",
+      "title": "Bayesian-Optimized Exponential Smoothing with Gated Multiscale Residual Learning for Monthly Container-Throughput Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Accurate monthly container-throughput forecasting is essential for port demand planning, yet limited historical records and complex temporal variations pose challenges to multi-horizon prediction. … This study proposes Bayesian-optimized exponential smoothing with gated multiscale temporal convolution and attention (BO-ETS-GMTA), a hybrid forecasting framework that integrates structural time-series modeling with nonlinear residual learning. … Both evaluation periods represent development-informed retrospective assessments rather than independent prospective validation.",
+      "url": "https://doi.org/10.3390/app162412193",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "mdpi-a-19121089",
+      "title": "SSM-MAGF: Gated Fusion of Selective State Spaces and Multiscale Attention for Intraday Financial Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Intraday financial time series are noisy and exhibit changing temporal dependencies, motivating forecasting models that balance accuracy and computational cost. … This study presents selective state-space and multiscale attention gated fusion (SSM-MAGF), a parallel architecture combining a bidirectional selective state-space encoder with a multiscale patched-attention encoder. … A market-state-conditioned gate fuses their representations.",
+      "url": "https://doi.org/10.3390/a19121089",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "cr-10-3389-fspas-2026-2011335",
+      "title": "Performance evaluation of a PG-CLA-based ionospheric TEC forecasting model under different solar activity levels",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Accurate prediction of ionospheric total electron content (TEC) is important for ensuring the navigation and positioning accuracy of Global Navigation Satellite Systems (GNSS). … This study proposes a Physics-Guided CNN-LSTM-Attention Residual Learning model (PG-CLA) for short-term ionospheric TEC prediction. … The neural residual network combines multiscale convolutional neural networks (CNN), long short-term memory networks (LSTM), and a self-attention mechanism to extract local and long-term temporal features of TEC.",
+      "url": "https://doi.org/10.3389/fspas.2026.2011335",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "cr-10-1177-1088467x261513669",
+      "title": "MS-STFNet: multi-scale spatiotemporal fusion network for time series forecasting in dynamic systems",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Accurate spatiotemporal sequence forecasting is essential for optimization in complex industrial scenarios like oilfield monitoring and urban traffic induction. … To address these limitations, we propose MS-STFNet, a multi-scale spatiotemporal fusion network based on a non-autoregressive encoder-decoder architecture, facilitating a paradigm shift from discrete observation to continuous modeling. … First, an adaptive density-warping multi-scale dual-decay kernel interpolation algorithm maps fragmented data into high-dimensional spatiotemporal heatmaps with physical continuity, capturing regional evolution field effects.",
+      "url": "https://doi.org/10.1177/1088467x261513669",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "cr-10-1177-1088467x261513448",
+      "title": "Forecasting mobile game revenue and downloads across markets and platforms: Evaluating the components of a lifecycle-aware hierarchical probabilistic framework",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Mobile game publishers need revenue and download forecasts that add up across the world, platform and country levels and quantify uncertainty. … We evaluate the three components of a lifecycle-aware forecasting framework separately: life-cycle and event features for global models, transfer from the older to the younger game, and non-negative sample-path reconciliation. … Benchmarks include statistical, gradient-boosting, deep-learning and foundation models and seven baseline reconciliation methods.",
+      "url": "https://doi.org/10.1177/1088467x261513448",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "cr-10-1111-exsy-70532",
+      "title": "Reliability‐Aware State–Exposure Gating for Short‐Horizon Multimodal Building Energy Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: We introduce CECM‐GRU (Cross‐Environment‐Conditioned Modality‐Gated GRU, where GRU denotes Gated Recurrent Unit), a reliability‐aware state–exposure network for short‐horizon multimodal building energy forecasting. … CECM‐GRU encodes the two streams via dedicated convolutional‐recurrent pathways, dynamically weights the exposure encoding with a learned reliability gate, and trains a Huber residual on the last observed load.",
+      "url": "https://doi.org/10.1111/exsy.70532",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "hf-digilab-ai-bantham-v0-test-sets",
+      "title": "Bantham v0 test sets: held-out benchmark windows for small probabilistic forecasters on engineering time series (Hugging Face dataset, digiLab-ai)",
+      "date": "2026-12-08",
+      "tag": "industry",
+      "summary": "From the dataset card: The test windows behind the results in the Bantham v0 report [52]: 48 sets cut from public engineering datasets, 25,922 windows in all. … Each window has up to 512 steps of history and a 64-step horizon. … They are published so that the numbers can be checked, and so that another model can be scored on identical windows. … This is a test set.",
+      "url": "https://huggingface.co/datasets/digiLab-ai/bantham-v0-test-sets",
+      "date_display": "Dataset created 2026-12-08 (UTC)"
+    },
+    {
+      "id": "mdpi-eng-7120709",
+      "title": "BiTA-KAN: An Ultra-Short-Term PV Power Forecasting Model Integrating Bidirectional Temporal Attention and Kolmogorov–Arnold Networks",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Complex temporal dependencies and nonlinear dynamics in ultra-short-term photovoltaic (PV) power forecasting pose significant challenges to the stability of renewable energy grids. … To address these issues, this study proposes BiTA-KAN, a hybrid deep learning framework. … The model combines two attention branches operating on historical observations with a Kolmogorov–Arnold Network (KAN) readout.",
+      "url": "https://doi.org/10.3390/eng7120709",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "mdpi-app-162412173",
+      "title": "GNSS Coordinate Residual Forecasting Under Consecutive Observation Outages via State Estimation and Adaptive Spatiotemporal Graph Learning",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Coordinate time series from continuously operating Global Navigation Satellite System (GNSS) stations support surface deformation monitoring and station quality assessment. … Consecutive observation outages make local records outdated and weaken fixed-neighborhood support. … We propose a spatiotemporal forecasting model combining a dynamic historical state reference with mask-aware adaptive graph learning to address these information gaps.",
+      "url": "https://doi.org/10.3390/app162412173",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13610",
+      "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. … TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator.",
+      "url": "https://arxiv.org/abs/2612.13610",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13597",
+      "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. … As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series. … A separately trained adapter lets TimeH2O use covariates known over the forecast horizon.",
+      "url": "https://arxiv.org/abs/2612.13597",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13503",
+      "title": "CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: In irregularly sampled multivariate time series, closely spaced measurements can reveal a variable's current level while leaving its rate of change uncertain. … We propose Channel-Independent Encoding and Support-Aware Channel Mixing (CISMix), a forecasting model that uses observation times to decide what to share across variables. … CISMix first encodes each variable independently and then refines its estimates using information from other variables.",
+      "url": "https://arxiv.org/abs/2612.13503",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13495",
+      "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Data-driven forecasts of solar activity indices are often scored on centred-smoothed targets, and many use a signal decomposition. … First, a nominal horizon h on the 13-month smoothed sunspot number is an effective lead time of h-6 months, and of h-40 days on the centred 81-day F10.7 mean, so errors quoted up to six months ahead belong to zero or negative lead. … We propose a minimum reporting protocol.",
+      "url": "https://arxiv.org/abs/2612.13495",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13395",
+      "title": "Atmospheric graph for wind power forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. … In this study, we propose an atmospheric graph constructed from weather sensors shared across the wind farm, without the need for turbine- specific instrumentation. … The proposed technique is best suited for relatively small wind farms and predicts power generation at hourly resolution for horizons of up to 36 hours.",
+      "url": "https://arxiv.org/abs/2612.13395",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.13030",
+      "title": "Native Sparse Time Attention for High-Dimensional Multivariate Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Scaling attention-based forecasting models to high-dimensional multivariate time series often comes at the cost of cross-channel interactions. … We introduce Native Sparse Time Attention, which enables fine-grained interactions while scaling linearly in the number of channels for fixed sparsity budgets.",
+      "url": "https://arxiv.org/abs/2612.13030",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.12883",
+      "title": "RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: We introduce RouteNAM, a probabilistic graph forecaster whose explanation is part of its computation. … It forecasts through a small number of learned concepts: each concept selects encoded past states of the graph with explicit probabilities, summarizes them in a scalar with its own uncertainty, and maps that scalar to separate effects on the parameters of the forecast distribution, such as its mean and spread.",
+      "url": "https://arxiv.org/abs/2612.12883",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.12700",
+      "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: Existing model merging studies have focused primarily on image and text tasks, while their applicability to time series forecasting remains underexplored. … Motivated by this observation, we propose TS-Merging, a temporal feature-aware dynamic model merging method. … TS-Merging employs a lightweight router to infer how different experts would contribute to each input window based on its local temporal features and dynamically integrates their complementary knowledge.",
+      "url": "https://arxiv.org/abs/2612.12700",
+      "date_display": "2026-12-08"
+    },
+    {
+      "id": "arxiv-2612.12285",
+      "title": "TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting",
+      "date": "2026-12-08",
+      "tag": "research",
+      "summary": "From the abstract: We propose TempoSteer, a unified framework for learning both temporal composition and lexical-space guidance. … Its Learnable Temporal Interface softly composes observations into compact temporal tokens. … It also synthesizes future values from the LLM hidden states.",
+      "url": "https://arxiv.org/abs/2612.12285",
+      "date_display": "2026-12-08"
+    },
     {
       "id": "researchsquare-rs-11622968-v1",
       "title": "Residual Complementarity and Causal Adaptive Ensembling for Cross-Market Electricity Price Forecasting",
