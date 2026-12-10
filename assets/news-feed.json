@@ -1,13 +1,94 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.38-review-20261209-nf1/news_feed_v3.38.1.json",
-    "source_sha256": "57d3e60ef34f11aec028c7afe92ba51397ddc382db4d752d8c455633353adfab",
-    "review": "factory/inbox/reviewer/news-feed-v3.38-review-20261209-nf1/review.json",
-    "review_sha256": "e4bc705227c8116cb1828e2681593286c4e840fb2a2c82eac820c62cebf16207",
+    "source": "factory/inbox/reviewer/news-feed-v3.39-review-20261210-nf1/news_feed_v3.39.1.json",
+    "source_sha256": "86dfed9933203641504cada7fb500ec33b4d3fda386f5130add0c9a9258cf06e",
+    "review": "factory/inbox/reviewer/news-feed-v3.39-review-20261210-nf1/review.json",
+    "review_sha256": "d91f4c12d6d92d90615ce4486ea884594560bb0b438b70b1c86e575829f4c380",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11877539-v1",
+      "title": "A Lead-Time-Aware NWP Correction and Heterogeneous Dual-Branch Fusion Transformer for Multi-Step Photovoltaic Power Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: Multi-step photovoltaic (PV) power forecasting with Numerical Weather Prediction (NWP) inputs raises two architectural challenges: suppressing lead-time-dependent NWP bias and modeling input sources with different statistical structures. … This paper proposes a Lead-time-aware NWP Correction and Heterogeneous Dual-Branch Fusion Transformer (LNHF-Transformer) for end-to-end PV power forecasting. … Because ERA5 reanalysis approximates a near-perfect forecast, the reported accuracy is interpreted as an architectural upper bound and is complemented by a controlled NWP-degradation study.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11877539/v1",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "mdpi-su-182412647",
+      "title": "Air Quality Index Forecasting Based on MIC-ReliefF Hybrid Feature Selection and Improved TimesNet",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: Accurate one-hour-ahead air quality index forecasting is essential for urban environmental sustainability, supporting timely pollution warnings, public health protection, and sustainable air quality management. … To capture complex multi-scale AQI dynamics, this study proposes SCV-IBTimesNet. … The forecasting network, IBTimesNet, integrates InceptionNeXt and a bidirectional gated recurrent unit (BiGRU) to jointly model intraperiod, interperiod, and continuous temporal dependencies.",
+      "url": "https://doi.org/10.3390/su182412647",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "mdpi-en-19246021",
+      "title": "Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: Accurate short-term three-phase voltage forecasting supports proactive voltage management in distribution networks. … To address this issue, this paper proposes an equivalent voltage-drop (EVD)-guided gated mixture-of-experts (GMoE) framework for multi-task learning (MTL), hereafter referred to as EVD-GMoE-MTL, which integrates measurement-derived electrical-state information into phase-specific expert routing. … Phase-wise comparisons and ablation experiments further support the effectiveness of EVD-guided expert routing.",
+      "url": "https://doi.org/10.3390/en19246021",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "mdpi-en-19246018",
+      "title": "Meteorology-Driven Multi-Scale Deep Learning for Short-Term Photovoltaic Power Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: We developed IMKBA for rolling intraday photovoltaic (PV) power forecasting. … We compared IMKBA with ten baselines in six groups: persistence, basic recurrent models, decomposition-based recurrent models, a particle-swarm-tuned recurrent model, Transformers, and gradient-boosted trees. … The benchmark used 2017 records sampled at 15 min from a 20 MW PV plant.",
+      "url": "https://doi.org/10.3390/en19246018",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "researchsquare-rs-12043263-v1",
+      "title": "A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Small and medium-sized trading enterprises often have sparse SKU-level sales histories, particularly for newly launched products, making reliable demand estimation difficult. … To address this problem, this study develops a computer-implemented hierarchical shrinkage algorithm based on a three-level Department–Category–SKU structure, in which SKU-level parameters are represented as category-level offsets and category-level parameters are regularized toward department-level benchmarks. … The framework can be applied to other forecasting tasks with sparse unit-level observations and a relatively stable hierarchical structure.",
+      "url": "https://doi.org/10.21203/rs.3.rs-12043263/v1",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "arxiv-2612.15332",
+      "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. … We propose a bottom-up predictor-corrector (BUPC) framework that combines a quantile PatchTST with an adaptive cross channel corrector to forecast individual GPU power trajectories and aggregate demand. … Adaptive conformal prediction intervals achieve approximately 90% aggregate coverage, although reliability deteriorates during synchronized GPU-power drops.",
+      "url": "https://arxiv.org/abs/2612.15332",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "arxiv-2612.15218",
+      "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Irregular Multivariate Time Series (IMTS) forecasting is critical yet challenging due to irregular missing patterns induced by extensive missing values. … To address this, we propose ManiDF (Manifold Distortion Field), a novel framework that shifts the paradigm from implicit masking to explicit distortion-aware restoration. … Specifically, ManiDF estimates geometric disruption at two complementary granularities: Step-level Distortion (measuring global slice integrity) and Variable-level Distortion (capturing local channel reliability).",
+      "url": "https://arxiv.org/abs/2612.15218",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "arxiv-2612.14237",
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. … We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. … Per-layer KV states reside in a ring buffer; each fast update evicts one slot, retains the survivors, and encodes only the new patch, while a full refresh every $R$ requests resets the error.",
+      "url": "https://arxiv.org/abs/2612.14237",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "arxiv-2612.14203",
+      "title": "HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: In multivariate forecasting, channels may follow different patterns, and the balance between trend and periodic behavior may change over time within a channel. … HeteroMix addresses this variation through parallel temporal and spectral forecasts without imposing a fixed additive decomposition. … Adaptive fusion does not outperform the best validation-fitted fixed weight.",
+      "url": "https://arxiv.org/abs/2612.14203",
+      "date_display": "2026-12-09"
+    },
     {
       "id": "mdpi-app-162412193",
       "title": "Bayesian-Optimized Exponential Smoothing with Gated Multiscale Residual Learning for Monthly Container-Throughput Forecasting",
