@@ -1,13 +1,211 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.39-review-20261210-nf1/news_feed_v3.39.1.json",
-    "source_sha256": "86dfed9933203641504cada7fb500ec33b4d3fda386f5130add0c9a9258cf06e",
-    "review": "factory/inbox/reviewer/news-feed-v3.39-review-20261210-nf1/review.json",
-    "review_sha256": "d91f4c12d6d92d90615ce4486ea884594560bb0b438b70b1c86e575829f4c380",
+    "source": "factory/inbox/reviewer/news-feed-v3.40-review-20261211-nf1/news_feed_v3.40.1.json",
+    "source_sha256": "a6be4cfc4cc804b1f67e4dc815289ff7e5117cd71f30bb5a2cd644fd30ed93f5",
+    "review": "factory/inbox/reviewer/news-feed-v3.40-review-20261211-nf1/review.json",
+    "review_sha256": "fc0fefae29afc3f8972b9f4d16fbbd19483101cde4987dd7205b24280fe88ca4",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11440139-v1",
+      "title": "Enhanced Quantified Epidemic Energy (EQEE): A Climate-Informed Stochastic Framework For Cholera Forecasting And Early Warning In Yemen",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: We developed the Enhanced Quantified Epidemic Energy (EQEE) framework, a stochastic epidemiological model that represents outbreak dynamics through a latent epidemic-energy state integrating transmission intensity, hydro-climatic forcing, population mobility, WASH vulnerability, and recovery-induced dissipation. … The framework extends a climate-driven Susceptible–Infectious–Recovered (SIR) system by incorporating stochastic differential equations, reporting-delay correction through gamma-distributed deconvolution, Monte Carlo uncertainty propagation, and an Epidemic Energy Reproduction Number (R_E) for operational risk stratification. … Model performance was evaluated using reconstructed weekly cholera surveillance data from Al-Hodeidah Governorate, Yemen (2016–2024), together with publicly available climate observations.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11440139/v1",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "mdpi-su-182412706",
+      "title": "MAG-MISD: A Mode-Specific Adaptive Graph Framework for Probabilistic PM2.5 Forecasting to Support Sustainable Regional Air Quality Management",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes MAG-MISD, a framework combining variational mode decomposition (VMD), cross-mode Transformer encoding, and mode-specific adaptive station graphs. … Experiments use eight years of hourly observations from 127 Yangtze River Delta stations at forecasting horizons of 1, 6, 12, and 24 h. … These findings describe performance under shared non-causal preprocessing and do not establish operational forecasting or early-warning effectiveness.",
+      "url": "https://doi.org/10.3390/su182412706",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "mdpi-pr-14244046",
+      "title": "Static–Dynamic Association-Based Spatiotemporal Short-Term Load Forecasting for Multiple Distribution Transformers in a Residential Community",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes a short-term load forecasting method based on a static–dynamic association spatiotemporal collaborative model. … Dynamic associations are constructed from these capacity-normalized active-power sequences and combined with relatively stable inter-transformer relationships to form a static–dynamic association matrix. … CrossLinear and a Chebyshev graph convolutional network extract temporal load features and inter-node association features, and a gating mechanism adaptively fuses them.",
+      "url": "https://doi.org/10.3390/pr14244046",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "mdpi-fire-9120563",
+      "title": "Multi-Step Methane Concentration Forecasting at Underground Coal Mine Working Faces Using Adaptive Temporal Granularity",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: We evaluated an Adaptive Granularity Patch Network (AGPNet) that selects a patch length for each part of the observation window and uses a separate prompt and output mapping for each forecast segment. … The study covered 12 working faces in four Chinese coal mines. … The input contained 64 consecutive observations, and the forecast horizons were 2, 4, 8, and 12 steps.",
+      "url": "https://doi.org/10.3390/fire9120563",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "mdpi-electronics-15245811",
+      "title": "Ultra-Short-Term Photovoltaic Power Forecasting Using a Bidirectional Temporal Attention Network Optimized by an Improved Crested Porcupine Optimizer",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: To address nonlinear and multimodal PV data characteristics, this study proposes a Bidirectional Temporal Attention Network optimized using an Improved Crested Porcupine Optimizer (ICPO). … First, boxplot-based preprocessing is applied to detect and correct abnormal samples, while the maximal information coefficient estimator (MICe) is adopted to select the most relevant features associated with PV power output. … The forecasting performance of the proposed method was evaluated separately on PV datasets from two regions of China.",
+      "url": "https://doi.org/10.3390/electronics15245811",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "frontiers-fenrg-2026-1997040",
+      "title": "Real-time electricity price forecasting in renewable-dominated markets: a market-regime-aware dual-stage stacked learning framework",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, this study proposes a market-regime-aware dual-stage stacked deep learning framework. … Second, an XGBoost classifier identifies market regimes, enabling regime-constrained similar-day retrieval and providing regime probabilities that effectively guide the stacked model to learn condition-specific price formation patterns. … An MLP meta-learner then adaptively integrates these complementary predictions, improving forecasting robustness across stable and rapidly changing market regimes.",
+      "url": "https://doi.org/10.3389/fenrg.2026.1997040",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "frontiers-fdata-2026-2019402",
+      "title": "PS-LLM: pattern- and semantics-augmented large language models for time series forecasting",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: We evaluate PS-LLM, a pattern- and semantics-augmented architecture for multivariate forecasting. … The benchmark compares PS-LLM with persistence, DLinear, NLinear, PatchTST-style, iTransformer-style, and LLM-direct baselines on nine datasets spanning ETT, Weather, Traffic, Electricity, Exchange, and ILI. … The numerical baselines achieve lower forecasting errors and require less training time than the frozen-LLM variants.",
+      "url": "https://doi.org/10.3389/fdata.2026.2019402",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "cr-10-33380-2305-2066-2026-15-4-2458",
+      "title": "Application of machine learning and neural network modeling methods for forecasting demand for original medicines in the hepatoprotective drug segment",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract: The introduction of an original medicinal product to the market involves considerable uncertainty in managerial decision-making because the new product has neither its own sales history nor sales data for direct analogues. … This creates a need for methods that compensate for the lack of direct observations by developing an expanded analytical dataset for subsequent demand modeling. … Demand forecasting scenarios were developed and implemented for an original medicinal product without a prior sales history using machine learning methods. … A comprehensive analytical dataset was constructed, combining data on reference products and their market environment, demand-related factors, and a reconstructed clinical and epidemiological time series.",
+      "url": "https://doi.org/10.33380/2305-2066-2026-15-4-2458",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "hf-aira-holding-fluxa-6k",
+      "title": "Fluxa-6K (Hugging Face model page, aira-holding)",
+      "date": "2026-12-10",
+      "tag": "industry",
+      "summary": "From the model card: A time-series foundation model small enough to run inside an FPGA. … Fluxa-6K has 6,000 parameters. … It is a probabilistic forecaster that predicts the 10 / 50 / 90 % quantiles 64 steps ahead from 256 steps of context. … Limits of these numbers: they come from a single training run.",
+      "url": "https://huggingface.co/aira-holding/Fluxa-6K",
+      "date_display": "Repo created 2026-12-10 (UTC)"
+    },
+    {
+      "id": "hf-aira-holding-fluxa-30k",
+      "title": "Fluxa-30K (Hugging Face model page, aira-holding)",
+      "date": "2026-12-10",
+      "tag": "industry",
+      "summary": "From the model card: A time-series foundation model small enough to run inside an FPGA. … Fluxa-30K has 29,984 parameters. … It is a probabilistic forecaster that predicts the 10 / 50 / 90 % quantiles 64 steps ahead from 256 steps of context. … On Benchmark II, Fluxa-30K running on the FPGA is not yet better than seasonal naive: the ratio is 1.06, with a 90 % interval of 0.99–1.16.",
+      "url": "https://huggingface.co/aira-holding/Fluxa-30K",
+      "date_display": "Repo created 2026-12-10 (UTC)"
+    },
+    {
+      "id": "mdpi-s-26247798",
+      "title": "Multi-Load Forecasting for Integrated Energy Systems Using Multi-Scale Features and a Gated Dual-Branch Network",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: To address this challenge, this study proposes an HDCC-BiGRU/GPT-2 forecasting method that captures both local fluctuations and long-term dependencies. … Hybrid dilated causal convolution extracts multi-scale temporal features, which parallel BiGRU and GPT-2 branches use to model local temporal variations and long-term dependencies, respectively. … A load-specific gating network uses temporal features, branch predictions, their absolute differences, and recent load observations to dynamically weight the two branch outputs.",
+      "url": "https://doi.org/10.3390/s26247798",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "mdpi-en-19246035",
+      "title": "Ultra-Short-Term Photovoltaic Power Forecasting Using Two-Stage Decomposition and GICA–BiTCN–BiLSTM",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, a forecasting approach is developed by integrating Complete Ensemble Empirical Mode Decomposition with Adaptive Noise (CEEMDAN), Variational Mode Decomposition (VMD), Sample Entropy (SE), and Gated Improved Cross-Attention (GICA) with a Bidirectional Temporal Convolutional Network (BiTCN) and Bidirectional Long Short-Term Memory (BiLSTM) network. … BiTCN and BiLSTM then extract local temporal features and long-term dependencies, respectively, and GICA adaptively fuses the features from the two branches. … The component forecasts are summed to obtain the final forecast.",
+      "url": "https://doi.org/10.3390/en19246035",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "cr-10-1088-1361-6501-aecd07",
+      "title": "Mechanism-guided residual spatio-temporal graph learning for multi-step axlebox bearing temperature forecasting with vibration–thermal fusion and simulation-informed heat-source features",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes a mechanism-guided residual spatio-temporal graph learning framework for axlebox-bearing temperature forecasting under varying operating conditions. … Vibration features extracted from raw signals and COMSOL-derived iron-loss and copper-loss descriptors are integrated with onboard measurements to enhance physical-state representation. … A nonlinear thermal-balance model first generates a physics-guided baseline, and an SOM-driven spatio-temporal graph convolutional network learns the residual variations and condition-dependent variable interactions.",
+      "url": "https://doi.org/10.1088/1361-6501/aecd07",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.17169",
+      "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: Auditing a multivariate forecaster requires distinguishing target-specific forecast influence, latent localization, and latent coupling. … We present a post-hoc framework that separates these questions. … These results support distinct, empirically bounded diagnostics rather than a single universally valid importance score.",
+      "url": "https://arxiv.org/abs/2612.17169",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16959",
+      "title": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: We present, to our knowledge, the first zero-shot evaluation of TSFMs on such data: 1,104 maize, sorghum, and millet yield series from 15 countries (HarvestStat-Africa), under a leakage-free rolling-origin protocol (4,152 one-step forecasts, 2019-2024) comparing ten checkpoints from four families against local, global, tabular, and climatological baselines. … The advantage holds only one year ahead; once within-season satellite covariates exist, TabPFN with them is best overall (0.632), while zero-shot covariate conditioning fails. … For pre-season risk profiling, a frozen or lightly fine-tuned checkpoint is a defensible default for a small team.",
+      "url": "https://arxiv.org/abs/2612.16959",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16954",
+      "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. … WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. … The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts.",
+      "url": "https://arxiv.org/abs/2612.16954",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16734",
+      "title": "A New Fuzzy Local Regression Model for Multivariate Electricity Load Forecasting Across Multiple Horizons",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: This study develops a horizon-specific Takagi-Sugeno fuzzy regression with seven antecedent inputs, including load lags, weekend features, and external predictors (temperature, squared temperature, and lagged wholesale price). … Local ridge regressions are fitted independently with squared-membership weights and combined using unsquared memberships. … Ridge performs best on aggregate MSE, RMSE, and QLIKE. … Weekly-block paired intervals include zero for comparisons with both the original and matched ridge models.",
+      "url": "https://arxiv.org/abs/2612.16734",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16700",
+      "title": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: We propose an adaptive Dual-Clustering Neutrosophic Random Forest (DCN-RF) for direct multi-horizon forecasting. … Fuzzy C-Means memberships and normalized K-Means proximity distributions capture complementary operating regimes. … A global Random Forest and membership-weighted local models produce forecasts.",
+      "url": "https://arxiv.org/abs/2612.16700",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16676",
+      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: We present TFPP-LLM, a large language model (LLM)-based forecaster that constructs matched temporal and spectral patches at multiple sub-daily scales and integrates them through temporally queried hybrid attention with cross-branch alignment. … Reprogramming attention maps the fused representations through vocabulary-derived latent prototypes to produce numerical tokens in the LLM embedding space. … These tokens are concatenated with communication-oriented prompt tokens and processed by a frozen LLM backbone.",
+      "url": "https://arxiv.org/abs/2612.16676",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16625",
+      "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: To address this limitation, this paper proposes a hybrid quantum-classical architecture that pairs dual, parallel classical reservoirs for temporal state extraction with a novel Quantum Kernel Ridge Regression readout. … The quantum readout is driven by a Quantum Game-based feature map, where the classical temporal features are cast as independent players that apply data-driven strategy gates to a shared, entangled quantum state.",
+      "url": "https://arxiv.org/abs/2612.16625",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16153",
+      "title": "Scaling laws are not universal for glucose foundation models",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: Here we trained 364 models on 57.5 million glucose readings from 2,660 patients, varying size, new readings, epochs, stride and encoding (numbers or tokens), and tested forecasting and six downstream tasks. … From 1 million to 1 billion parameters, we found a larger model rarely helped, but more new data often did. … Builders of glucose foundation models should test scale task by task.",
+      "url": "https://arxiv.org/abs/2612.16153",
+      "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.16007",
+      "title": "DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract: To address this, we propose DReS, a frequency-aware loss function that balances dominant and residual spectral supervision. … It constructs a dominant-frequency mask based on the target spectral magnitudes and uses it to losslessly decompose both the prediction and the target into dominant and residual components. … The dominant component is supervised with L1 loss to bound its gradient scale, while the residual component uses MSE loss to retain sensitivity to fine details.",
+      "url": "https://arxiv.org/abs/2612.16007",
+      "date_display": "2026-12-10"
+    },
     {
       "id": "researchsquare-rs-11877539-v1",
       "title": "A Lead-Time-Aware NWP Correction and Heterogeneous Dual-Branch Fusion Transformer for Multi-Step Photovoltaic Power Forecasting",
@@ -43,6 +241,24 @@
       "summary": "From the abstract: We developed IMKBA for rolling intraday photovoltaic (PV) power forecasting. … We compared IMKBA with ten baselines in six groups: persistence, basic recurrent models, decomposition-based recurrent models, a particle-swarm-tuned recurrent model, Transformers, and gradient-boosted trees. … The benchmark used 2017 records sampled at 15 min from a 20 MW PV plant.",
       "url": "https://doi.org/10.3390/en19246018",
       "date_display": "2026-12-10"
+    },
+    {
+      "id": "arxiv-2612.15849",
+      "title": "ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: We propose ChemWind-GNN, a physics-guided, chemistry-aware graph neural network (GNN) for joint PM2.5 and O3 forecasting that makes these mechanisms explicit and testable. … The framework combines a dynamic wind-directed graph for atmospheric transport, a cross-species attention operator for PM2.5-O3 coupling, and a physics-informed objective enforcing consistency with atmospheric dynamics. … Crucially, we introduce a counterfactual intervention framework that perturbs wind transport and cross-species coupling in the trained model to establish, rather than assume, causal reliance on these mechanisms.",
+      "url": "https://arxiv.org/abs/2612.15849",
+      "date_display": "2026-12-09"
+    },
+    {
+      "id": "arxiv-2612.15806",
+      "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+      "date": "2026-12-09",
+      "tag": "research",
+      "summary": "From the abstract: Existing conformal approaches for time series primarily adapt calibration to temporal distribution changes, while the resulting intervals may not adequately reflect the difficulty of individual forecast instances. … We propose a conformal framework that combines two complementary forms of adaptation: instance-dependent adaptation, obtained by normalizing residuals using model-predicted uncertainty, and temporal adaptation, obtained through a continuously updated conformal calibration window. … We instantiate the framework using probabilistic forecasting models whose predictive variance provides an input-dependent uncertainty estimate.",
+      "url": "https://arxiv.org/abs/2612.15806",
+      "date_display": "2026-12-09"
     },
     {
       "id": "researchsquare-rs-12043263-v1",
