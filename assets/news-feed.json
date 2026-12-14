@@ -1,13 +1,103 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.40-review-20261211-nf1/news_feed_v3.40.1.json",
-    "source_sha256": "a6be4cfc4cc804b1f67e4dc815289ff7e5117cd71f30bb5a2cd644fd30ed93f5",
-    "review": "factory/inbox/reviewer/news-feed-v3.40-review-20261211-nf1/review.json",
-    "review_sha256": "fc0fefae29afc3f8972b9f4d16fbbd19483101cde4987dd7205b24280fe88ca4",
+    "source": "factory/inbox/reviewer/news-feed-v3.41-review-20261214-nf1/news_feed_v3.41.1.json",
+    "source_sha256": "52f6040ee9013cc8b4e7efe2b8f419de7518b0e0c00d70cc8228d25d7f206936",
+    "review": "factory/inbox/reviewer/news-feed-v3.41-review-20261214-nf1/review.json",
+    "review_sha256": "419e3a79ce5e4b66f77724d464887ed888df7b6f942ceebe983e603678f842cc",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "cr-10-1177-09544070261509784",
+      "title": "Temporal prototype-guided dynamic memory network for multi-step traffic flow forecasting",
+      "date": "2026-12-14",
+      "tag": "research",
+      "summary": "From the abstract:To address these issues, this paper proposes a Temporal Prototype-guided Dynamic Memory Network (TPDMNet). … Specifically, TPDMNet first employs a Time-Aware Local Sequential Encoder to extract node-level local dynamics. … It then uses a Time-Aware Prototype Memory Retrieval Module to retrieve a global prototype prior from learnable global traffic prototypes according to the current traffic state and temporal semantics. … Finally, a Dynamic Graph Learning and Propagation Module constructs a sample-specific dynamic graph based on prototype-enhanced representations to model time-varying spatial dependencies.",
+      "url": "https://doi.org/10.1177/09544070261509784",
+      "date_display": "2026-12-14"
+    },
+    {
+      "id": "mdpi-sym-18122104",
+      "title": "Hybrid Multi-Step Time Series Model for Wind Speed Forecasting Based on Model Screening and Error Correction Strategies",
+      "date": "2026-12-14",
+      "tag": "research",
+      "summary": "From the abstract:To address this issue, this study introduces a hybrid multi-step wind speed forecasting model that transcends traditional reliance on time series data by incorporating intricate meteorological information. … To improve forecasting accuracy, we employed singular spectrum analysis to enhance data stationarity, an active learning strategy to select the most representative data points, and a model screening strategy to choose models that align with the data characteristics. … To further enhance performance, forecasting errors were corrected using an adaptive neuro-fuzzy inference system (ANFIS) optimized by slime mould algorithm (SMA).",
+      "url": "https://doi.org/10.3390/sym18122104",
+      "date_display": "2026-12-14"
+    },
+    {
+      "id": "researchsquare-rs-9521688-v1",
+      "title": "Frequency-Aware Efficient Channel Attention Network for Multivariate Time Series Forecasting",
+      "date": "2026-12-14",
+      "tag": "research",
+      "summary": "From the abstract:First, a lightweight pre-channel enhancement module is designed to adaptively recalibrate variable importance at the input stage, effectively suppressing redundant noise propagation. … Second, a frequency-aware adaptive decomposition module is introduced, which groups channels based on frequency entropy and dynamically matches task-specific wavelet bases to capture heterogeneous frequency patterns across variables. … In addition, a learnable error correction mechanism is incorporated to alleviate error accumulation in multi-scale decomposition and improve long-term forecasting stability.Extensive experiments are conducted on 8 public datasets covering energy, transportation, and meteorology domains.",
+      "url": "https://doi.org/10.21203/rs.3.rs-9521688/v1",
+      "date_display": "2026-12-14"
+    },
+    {
+      "id": "cr-10-1021-acs-est-6c13062",
+      "title": "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting",
+      "date": "2026-12-13",
+      "tag": "research",
+      "summary": "From the abstract:Here we developed an adaptive hybrid artificial intelligence framework that learns a unified representation of both regional and city-specific ozone evolution. … The framework dynamically integrates information from four operational chemical transport models (CTMs) across space and forecast lead times through a mixture-of-attention mechanism, with observations from 5,257 stations providing information on local ozone conditions.",
+      "url": "https://doi.org/10.1021/acs.est.6c13062",
+      "date_display": "2026-12-13"
+    },
+    {
+      "id": "cr-10-1002-for-70244",
+      "title": "Forecasting Bitcoin Futures Prices Under Multiple Uncertainties Using a Hybrid Deep Learning Model",
+      "date": "2026-12-13",
+      "tag": "research",
+      "summary": "From the abstract:This study proposes a hybrid deep learning model that combines the polar lights optimizer (PLO) algorithm with a Transformer‐GRU neural network for forecasting Bitcoin futures prices under multiple uncertainties. … Through the combination of self‐attention and recurrent structures, the model captures both longer term dependencies and short‐term price dynamics, whereas PLO contributes to hyperparameter optimization.",
+      "url": "https://doi.org/10.1002/for.70244",
+      "date_display": "2026-12-13"
+    },
+    {
+      "id": "hf-zerom-ai-axon-retail-pro",
+      "title": "axon-retail-pro (Hugging Face model page, zerom-ai)",
+      "date": "2026-12-12",
+      "tag": "industry",
+      "summary": "From the model card: axon-retail-pro is a zero-shot forecasting system from zerOm for retail time series. … It combines a frozen open-weights time-series foundation model with proprietary axon components. … It is served through an API. No weights are distributed from this page. … Zero-shot: nothing is trained, fitted or selected on the series being forecast.",
+      "url": "https://huggingface.co/zerom-ai/axon-retail-pro",
+      "date_display": "Repo created 2026-12-12 (UTC)"
+    },
+    {
+      "id": "hf-zerom-ai-axon-retail-lite",
+      "title": "axon-retail-lite (Hugging Face model page, zerom-ai)",
+      "date": "2026-12-12",
+      "tag": "industry",
+      "summary": "From the model card: axon-retail-lite is a forecasting system from zerOm for retail time series. … It adapts a compact open-weights time-series foundation model to each series' own history before forecasting it, using proprietary axon components. … It is served through an API. No weights are distributed from this page. … It is fitted per task, not zero-shot: for every forecast, the model is adapted on the history available before the forecast date, and only on that history.",
+      "url": "https://huggingface.co/zerom-ai/axon-retail-lite",
+      "date_display": "Repo created 2026-12-12 (UTC)"
+    },
+    {
+      "id": "arxiv-2612.18035",
+      "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract:To address these limitations, we propose FreTA (Frequency-domain Test-Time Adapter), a novel parameter-efficient framework that adapts to distribution shifts via global spectral shaping. … FreTA utilizes a Legendre Trend Adapter and a Spectrum Shaper to separately model low-order structural corrections and frequency-specific patterns. … Furthermore, it incorporates a low-rank Spectral Cross-Variate Mixer to capture inter-channel dependencies while maintaining minimal overhead. … Operating as a plug-and-play module, FreTA adapts frozen pre-trained models with negligible computational cost.",
+      "url": "https://arxiv.org/abs/2612.18035",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "arxiv-2612.18081",
+      "title": "SW-CAST: Solar Wind Convolutional-Attention Spatio-Temporal Forecaster",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract:Here we show that the inner boundary can instead be learned directly from solar wind already measured at Earth. … SW-CAST couples a convolutional encoder with a Transformer to map 27 days of past near-Sun wind profiles, reconstructed from near-Earth observations by inverse backmapping, onto the equatorial boundary profile of a future day, which the HUXt model then maps to 1 AU.",
+      "url": "https://arxiv.org/abs/2612.18081",
+      "date_display": "2026-12-11"
+    },
+    {
+      "id": "cr-10-1371-journal-pone-0364446",
+      "title": "A stability-aware multi-objective search framework for carbon price forecasting across heterogeneous markets",
+      "date": "2026-12-11",
+      "tag": "research",
+      "summary": "From the abstract:We develop stability-aware multi-objective search (SAMOS) to optimize rolling error, feature recurrence, sparsity, and computational cost. … Mixed binary–continuous particles encode window-specific feature masks and Temporal Fusion Transformer hyperparameters. … Separate fidelity pools allocate training resources, while a final consensus-mask reevaluation rebuilds the deployment Pareto front before selection.",
+      "url": "https://doi.org/10.1371/journal.pone.0364446",
+      "date_display": "2026-12-11"
+    },
     {
       "id": "researchsquare-rs-11440139-v1",
       "title": "Enhanced Quantified Epidemic Energy (EQEE): A Climate-Informed Stochastic Framework For Cholera Forecasting And Early Warning In Yemen",
@@ -79,6 +169,15 @@
       "summary": "From the abstract: The introduction of an original medicinal product to the market involves considerable uncertainty in managerial decision-making because the new product has neither its own sales history nor sales data for direct analogues. … This creates a need for methods that compensate for the lack of direct observations by developing an expanded analytical dataset for subsequent demand modeling. … Demand forecasting scenarios were developed and implemented for an original medicinal product without a prior sales history using machine learning methods. … A comprehensive analytical dataset was constructed, combining data on reference products and their market environment, demand-related factors, and a reconstructed clinical and epidemiological time series.",
       "url": "https://doi.org/10.33380/2305-2066-2026-15-4-2458",
       "date_display": "2026-12-11"
+    },
+    {
+      "id": "arxiv-2612.17647",
+      "title": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+      "date": "2026-12-10",
+      "tag": "research",
+      "summary": "From the abstract:This paper proposes SIS-NODE, a physics-informed graph neural ordinary differential equation (ODE) framework for spatiotemporal traffic propagation guided by SISneT. … First, we adapt the networked Susceptible-Infected-Susceptible (SIS) model to traffic (SISneT), a road-segment level ordinary differential equation (ODE) system. … Next, a graph neural ODE learns the macroscopic density dynamics from observed trajectories under the guidance of SISneT through physics-informed losses from link-level flow conservation.",
+      "url": "https://arxiv.org/abs/2612.17647",
+      "date_display": "2026-12-10"
     },
     {
       "id": "hf-aira-holding-fluxa-6k",
