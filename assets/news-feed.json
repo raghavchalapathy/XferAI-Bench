@@ -1,13 +1,130 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/scout/news-feed-20261215/news_feed_v3.42.json",
-    "source_sha256": "024b7d9557c91fc25800fd3a874a8416de5cf1604e5703c2184e609d615c7c8e",
-    "review": "factory/inbox/reviewer/news-feed-v3.42-review-20261215-nf1/review.json",
-    "review_sha256": "fc1658a0f5f094f6b386ffa58e93373db958ea47c25b952ba85ba1b6d7397902",
+    "source": "factory/inbox/reviewer/news-feed-v3.43-review-20261216-nf1/news_feed_v3.43.1.json",
+    "source_sha256": "895e798c6980fd2388bf3375a2f1bea881eff3a44a8ae1aed697a1df90a66b87",
+    "review": "factory/inbox/reviewer/news-feed-v3.43-review-20261216-nf1/review.json",
+    "review_sha256": "24e9691f6914f512e28a4801ff61b9f553e2ca22bd49d1763a28c23c124ced89",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "cr-10-23939-cds2026-02-231",
+      "title": "DEVELOPMENT AND STUDY OF APPROACHES TO INTEGRATING LONG-MEMORY MODELS AND NEURAL NETWORKS WITH FRACTAL FEATURES FOR FORECASTING CHANGES IN CRYPTOCURRENCY VOLATILITY TIME SERIES",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: Adaptive ARFIMA-Regularized LSTM is proposed, where the ARFIMA forecast is used as an additional loss component, together with Learnable ARFIMA-Guided LSTM, where its contribution to the final forecast is determined by learnable parameters; Residual ARFIMA-LSTM is examined as the third approach, with LSTM modeling the residual component relative to the baseline ARFIMA forecast.",
+      "url": "https://doi.org/10.23939/cds2026.02.231",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "researchsquare-rs-10670691-v1",
+      "title": "Cross-Asset Rank-Mobility Curves: A Monotone Shock-Aware Functional Forecasting Framework",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: This paper introduces the cross-asset rank-mobility curve (RMC) as a monotone functional time-series object for measuring market-wide relative reallocation. … To forecast this object, we propose Monotone Shock-Aware Functional Forecasting of Cross-Asset Rank-Mobility Curves (\\MORF). … The framework combines lagged RMC dynamics, heterogeneous autoregressive with exogenous covariates (HAR-X) shock features, regularized multi-response prediction and monotone projection.",
+      "url": "https://www.researchsquare.com/article/rs-10670691/v1",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "researchsquare-rs-12009777-v1",
+      "title": "CRDG: Reliability-Gated Peer Correction for Multi-Horizon Wind Power Forecasting and Cross-Farm Deployment",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: The causal reliability-gated dual-graph framework (CRDG) screens turbines by operating status before aggregating their observations and uses a horizon-dependent gate to bound each correction to the base forecast. … For transfer between farms, a calibrator fitted at the source separates persistent bias from recent fluctuations in forecast errors observed by the time of prediction.",
+      "url": "https://www.researchsquare.com/article/rs-12009777/v1",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "cr-10-1007-s10618-026-01297-6",
+      "title": "Robust short-term OEE forecasting in Industry 4.0 via topological data analysis",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a novel informational framework for managing such underperforming equipment; it leverages Topological Data Analysis (TDA) to transform raw OEE data into structured engineering knowledge for production management. … These features are integrated into a Seasonal Autoregressive Integrated Moving Average with Exogenous Regressors (SARIMAX) architecture, where TDA components serve as exogenous variables to capture latent temporal structures.",
+      "url": "https://doi.org/10.1007/s10618-026-01297-6",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "mdpi-en-19246146",
+      "title": "Short-Term Photovoltaic Power Forecasting Using PSO-VMD and Heterogeneous Stacking",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a PV power forecasting method that integrates particle swarm optimization-based variational mode decomposition (PSO-VMD) with heterogeneous stacking. … Four heterogeneous base learners incorporating convolutional, bidirectional recurrent, attention, and residual structures generate initial predictions, which are then nonlinearly combined using LightGBM (4.6.0) as the stacking meta-learner.",
+      "url": "https://doi.org/10.3390/en19246146",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "mdpi-sym-18122121",
+      "title": "A ResNet–CatBoost–XGBoost Stacking Framework for Cross-Regional Short-Term Load Forecasting",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: To address this issue, this paper proposes a short-term power load forecasting method based on ResNet–CatBoost–XGBoost Stacking Framework for cross-regional load prediction, aiming to eliminate the impact of cross-regional temporal distribution discrepancies on prediction accuracy. … Subsequently, a CatBoost–XGBoost Stacking ensemble model is adopted to reduce the deviation of single-model predictions and improve cross-regional power load prediction accuracy.",
+      "url": "https://doi.org/10.3390/sym18122121",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "mdpi-math-14244648",
+      "title": "Forecasting Financial Time Series Using Hybrid Models",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, this paper proposes a novel hybrid ARIMA-DLNN model within a density framework based on the negative log-likelihood (NLL) loss function and introduces a conditional iterative estimation of the hybrid ARIMA and DLNN components in the return mean within the density framework that avoids residual extraction and refitting.",
+      "url": "https://doi.org/10.3390/math14244648",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "mdpi-app-162412470",
+      "title": "Persistent Institutional Memory and Multiscale Text–Price Fusion for Carbon Allowance Price Forecasting in China’s Regional Markets",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: This study develops the Institution-conditioned Event-Semantic Fusion Network (IESF-Net), a multiscale cross-modal model in which persistent institutional information conditions the fusion of text and prices. … Public documents are encoded into semantic, sentiment, and policy-instrument channels, and seven category-specific memories retain each institutional arrangement through event-triggered updates and learned exponential decay.",
+      "url": "https://doi.org/10.3390/app162412470",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "cr-10-51378-ilia-vi3-13301",
+      "title": "Selección automática de modelos de pronóstico mediante meta-aprendizaje para portafolios de productos con patrones de demanda heterogéneos",
+      "date": "2026-12-15",
+      "tag": "research",
+      "summary": "From the abstract: The objective of this research is to develop and evaluate a methodology for the automatic selection of the forecasting method that suits best for individual products, through a meta-learning-based recommendation system. … The proposed methodology extracts statistical features from time series data, including seasonality, trend, intermittency, and variability, evaluates multiple forecasting algorithms, and uses this information to train a meta-model that predicts the most appropriate forecasting method for each product.",
+      "url": "https://doi.org/10.51378/ilia.vi3.13301",
+      "date_display": "2026-12-15"
+    },
+    {
+      "id": "researchsquare-rs-11046700-v1",
+      "title": "Wind-Driven Graph Attention: A Physics-Bias-Enhanced Model for Multi-Station Ozone Forecasting",
+      "date": "2026-12-15",
+      "tag": "research",
+      "summary": "From the abstract: To address the lack of physical constraints in the spatial modeling of graph attention networks for near-surface ozone (O$_3$) multi-station forecasting, this paper proposes a VMD-GAT-BiLSTM model that integrates wind-direction and wind-speed physics bias with learnable graph gating. … The model injects a wind-direction bias term, derived from the Gaussian plume model, into the GAT attention scores as an additive correction, and introduces a wind-speed gating function to control the transport intensity.",
+      "url": "https://www.researchsquare.com/article/rs-11046700/v1",
+      "date_display": "2026-12-15"
+    },
+    {
+      "id": "arxiv-2612.23966",
+      "title": "Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers",
+      "date": "2026-12-15",
+      "tag": "research",
+      "summary": "From the abstract: Inspired by recent advances in large language models, we develop two looped Transformer architectures for geospatial forecasting, Mid-Loop and Tail-Loop, which repeatedly execute the middle and final spatial blocks, respectively.",
+      "url": "https://arxiv.org/abs/2612.23966",
+      "date_display": "2026-12-15"
+    },
+    {
+      "id": "arxiv-2612.23735",
+      "title": "Saturn: the frontier time-series foundation model for physical systems",
+      "date": "2026-12-15",
+      "tag": "research",
+      "summary": "From the abstract: The CAFE benchmark presented in this work closes this gap. … Saturn is built to learn a compact yet complete representation of the physical system. … Pretrained solely on synthetic data, Saturn-10M and Saturn-20M take the two highest Elo ratings on CAFE with up to 30 times fewer parameters than leading forecasters, a first step toward one model for all physical systems.",
+      "url": "https://arxiv.org/abs/2612.23735",
+      "date_display": "2026-12-15"
+    },
+    {
+      "id": "arxiv-2612.24096",
+      "title": "SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment",
+      "date": "2026-12-15",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, we propose Solar Joint Embedding Predictive Architecture (SolarJEPA), a multimodal predictive framework for learning solar state evolution. … SolarJEPA conditions latent prediction on cloud dynamics and jointly aligns cloud representations with subsequent solar state transitions, guiding visual learning toward cloud motions relevant to future solar changes.",
+      "url": "https://arxiv.org/abs/2612.24096",
+      "date_display": "2026-12-15"
+    },
     {
       "id": "mdpi-info-17121295",
       "title": "Data-Vintage Leakage in Machine Learning: Real-Time Evaluation of Forecasting Models Trained on Revised Official Statistics",
@@ -25,6 +142,24 @@
       "summary": "From the abstract: This study develops a real-time origin–origin (O–O) forecasting framework for estimating subsequent boarding demand from observations recorded earlier the same day. … The procedure involves three main steps: selecting comparable historical observations using temporal, operational and optional weather-related criteria; calculating demand ratios between paired observation and forecast periods; and applying the mean historical ratio to currently observed boarding demand.",
       "url": "https://doi.org/10.3390/app162412402",
       "date_display": "2026-12-15"
+    },
+    {
+      "id": "arxiv-2612.23306",
+      "title": "Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator",
+      "date": "2026-12-14",
+      "tag": "research",
+      "summary": "From the abstract: We propose AskTwice, a training-free adapter that queries the frozen model twice, on the series and on its first differences. … If two neighboring steps are each uncertain but their difference is not, they must move together, so the two forecasts give a target correlation for every pair of neighboring steps; the sampler keeps the forecast marginals and costs one extra forward pass.",
+      "url": "https://arxiv.org/abs/2612.23306",
+      "date_display": "2026-12-14"
+    },
+    {
+      "id": "arxiv-2612.23418",
+      "title": "Horizon-Adaptive Residual Learning for Multi-Horizon Phycocyanin Forecasting",
+      "date": "2026-12-14",
+      "tag": "research",
+      "summary": "From the abstract: This study redefines multi-horizon phycocyanin forecasting as a residual estimation problem: each model predicts the deviation of the future value from the most recent observation, inherently maintaining persistence. … We evaluate direct and residual variants of Random Forest, XGBoost, and LightGBM models; introduce the Horizon Conditioned Residual (HCR)-LightGBM, which shares residual structure across different lead times by incorporating lead time as an input; and propose the Horizon Adaptive Residual Persistence (HARP) Ensemble, combining persistence, seasonal climatology, and HCR-LightGBM using non-negative weights optimized on validation data.",
+      "url": "https://arxiv.org/abs/2612.23418",
+      "date_display": "2026-12-14"
     },
     {
       "id": "cr-10-1177-01445987261517433",
