@@ -1,13 +1,130 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.43-review-20261216-nf1/news_feed_v3.43.1.json",
-    "source_sha256": "895e798c6980fd2388bf3375a2f1bea881eff3a44a8ae1aed697a1df90a66b87",
-    "review": "factory/inbox/reviewer/news-feed-v3.43-review-20261216-nf1/review.json",
-    "review_sha256": "24e9691f6914f512e28a4801ff61b9f553e2ca22bd49d1763a28c23c124ced89",
+    "source": "factory/inbox/reviewer/news-feed-v3.44-review-20261217-nf1/news_feed_v3.44.1.json",
+    "source_sha256": "aea4f9562f28f396e875ce73a8703f1127fd4b886cdcd0301e208039f6de5c1c",
+    "review": "factory/inbox/reviewer/news-feed-v3.44-review-20261217-nf1/review.json",
+    "review_sha256": "10232c6a41ef6725c18d7da702d1efae3ef13717c01fd81d1cf601fa3ad5b41f",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "cr-10-1007-s12665-026-13242-3",
+      "title": "A multi-granularity graph framework integrating GNSS time-series and geological knowledge for spatiotemporal landslide displacement prediction",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a geology-guided multi-granularity graph framework for 7-day displacement prediction of the Xinpu landslide in the Three Gorges Reservoir area. … The framework integrates geological knowledge and data-driven spatial relationships at two complementary scales, involving 36 individual GNSS stations and four geological zones.",
+      "url": "https://doi.org/10.1007/s12665-026-13242-3",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "cr-10-1177-1420326x261518784",
+      "title": "TAM-Net-Enabled operational digital twin for dynamic building thermal load forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a data-driven operational digital twin (DT) framework for dynamic building thermal-load forecasting, integrating load calibration, temporal dependency modeling, and model evolution. … Second, a Temporal-Attention-Memory Network (TAM-Net) is developed to capture long-term dependencies and lag effects in thermal-load dynamics.",
+      "url": "https://doi.org/10.1177/1420326x261518784",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "researchsquare-rs-12026719-v1",
+      "title": "Improved Microbiome Time-Series Analysis via Metadata Integration and Seasonality-Aware Modeling",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: The proposed architecture combines temporal convolutional networks and recurrent layers with a dedicated metadata branch, decoupling environmental variables from microbial trajectories.",
+      "url": "https://www.researchsquare.com/article/rs-12026719/v1",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "mdpi-app-162412513",
+      "title": "Compact Traffic Speed Forecasting with Identity Representations and State-Dependent Graph Correction",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This study develops a Compact Identity Graph Forecaster (CIGF) that combines speed and calendar histories with detector and temporal identities. … Two graph correction layers integrate fixed road-network support and input-dependent relations through node-wise gating.",
+      "url": "https://doi.org/10.3390/app162412513",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "cr-10-21869-2223-1560-2026-30-4-225-243",
+      "title": "Energy consumption forecasting algorithm based on an adaptive binomial filter and recurrent neural networks",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: Develop and describe an adaptive binomial filtering algorithm for the preliminary decomposition of the input signal, which accounts for existing limitations and time series forecasting approaches and operates on raw energy consumption data. … The work employs a recurrent neural network (LSTM) as a baseline model, a classical binomial filter with a fixed window for signal decomposition, its variation with window selection based on manually tuned local variance thresholds, and an adaptive implementation of the binomial filter with automatic window selection, as well as a combined model of two LSTMs for energy consumption forecasting with parallel processing of the high- and low-frequency signal components separated by the binomial filter.",
+      "url": "https://doi.org/10.21869/2223-1560-2026-30-4-225-243",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26644",
+      "title": "Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: We propose PhaseJEPA, a spectral JEPA that replaces the learned predictor with a closed-form unitary phase rotation $z \\mapsto e^{iωτ} z$ (optionally damped) on complex, frequency-indexed latents. … PhaseJEPA predicts at any continuous horizon, supports irregular sampling through a nonuniform discrete Fourier transform (NUDFT) set encoder, and recovers frequencies and lead-lag delays with no model order supplied.",
+      "url": "https://arxiv.org/abs/2612.26644",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26460",
+      "title": "Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: We propose Legendre Flow Matching (LFM), which models the distribution of time-series windows in the coefficient space of a truncated Legendre expansion. … One recipe serves both forecasting and generation, scoped by the truncation error to relatively smooth series. … Across a standard forecasting benchmark spanning the smooth regime to the scoping boundary, LFM delivers competitive-to-best probabilistic accuracy and generates samples whose downstream predictive value matches that of real data; under substantial missing context it overtakes the strongest baselines even where it trails them when fully observed.",
+      "url": "https://arxiv.org/abs/2612.26460",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26213",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. … We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. … Both DWMs, with 1.3M and 8.0M parameters respectively, outperform 29 forecasting models run in more than 50 configurations, including state-of-the-art time-series foundation models (up to 2.5B parameters) given covariates and fine-tuned when possible.",
+      "url": "https://arxiv.org/abs/2612.26213",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26164",
+      "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: TickSSM 3 is a 3.54M-parameter continuous-time order-flow model (width 216, six selective layers, 192 KB constant streaming state). … It adds a 16-dimensional causal microstructure stream with a fused Triton zero-order-hold scan, one anchored nested decision head that emits monotone forecasts of realized volatility, trade count, return, order-flow imbalance, and jump probability from 5 seconds to 15 minutes, and a session-local adapter that calibrates only after each horizon has elapsed.",
+      "url": "https://arxiv.org/abs/2612.26164",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26191",
+      "title": "PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: We introduce PhiMixer, a lightweight phase-conditioned architecture that separates learnable multi-period cyclic components from the input and uses forecast-origin phase to modulate temporal and cross-channel processing. … Its rhythm-aware relative attention (RRF) captures periodic temporal structure, while the Phase-Informed Low-Rank Channel Mixer (PILCM) generates phase-dependent low-rank channel transformations without dense O(C^2) interactions.",
+      "url": "https://arxiv.org/abs/2612.26191",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26681",
+      "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. … We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward.",
+      "url": "https://arxiv.org/abs/2612.26681",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26736",
+      "title": "Learning to forecast time series independently of the observer",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: Here we introduce observation equivariance, a novel generalisation principle for forecasting models. … We implement this principle in DMDFormer, a transformer architecture that generalises dynamical mode decomposition through learning coordinate-free parameters from a single time-series observable and using a short context during inference to adapt to other nonlinearly related observables.",
+      "url": "https://arxiv.org/abs/2612.26736",
+      "date_display": "2026-12-16"
+    },
+    {
+      "id": "arxiv-2612.26795",
+      "title": "PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting",
+      "date": "2026-12-16",
+      "tag": "research",
+      "summary": "From the abstract: We propose PhaseOT, a forecasting framework that formulates global temporal reasoning as structural phase-hypothesis alignment. … PhaseOT constructs multiple candidate trajectories from a learnable global phase memory and compares them with the current history using a joint cost over value, slope, curvature, and cyclic offset. … Compared with nine baselines on eight benchmarks, PhaseOT consistently ranks consistently among the two strongest methods in average MSE and MAE across all eight datasets, while maintaining controlled memory growth on high-dimensional data.",
+      "url": "https://arxiv.org/abs/2612.26795",
+      "date_display": "2026-12-16"
+    },
     {
       "id": "cr-10-23939-cds2026-02-231",
       "title": "DEVELOPMENT AND STUDY OF APPROACHES TO INTEGRATING LONG-MEMORY MODELS AND NEURAL NETWORKS WITH FRACTAL FEATURES FOR FORECASTING CHANGES IN CRYPTOCURRENCY VOLATILITY TIME SERIES",
