@@ -1,13 +1,337 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.44-review-20261217-nf1/news_feed_v3.44.1.json",
-    "source_sha256": "aea4f9562f28f396e875ce73a8703f1127fd4b886cdcd0301e208039f6de5c1c",
-    "review": "factory/inbox/reviewer/news-feed-v3.44-review-20261217-nf1/review.json",
-    "review_sha256": "10232c6a41ef6725c18d7da702d1efae3ef13717c01fd81d1cf601fa3ad5b41f",
+    "source": "factory/inbox/reviewer/news-feed-v3.46-review-20261221-nf1/news_feed_v3.46.1.json",
+    "source_sha256": "5ba0dba3e17de552afb1b45c43c1c5e3946747cb64d654676075c3758846dbbf",
+    "review": "factory/inbox/reviewer/news-feed-v3.46-review-20261221-nf1/review.json",
+    "review_sha256": "5e087ad9c58df445969a8c9f157d45b369f21739ec7958e57cc232f1c942dd8e",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "cr-10-3389-frai-2026-1964418",
+      "title": "CausalTCN-India: a variational mode decomposition and cross-attention temporal convolutional network for multi-horizon groundwater level forecasting across heterogeneous Indian urban aquifers",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, this study develops CausalTCN-India, a hybrid deep-learning framework for multi-horizon GWL forecasting across contrasting Indian urban aquifers.",
+      "url": "https://doi.org/10.3389/frai.2026.1964418",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "mdpi-electronics-15246004",
+      "title": "Ultra-Short-Term Photovoltaic Power Forecasting Using YOLO Cloud-State Perception and Adaptive Fusion Based on Visual Reliability",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes an ultra-short-term PV forecasting method using YOLO cloud-state perception and adaptive fusion based on visual reliability, together with a controlled framework for evaluating how cloud cover errors propagate into power forecasts.",
+      "url": "https://doi.org/10.3390/electronics15246004",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "mdpi-aerospace-13121208",
+      "title": "An Effective Angular Momentum-Aware Two-Stage Patch Time Series Transformer Method for Polar Motion Prediction",
+      "date": "2026-12-20",
+      "tag": "research",
+      "summary": "From the abstract: To address the time-decaying reliability of effective angular momentum (EAM) forecasts and the structured residual contamination in polar motion prediction, this paper proposes an EAM-aware two-stage PatchTST method for PM prediction.",
+      "url": "https://doi.org/10.3390/aerospace13121208",
+      "date_display": "2026-12-20"
+    },
+    {
+      "id": "mdpi-app-162412599",
+      "title": "Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM",
+      "date": "2026-12-19",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes a forecasting method integrating PMI-ICEEMDAN-HDPSR multichannel high-dimensional phase-space matrices with U-Net-LSTM.",
+      "url": "https://doi.org/10.3390/app162412599",
+      "date_display": "2026-12-19"
+    },
+    {
+      "id": "mdpi-e-28121422",
+      "title": "SRDG: Scale-Aware Residual Diffusion with Spatio-Temporal Gradient Guidance for Solar Irradiance Forecasting",
+      "date": "2026-12-19",
+      "tag": "research",
+      "summary": "From the abstract: To address these issues, we propose SRDG, a scale-aware residual diffusion framework with spatio-temporal gradient guidance, which decomposes forecasting into three components: a Transformer-based deterministic forecast, a dynamics- and horizon-aware scale head, and a standardized residual diffusion model.",
+      "url": "https://doi.org/10.3390/e28121422",
+      "date_display": "2026-12-19"
+    },
+    {
+      "id": "mdpi-computation-14120340",
+      "title": "Diverse Perspective Learning for Transformer-Based Long-Term Time Series Forecasting",
+      "date": "2026-12-19",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes Diverse Perspective Learning (DPL), a forecasting framework that constructs its tokens instead of partitioning the data.",
+      "url": "https://doi.org/10.3390/computation14120340",
+      "date_display": "2026-12-19"
+    },
+    {
+      "id": "hf-amazon-chronos-3-synth",
+      "title": "Chronos-3-Synth: Amazon releases a five-size Chronos-3 family trained only on synthetic data (Hugging Face model pages, amazon)",
+      "date": "2026-12-18",
+      "tag": "industry",
+      "summary": "From the model card: This is a variant of the Chronos-3 (Base) model which has _only_ been trained on synthetic data, with no real-world datasets.",
+      "url": "https://huggingface.co/amazon/chronos-3-synth-base",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "mdpi-app-162412574",
+      "title": "Regional Wind Power Probabilistic Forecasting Using Two-Stage ST-GAT and Quantile Regression",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: To address linear upscaling errors and uncertainty quantification in regional wind power forecasting, this study proposes a two-stage spatio-temporal graph attention network (ST-GAT) framework with quantile regression.",
+      "url": "https://doi.org/10.3390/app162412574",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "mdpi-jimaging-12120656",
+      "title": "Bridging Regional and Local Observations: Satellite–Sky Cloud Image Fusion for Intra-Hour Solar Irradiance Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: To combine the complementary strengths of these regional and local observations, this paper proposes TriSIF, a Tri-modal fusion framework for solar irradiance forecasting that integrates satellite and sky images with irradiance measurements.",
+      "url": "https://doi.org/10.3390/jimaging12120656",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.30525",
+      "title": "R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, we propose R$^2$-Transfer, an evidence-grounded verbal reflection framework that learns reliably from cross-city errors.",
+      "url": "https://arxiv.org/abs/2612.30525",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.30439",
+      "title": "TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: Motivated by this observation, we propose TinyCycle, which directly models the Structure of the data without modeling complex temporal mappings.",
+      "url": "https://arxiv.org/abs/2612.30439",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.30433",
+      "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds them to an LLM's input and output vocabulary.",
+      "url": "https://arxiv.org/abs/2612.30433",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.30136",
+      "title": "Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: We therefore introduce Mismatch-Guided Mask Sampling (MiMS). … Across TIME and GIFT-Eval, MiMS consistently improves the corresponding masking protocols in encoder-only models and transfers to representative protocols in other architectures; the gains persist throughout training and coincide with lower target-coordinate mismatch in the realized masks.",
+      "url": "https://arxiv.org/abs/2612.30136",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.29960",
+      "title": "SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: To address this limitation, we propose \\textbf{SpadeTS}, a stable pattern-guided delay estimation framework that models delay effects by explicitly incorporating inter-variable propagation structures and intra-variable periodicity.",
+      "url": "https://arxiv.org/abs/2612.29960",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.29895",
+      "title": "TREFIN: Interpretable Financial Forecasting through Typed State Dynamics",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: We introduce TREFIN (Typed Relational Evolution for Financial Forecasting), a probabilistic framework that links asset concepts, residual dependence, and market conditions through an observed-factor measurement procedure.",
+      "url": "https://arxiv.org/abs/2612.29895",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "cr-10-63412-f91kbt39",
+      "title": "BQEB FoundationBench: A Reproducibility-First Benchmark Framework for Foundation Models in Energy Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: Paper 3 of the BQEB program adds FoundationBench: a registry that classifies pretrained models by deployment mode and checks its entry rules in code; a context-window and few-shot protocol; point and quantile metrics with a mandatory naive baseline, bootstrap intervals and paired tests; and a tested reference harness with run manifests.",
+      "url": "https://doi.org/10.63412/f91kbt39",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "cr-10-63412-jbrd8661",
+      "title": "ExplainBench: A Reproducibility-First Benchmark for Explaining Energy Forecasting Models in On-Device Agentic Pipelines",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: ExplainBench is a benchmark protocol for that check.",
+      "url": "https://doi.org/10.63412/jbrd8661",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "mdpi-e-28121416",
+      "title": "Overlapping-Label Information Budgets: A Reporting Checklist and Entropy Diagnostics for Deep Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: Our main contribution is a six-number reporting checklist and diagnostics that make its resolution bound computable before training.",
+      "url": "https://doi.org/10.3390/e28121416",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "mdpi-math-14244687",
+      "title": "Missingness-Aware Multivariate PM2.5 Forecasting with a Temporal Convolutional Network and Target-Oriented Dynamic Granger Analysis",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a missingness-aware temporal convolutional network (MA-TCN) for direct 1–6 h PM2.5 forecasting, together with an independent rolling pairwise Granger analysis to characterize time-varying predictive associations in the environmental series.",
+      "url": "https://doi.org/10.3390/math14244687",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "mdpi-s-26248021",
+      "title": "Physics-Informed Graph Neural Networks for Link Speed Forecasting and Urban Road Network Resilience Reconstruction During Snowfall",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: This study developed a physics-informed graph convolutional gated recurrent unit (PI-GCGRU) model to forecast link speeds 15 min ahead.",
+      "url": "https://doi.org/10.3390/s26248021",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "cr-10-4271-2026-99-3208",
+      "title": "Graph-Biased Spatio-Temporal Transformer with Temporal Attention Pooling for Gantry-Based Traffic Flow Prediction",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: To address this issue, this study develops a hybrid prediction framework named GB-STFormer-TAP, which combines graph convolution, recurrent temporal modeling, and Transformer-based sequence learning.",
+      "url": "https://doi.org/10.4271/2026-99-3208",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "cr-10-53941-tgina-2027-100006",
+      "title": "Relation-Aware Hierarchical Adaptive Graph Convolutional Network for Air-Route Demand Forecasting",
+      "date": "2026-12-18",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, we develop a Relation-Aware Hierarchical Adaptive Graph Convolutional Network (RHAGCN) as an application-oriented framework that integrates established graph-learning techniques for air-route demand forecasting.",
+      "url": "https://doi.org/10.53941/tgina.2027.100006",
+      "date_display": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.29763",
+      "title": "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This paper introduces the Recursive Multitask Network (Rec.MTR) for multi-region, multi-horizon electricity demand forecasting that is parameterised by the ensemble size N. … The proposed architecture replaces expert routing with weight-tied recursive blocks (looped transformer), allowing them to capture shared patterns across regions while improving forecasting performance.",
+      "url": "https://arxiv.org/abs/2612.29763",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.29577",
+      "title": "Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, we propose UrbanBind, a unified visual-language framework for multi-city urban dynamics prediction with three tightly coupled components: (i) QA-Guided Spatial-Temporal Knowledge Grounding, which adapts a pretrained VLM to urban dynamics and flexible prediction-task semantics through structured question-answering supervision; (ii) Multi-City Urban Dynamics Encoding, which explicitly learns spatial-temporal representations across cities, complementing QA-guided grounding with spatial-temporal knowledge and task understanding; and (iii) Nash-Balanced Multi-City Optimization, which balances conflicting city-wise updates to shared parameters while preserving city-specific optimization.",
+      "url": "https://arxiv.org/abs/2612.29577",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.29573",
+      "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling frozen TSFMs to produce next-event value and timing forecasts without regular-grid imputation.",
+      "url": "https://arxiv.org/abs/2612.29573",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "cr-10-1145-3846002",
+      "title": "Every Locale Has Its Rhythm: Endow Time-Series Transformers with Spatial Insights for Long-term Spatio-Temporal Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: To bridge this gap, this article introduces Graph Time-Series Transformer (GïT) , a novel approach aimed at enhancing long-term spatio-temporal forecasting. … It designs a novel Vertex-wise Decoupled Patching scheme, where each univariate time series in the temporal graphs is segmented into subseries-level patches, which serve as input tokens to the Transformer.",
+      "url": "https://doi.org/10.1145/3846002",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "cr-10-1177-01445987261517432",
+      "title": "Regime-adaptive conformal calibration and dependence decomposition for wind–solar forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes regime-adaptive conformal inference (RA-ACI), which updates nested miscoverage levels separately within forecast-state regimes using delayed feedback, so that its finite-sample bound on regime-wise miscoverage under arbitrary shift applies to the reported intervals.",
+      "url": "https://doi.org/10.1177/01445987261517432",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "mdpi-aerospace-13121201",
+      "title": "RIT-Former: Runway Interaction-Aware Multi-Scale Temporal Learning with Transition-Constrained Decoding for Multi-Runway Configuration Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes RIT-Former, a runway interaction-aware structured forecasting framework for 6-h multi-runway configuration evolution.",
+      "url": "https://doi.org/10.3390/aerospace13121201",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.28976",
+      "title": "DeFT: Learning Dynamic Deviations with Template Guidance for Traffic Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: Motivated by this, we propose Deviation Forecasting with Template Guidance (DeFT), which explicitly leverages fixed daily cycle templates to guide the prediction of dynamic deviations.",
+      "url": "https://arxiv.org/abs/2612.28976",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.28937",
+      "title": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: We propose CoReG, a complementary retrieval framework for multivariate time-series forecasting.",
+      "url": "https://arxiv.org/abs/2612.28937",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.29196",
+      "title": "EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: We propose EpiSTAGE-Net, an Epidemic Spatial-Temporal Age-aware Graph Network for direct multi-horizon forecasting of age-specific COVID-19 notification rates across European countries. … EpiSTAGE-Net represents six epidemiological age groups as graph nodes and employs graph-based message passing to learn dependencies among their epidemic trajectories.",
+      "url": "https://arxiv.org/abs/2612.29196",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.28895",
+      "title": "Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: Following the principle of planning globally and acting locally, we propose PlanCAD (Plan-Critic Adaptive Diffusion) for long-horizon human mobility forecasting.",
+      "url": "https://arxiv.org/abs/2612.28895",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.28221",
+      "title": "Koopman-Guided Diffusion for Probabilistic Time Series Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: To resolve this misalignment, we introduce Koopman-Guided Diffusion (KoopDiff), a novel framework that restricts the generative process within an evolution-aligned subspace.",
+      "url": "https://arxiv.org/abs/2612.28221",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.28196",
+      "title": "Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, we propose Query-Structured Diffusion (QSDiff), a probabilistic diffusion framework operating directly in the raw irregular future query-value space.",
+      "url": "https://arxiv.org/abs/2612.28196",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.27960",
+      "title": "Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: To fill this gap, we propose the notion of Spectral Energy Allocation (SEA) pattern, defined over a short-long signal pair. … The SEA pattern provides a structured correspondence that bridges signals across different temporal horizons, enabling reliable short-horizon pseudo-labels to guide long-horizon adaptation.",
+      "url": "https://arxiv.org/abs/2612.27960",
+      "date_display": "2026-12-17"
+    },
+    {
+      "id": "arxiv-2612.27840",
+      "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+      "date": "2026-12-17",
+      "tag": "research",
+      "summary": "From the abstract: To address these limitations, we propose Graft, a framework that integrates lightweight graph adaptation into frozen time-series foundation models (TSFMs), extending them to downstream spatio-temporal forecasting without modifying the foundation backbone. … We further develop a causal-mediated graph adapter (CMGA) that models hierarchical graph dependencies and dynamically injects graph-structured corrections into the temporal representations.",
+      "url": "https://arxiv.org/abs/2612.27840",
+      "date_display": "2026-12-17"
+    },
     {
       "id": "cr-10-1007-s12665-026-13242-3",
       "title": "A multi-granularity graph framework integrating GNSS time-series and geological knowledge for spatiotemporal landslide displacement prediction",
