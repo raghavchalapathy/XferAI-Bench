@@ -1,13 +1,121 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.46-review-20261221-nf1/news_feed_v3.46.1.json",
-    "source_sha256": "5ba0dba3e17de552afb1b45c43c1c5e3946747cb64d654676075c3758846dbbf",
-    "review": "factory/inbox/reviewer/news-feed-v3.46-review-20261221-nf1/review.json",
-    "review_sha256": "5e087ad9c58df445969a8c9f157d45b369f21739ec7958e57cc232f1c942dd8e",
+    "source": "factory/inbox/reviewer/news-feed-v3.47-review-20261222-nf1/news_feed_v3.47.1.json",
+    "source_sha256": "0688b4e162249bac57946da395bc11def17b3bcd00b8ee33d24aecc596266b49",
+    "review": "factory/inbox/reviewer/news-feed-v3.47-review-20261222-nf1/review.json",
+    "review_sha256": "ab6b8c86bec8f9f05d370195d084a8406d91e14ef5b8716fc8c3ea05454f09fd",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "mdpi-atmos-18010002",
+      "title": "PM2.5 Forecasting with Adaptive Pollutant Graph Learning and Echo State Networks",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: This study introduces an Embedding Graph Neural Network–Echo State Network (EGNN-ESN) that combines learned pollutant relationships with temporal modeling.",
+      "url": "https://doi.org/10.3390/atmos0004657812",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "mdpi-buildings-17010010",
+      "title": "Multimodal Short-Term Load Forecasting with Multi-Scale Temporal Learning and Adaptive Fusion",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, this paper proposes a multimodal STLF framework that integrates historical load and weather observations, future meteorological data, and calendar text for 24 h ahead forecasting.",
+      "url": "https://doi.org/10.3390/buildings0004743244",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "mdpi-ijgi-16010002",
+      "title": "Multi-Graph Spatio-Temporal Forecasting of Illegal Parking Complaints Using Street-View Visual Semantics and Zero-Inflated Count Modeling",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes MCAST-ZINB, a multi-graph spatiotemporal framework integrating historical complaints, administrative context, and visual semantics derived from street view imagery (SVI).",
+      "url": "https://doi.org/10.3390/ijgi0004610492",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "cr-10-3389-fclim-2026-1958987",
+      "title": "Multi-scale oceanic Niño index forecasting integrating ensemble empirical mode decomposition and bidirectional LSTM with attention",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes a hybrid Ensemble Empirical Mode Decomposition (EEMD) and Bidirectional Long Short-Term Memory (BiLSTM) with Additive Attention Mechanism (AAM) framework to improve ONI forecasting by effectively capturing multiscale temporal dependencies.",
+      "url": "https://doi.org/10.3389/fclim.2026.1958987",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "arxiv-2612.33863",
+      "title": "NEIN-TSF: Not Every Irregularity Is Noise in Time-Series Forecasting",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: We propose NEIN-TSF, a unified framework that regulates historical dynamics through forecasting consequence, historical support, and correction utility.",
+      "url": "https://arxiv.org/abs/2612.33863",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "arxiv-2612.33984",
+      "title": "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: Building on this estimate, we propose Utility-Informed Text Forecasting (UTIF), which keeps the numerical forecast as its default and combines historical utility estimates with the current forecast state to decide how much of a text-derived correction to admit.",
+      "url": "https://arxiv.org/abs/2612.33984",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "arxiv-2612.34027",
+      "title": "Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes tracked site adaptation (TSA), a probabilistic forecaster that works from the first day of a site and improves as runs are logged. Cold-start relevance: TSA serves a new site from its first day, starting from zero-shot Chronos-2 and adapting as site runs are logged.",
+      "url": "https://arxiv.org/abs/2612.34027",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "arxiv-2612.34208",
+      "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: To address this limitation, we propose CorrNet, a novel forecasting method that learns output-level corrections from exogenous series and applies them to endogenous predictions produced by existing forecasting models.",
+      "url": "https://arxiv.org/abs/2612.34208",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "arxiv-2612.34496",
+      "title": "Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed Neural Network (PINN) principles.",
+      "url": "https://arxiv.org/abs/2612.34496",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "wiley-rvr2-70079",
+      "title": "MSA‐Autoformer‐xLSTM: A deep learning framework for river runoff forecasting with adaptive decomposition and extended memory",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes an MSA‐Autoformer‐xLSTM framework for multivariate, multi‐horizon daily runoff forecasting.",
+      "url": "https://doi.org/10.1002/rvr2.70079",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "researchsquare-rs-12103842-v1",
+      "title": "Multi-Horizon Traffic Speed Forecasting after Expressway Incidents Using Physics-Enhanced Residual Learning",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: We develop \\mbox{LWR-CTM-Res}, a physics-enhanced residual learning model that corrects forecasts from a Lighthill--Whitham--Richards (LWR)-based cell transmission model (CTM).",
+      "url": "https://www.researchsquare.com/article/rs-12103842/v1",
+      "date_display": "2026-12-21 (preprint, in review)"
+    },
+    {
+      "id": "cr-10-9753-icce-v39-waves-96",
+      "title": "CASCA-NET: A CAUSAL SPATIOTEMPORAL CROSS-ATTENTION NETWORK FOR MULTI-STATION WAVE-HEIGHT FORECASTING ACROSS LIVING SHORELINES",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: We present CaSCA-Net, a Causal Spatiotemporal Cross-Attention Network for multi-station wave-height forecasting in complex coastal environments such as living shorelines.",
+      "url": "https://doi.org/10.9753/icce.v39.waves.96",
+      "date_display": "2026-12-21"
+    },
     {
       "id": "cr-10-3389-frai-2026-1964418",
       "title": "CausalTCN-India: a variational mode decomposition and cross-attention temporal convolutional network for multi-horizon groundwater level forecasting across heterogeneous Indian urban aquifers",
@@ -27,6 +135,24 @@
       "date_display": "2026-12-21"
     },
     {
+      "id": "arxiv-2612.32872",
+      "title": "TVTS: Learning Time-Varying Dynamics and Directed Cross-Variable Dependencies for Multivariate Time Series Forecasting",
+      "date": "2026-12-20",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, we propose the \\textbf{T}ime-\\textbf{V}arying Directed Geometry framework for Multivariate \\textbf{T}ime \\textbf{S}eries Forecasting (\\textbf{TVTS}).",
+      "url": "https://arxiv.org/abs/2612.32872",
+      "date_display": "2026-12-20"
+    },
+    {
+      "id": "arxiv-2612.33311",
+      "title": "ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective",
+      "date": "2026-12-20",
+      "tag": "research",
+      "summary": "From the abstract: To bridge this gap, we introduce ROAR, a novel deep AR framework for time series forecasting.",
+      "url": "https://arxiv.org/abs/2612.33311",
+      "date_display": "2026-12-20"
+    },
+    {
       "id": "mdpi-aerospace-13121208",
       "title": "An Effective Angular Momentum-Aware Two-Stage Patch Time Series Transformer Method for Polar Motion Prediction",
       "date": "2026-12-20",
@@ -34,6 +160,15 @@
       "summary": "From the abstract: To address the time-decaying reliability of effective angular momentum (EAM) forecasts and the structured residual contamination in polar motion prediction, this paper proposes an EAM-aware two-stage PatchTST method for PM prediction.",
       "url": "https://doi.org/10.3390/aerospace13121208",
       "date_display": "2026-12-20"
+    },
+    {
+      "id": "arxiv-2612.32505",
+      "title": "KQS: Kernel Quantile-Coordinate Scenario Laws for Long-Horizon Forecasting",
+      "date": "2026-12-19",
+      "tag": "research",
+      "summary": "From the abstract: We developed Kernel-Quantile Scenarios (KQS) to learn 64 weighted paths through a frozen forecaster's quantile field while preserving its median exactly.",
+      "url": "https://arxiv.org/abs/2612.32505",
+      "date_display": "2026-12-19"
     },
     {
       "id": "mdpi-app-162412599",
