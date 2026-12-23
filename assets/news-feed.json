@@ -1,13 +1,76 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/reviewer/news-feed-v3.47-review-20261222-nf1/news_feed_v3.47.1.json",
-    "source_sha256": "0688b4e162249bac57946da395bc11def17b3bcd00b8ee33d24aecc596266b49",
-    "review": "factory/inbox/reviewer/news-feed-v3.47-review-20261222-nf1/review.json",
-    "review_sha256": "ab6b8c86bec8f9f05d370195d084a8406d91e14ef5b8716fc8c3ea05454f09fd",
+    "source": "factory/inbox/reviewer/news-feed-v3.48-review-20261223-nf1/news_feed_v3.48.1.json",
+    "source_sha256": "3fe40310704b9f4868fd60249fdeddf20993161e7c5fe870b5362a553e515520",
+    "review": "factory/inbox/reviewer/news-feed-v3.48-review-20261223-nf1/review.json",
+    "review_sha256": "1c4ba5d51ed69624bb555694cec091f2a37534aa1f11dec295308731db283e59",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "researchsquare-rs-11907579-v1",
+      "title": "Explainable Wind Speed and Wind Power Forecasting Using Interval Type-2 Fuzzy Inference with Data-Driven Rule Generation",
+      "date": "2026-12-23",
+      "tag": "research",
+      "summary": "From the abstract: To address these challenges, this paper proposes an interpretable and uncertainty-aware interval Type-2 fuzzy inference framework for cascaded wind-speed and wind-power forecasting.",
+      "url": "https://www.researchsquare.com/article/rs-11907579/v1",
+      "date_display": "2026-12-23 (preprint)"
+    },
+    {
+      "id": "bonview-jcce-10851",
+      "title": "Temporal Fusion Transformer with Lightweight Autoencoder for Short-Term Solar Power Forecasting",
+      "date": "2026-12-23",
+      "tag": "research",
+      "summary": "From the abstract: To address this challenge, we propose a new approach for short-term solar power generation forecasting based on a temporal fusion transformer (TFT) and a lightweight autoencoder (AE).",
+      "url": "https://ojs.bonviewpress.com/index.php/JCCE/article/view/10851",
+      "date_display": "2026-12-23"
+    },
+    {
+      "id": "arxiv-2612.36061",
+      "title": "Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: We propose MP-STGNet, a Moran-guided Pyramid Spatio-Temporal Graph Network for multilevel OpenStreetMap tile-access forecasting.",
+      "url": "https://arxiv.org/abs/2612.36061",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "arxiv-2612.36648",
+      "title": "Network System Forecasting Despite Topology Perturbation",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: Motivated by this analysis, we propose a forecasting scheme that selects a small set of representative nodes through a Bayesian coreset reduction of the network trajectories, evolves this reduced state in time, and maps it back to the full network.",
+      "url": "https://arxiv.org/abs/2612.36648",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "arxiv-2612.36762",
+      "title": "Conformal Prediction for Multivariate Time Series over Graphs",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: We propose new graph-aware non-conformity scores whose ellipsoidal shape is estimated from fewer residuals than nodes via graph regularization.",
+      "url": "https://arxiv.org/abs/2612.36762",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "arxiv-2612.37459",
+      "title": "Forecasting Electricity Prices via a Smooth Transition Regression Model",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: We propose a Logistic Smooth Transition Regression (LSTR) model for hourly German day-ahead prices that combines competitive forecasting accuracy with structural interpretability.",
+      "url": "https://arxiv.org/abs/2612.37459",
+      "date_display": "2026-12-22"
+    },
+    {
+      "id": "mdpi-solar-07010001",
+      "title": "Global Horizontal Irradiance Forecasting with Variational Mode Decomposition and Attention-Based Deep Learning",
+      "date": "2026-12-22",
+      "tag": "research",
+      "summary": "From the abstract: This study presents a hybrid model integrating Variational Mode Decomposition (VMD), a Convolutional Neural Network (CNN), a Bidirectional Long Short-Term Memory (BiLSTM) network, and an attention mechanism (VMD–CNN–BiLSTM–Attention) for short-term GHI forecasting in Jubail, Saudi Arabia.",
+      "url": "https://www.mdpi.com/2673-9941/7/1/1",
+      "date_display": "2026-12-22"
+    },
     {
       "id": "mdpi-atmos-18010002",
       "title": "PM2.5 Forecasting with Adaptive Pollutant Graph Learning and Echo State Networks",
@@ -43,6 +106,42 @@
       "summary": "From the abstract: This study proposes a hybrid Ensemble Empirical Mode Decomposition (EEMD) and Bidirectional Long Short-Term Memory (BiLSTM) with Additive Attention Mechanism (AAM) framework to improve ONI forecasting by effectively capturing multiscale temporal dependencies.",
       "url": "https://doi.org/10.3389/fclim.2026.1958987",
       "date_display": "2026-12-22"
+    },
+    {
+      "id": "arxiv-2612.35709",
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks.",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "arxiv-2612.35874",
+      "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: We propose Hierarchical Conditional Flow Matching (HCFM), an end-to-end framework in which future trajectories are generated by integrating a continuous-time dynamical system that combines a learnable residual flow with explicit terms for past consistency and hierarchical coherence.",
+      "url": "https://arxiv.org/abs/2612.35874",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "river-dgaej-33514",
+      "title": "Temporal Transformer-Enabled Ultra-Short-Term Accurate Forecasting of Photovoltaic Power",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: The current study introduces a temporal transformer-enabled ultra-short-term accurate forecasting framework, which relies on an encoder–decoder transformer architecture with multi-head attention to efficiently capture both short- and long-term temporal patterns in multivariate PV time-series data.",
+      "url": "https://journals.riverpublishers.com/index.php/DGAEJ/article/view/33514",
+      "date_display": "2026-12-21"
+    },
+    {
+      "id": "river-dgaej-33358",
+      "title": "Multimodal Internet of Things for Accurate Load Forecasting in Extreme Urban Distribution Network Scenarios",
+      "date": "2026-12-21",
+      "tag": "research",
+      "summary": "From the abstract: This paper puts forward an extreme scenario load forecasting model for urban distribution networks based on the multimodal Internet of Things.",
+      "url": "https://journals.riverpublishers.com/index.php/DGAEJ/article/view/33358",
+      "date_display": "2026-12-21"
     },
     {
       "id": "arxiv-2612.33863",
