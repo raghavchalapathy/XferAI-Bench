@@ -1,13 +1,67 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "factory/inbox/scout/news-feed-20261224/news_feed_v3.49.json",
-    "source_sha256": "f8056b487b128db19795a773bd4ea08500d279c25e68855c403eaad93db1e97b",
-    "review": "factory/inbox/reviewer/news-feed-v3.49-review-20261224-nf1/review.json",
-    "review_sha256": "89b3ce1ed04aec518767b41ae04f6b95e3d289892fc1fc4c8547d59f2ccdd4d5",
+    "source": "factory/inbox/scout/news-feed-20261225/news_feed_v3.50.json",
+    "source_sha256": "0305d266e13677ffe406df5ad02161cf5248a4611e74ce977d78d6fbbaed189d",
+    "review": "factory/inbox/reviewer/news-feed-v3.50-review-20261225-nf1/review.json",
+    "review_sha256": "2279d2f997634627d063a28a77ce7a58f0e169798f4fff8f96fdb3b25dae68ad",
     "verdict": "APPROVE"
   },
   "items": [
+    {
+      "id": "arxiv-2612.40413",
+      "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: To address this limitation, we propose CPformer, a Multi-Scale Cross-Patch Transformer for time series forecasting.",
+      "url": "https://arxiv.org/abs/2612.40413",
+      "date_display": "2026-12-24"
+    },
+    {
+      "id": "arxiv-2612.40551",
+      "title": "ReMaTS: Residual Learning with History-Matched Difference Supervision for Text-Enhanced Time Series Forecasting",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: To address these issues, we propose ReMaTS, which trains text experts to predict the fixed residual between the ground-truth future and the base forecast, giving them a stable learning target while freezing the numerical backbone.",
+      "url": "https://arxiv.org/abs/2612.40551",
+      "date_display": "2026-12-24"
+    },
+    {
+      "id": "arxiv-2612.40352",
+      "title": "Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: We propose KERnel Margin Informed Trees (KERMIT-Boost), a spatiotemporal adaptation of Extreme Gradient Boosting (XGBoost).",
+      "url": "https://arxiv.org/abs/2612.40352",
+      "date_display": "2026-12-24"
+    },
+    {
+      "id": "mdpi-buildings-17010070",
+      "title": "Ensemble Deep Learning-Based Forecasting of Flexible and Inflexible Energy Demand in Isolated Residential Microgrids",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: This study proposes an ensemble deep learning framework for forecasting both flexible (shiftable) and inflexible (non-shiftable) demand in detached single-family houses over short horizons of up to 24 h.",
+      "url": "https://www.mdpi.com/2075-5309/17/1/70",
+      "date_display": "2026-12-24"
+    },
+    {
+      "id": "researchsquare-rs-11988283-v1",
+      "title": "Integrating Quantified Epidemic Energy (QEE) with Scientific Machine Learning: A Physics-Informed Framework for Resilient Forecasting Under Severe Data Sparsity",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: To introduce and rigorously evaluate the QEE‑Hybrid AI framework, a physics-informed Scientific Machine Learning (SciML) architecture that integrates the Quantified Epidemic Energy (QEE) dynamical constraint into Physics Informed Neural Networks (PINNs) and Neural Ordinary Differential Equations (Neural ODEs).",
+      "url": "https://www.researchsquare.com/article/rs-11988283/v1",
+      "date_display": "2026-12-24"
+    },
+    {
+      "id": "iet-enc2-70055",
+      "title": "A new short‐term wind power forecasting method for cold‐wave conditions",
+      "date": "2026-12-24",
+      "tag": "research",
+      "summary": "From the abstract: This paper proposes an integrated framework tailored for cold‐wave conditions, combining three key components: identification of cold‐wave periods, sample augmentation and power prediction.",
+      "url": "https://doi.org/10.1049/enc2.70055",
+      "date_display": "2026-12-24"
+    },
     {
       "id": "mdpi-agronomy-17010020",
       "title": "Multi-Horizon Apple Yield Forecasting Through Residual Learning and Mechanistic Assimilation",
@@ -25,6 +79,15 @@
       "summary": "From the abstract: This study uses historical forecast errors across freeway segments to improve predictions for the entire following day.",
       "url": "https://www.frontiersin.org/articles/10.3389/ffutr.2026.2047125/full",
       "date_display": "2026-12-24"
+    },
+    {
+      "id": "mdpi-algorithms-20010005",
+      "title": "An Ultra-Short-Term Wind Power Hybrid Forecasting Method Considering Ramping Features and Cross-Scale Information Guidance",
+      "date": "2026-12-23",
+      "tag": "research",
+      "summary": "From the abstract: To address this issue, this study proposes a hybrid ultra-short-term forecasting method incorporating ramp features and cross-scale information guidance.",
+      "url": "https://www.mdpi.com/1999-4893/20/1/5",
+      "date_display": "2026-12-23"
     },
     {
       "id": "arxiv-2612.38617",
